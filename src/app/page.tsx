@@ -14,6 +14,13 @@ export const metadata = {
   ),
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Home Logic",
+  url: "https://www.homelogiccanada.com/",
+};
+
 // avoid-ai-design-ignore-file: L6
 // The shared shell aligns reader navigation and text; full-width bands set the page's sectional rhythm.
 export default function Home() {
@@ -141,6 +148,12 @@ export default function Home() {
         </div>
       </section>
       <SiteFooter />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+        }}
+      />
     </main>
   );
 }
