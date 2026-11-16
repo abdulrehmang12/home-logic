@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Home Logic">
+  <rect width="64" height="64" rx="14" fill="#172b46"/>
+  <path d="M11 31 32 14l21 17v20H38V38H26v13H11z" fill="#faf9f6"/>
+  <path d="m8 31 24-20 24 20-3 4-21-17-21 17z" fill="#bd9860"/>
+  <path d="M29 51V40h6v11" fill="#bd9860"/>
+</svg>

@@ -1,0 +1,189 @@
+﻿export type Category = {
+  name: string;
+  slug: string;
+  shortName: string;
+  description: string;
+  seoTitle: string;
+  seoDescription: string;
+  related: string[];
+  overview: string[];
+};
+
+export const categories: Category[] = [
+  { name: "Mortgages & Home Loans", slug: "mortgages-home-loans", shortName: "Mortgages", description: "Understand Canadian mortgage products, home financing, lending terms and the questions to ask before borrowing.", seoTitle: "Mortgages & Home Loans in Canada", seoDescription: "Explore clear Canadian guides to mortgages, home loans, refinancing, pre-approval and home equity financing.", related: ["personal-loans", "property"], overview: ["Buying a home often involves comparing a range of mortgage terms, payment structures and lender requirements. Our guides explain common concepts in plain language and point readers to Canadian public resources.", "Mortgage rules and products can change, and eligibility depends on the borrower, property and lender. Confirm current terms directly with a federally or provincially regulated financial institution or a licensed mortgage professional."] },
+  { name: "Personal Loans & Financing", slug: "personal-loans", shortName: "Personal Loans", description: "Learn about personal borrowing, repayment, interest, credit and common financing choices in Canada.", seoTitle: "Personal Loans & Financing in Canada", seoDescription: "Canadian educational guides to personal loans, interest, credit and borrowing options.", related: ["mortgages-home-loans", "auto-insurance"], overview: ["Personal financing products differ in cost, security, repayment terms and risks. These explainers help readers compare features and understand the questions to ask before accepting a credit offer.", "Home Logic is an independent publisher, not a lender, credit broker or financial adviser. Review all disclosures and consider independent advice for decisions that affect your finances."] },
+  { name: "Home Insurance", slug: "home-insurance", shortName: "Home Insurance", description: "Explore home insurance coverage, exclusions, deductibles, water damage and claims for Canadian properties.", seoTitle: "Home Insurance in Canada", seoDescription: "Learn about Canadian home insurance coverage, deductibles, water damage and claims.", related: ["property", "roofing-windows"], overview: ["Home insurance contracts vary by insurer, province, property and selected coverage. Our educational guides explain common terms and help homeowners prepare questions for their insurer or licensed representative.", "A summary cannot determine whether a particular loss is covered. Your policy wording, endorsements, facts of the loss and provincial rules matter; contact your insurer for advice about a claim."] },
+  { name: "Auto & Car Insurance", slug: "auto-insurance", shortName: "Auto Insurance", description: "Understand Canadian auto insurance coverage, provincial differences, premiums and what to do after a collision.", seoTitle: "Auto & Car Insurance in Canada", seoDescription: "Canadian guides to auto insurance coverage, provincial requirements, premiums and claims.", related: ["personal-loans", "property"], overview: ["Auto insurance requirements and systems vary across Canada. The guides in this section explain broad concepts while directing readers to provincial regulators and insurers for current details.", "Coverage, claims processes and premiums depend on location, policy wording and individual circumstances. Confirm mandatory coverage and advice with your provincial or territorial regulator and a licensed insurance representative."] },
+  { name: "Roofing, Windows & Home Repairs", slug: "roofing-windows", shortName: "Roofing & Windows", description: "Plan roof, window and exterior repairs with practical guidance on materials, maintenance and Canadian weather.", seoTitle: "Roofing, Windows & Home Repairs", seoDescription: "Practical Canadian guides to roof replacement, window upgrades and home repairs.", related: ["home-renovation", "heating-cooling", "home-insurance"], overview: ["A building-envelope project starts with understanding the existing condition, local climate and the scope of work. Our guides help homeowners compare options and prepare useful questions for qualified contractors.", "Roofing and window work can involve fall, electrical, moisture and structural hazards. Follow manufacturer instructions, local permit requirements and qualified professional guidance."] },
+  { name: "Heating, Cooling & Energy Efficiency", slug: "heating-cooling", shortName: "Heating & Cooling", description: "Learn about Canadian home heating, cooling, heat pumps, insulation and energy efficiency.", seoTitle: "Heating, Cooling & Energy Efficiency", seoDescription: "Canadian guides to heat pumps, furnaces, air conditioning, insulation and home energy.", related: ["roofing-windows", "home-renovation", "smart-home"], overview: ["Heating and cooling needs vary with climate, building design, fuel availability and household preferences. We explain how common systems work and what to consider when evaluating upgrades.", "Equipment performance and program eligibility change over time. Consult Natural Resources Canada, your utility, local authorities and qualified contractors for current guidance specific to your home."] },
+  { name: "Home Improvement & Renovations", slug: "home-renovation", shortName: "Renovations", description: "Plan Canadian home renovations, permits, project scopes, contractor questions and ongoing maintenance.", seoTitle: "Home Improvement & Renovations in Canada", seoDescription: "Planning guides for Canadian home renovations, permits, maintenance and improvement projects.", related: ["roofing-windows", "heating-cooling", "property"], overview: ["A renovation plan should account for the existing building, project scope, budget, schedule, permits and qualified trades. Our resources help homeowners organize decisions before work begins.", "Permit rules and construction requirements are set by local authorities and may vary substantially. Contact your municipality and licensed professionals before undertaking regulated or safety-critical work."] },
+  { name: "Smart Homes & Security", slug: "smart-home", shortName: "Smart Homes", description: "Explore connected home devices, smart thermostats, security systems, privacy and device maintenance.", seoTitle: "Smart Homes & Security", seoDescription: "Guides to smart home technology, connected security, thermostats and privacy for Canadian homes.", related: ["heating-cooling", "home-renovation"], overview: ["Connected devices can support convenience, monitoring and energy management, but they also depend on reliable setup, software support and careful account security. Our guides focus on practical use and maintenance.", "Device features and security support vary by manufacturer and model. Check current documentation and privacy settings before connecting a product to your home network."] },
+  { name: "Canadian Property & Homeownership", slug: "property", shortName: "Property", description: "Navigate Canadian homeownership, property maintenance, seasonal preparation and local responsibilities.", seoTitle: "Canadian Property & Homeownership", seoDescription: "Practical information about owning, maintaining and caring for property in Canada.", related: ["mortgages-home-loans", "home-insurance", "home-renovation"], overview: ["Owning property brings recurring maintenance, insurance, financing and local compliance decisions. These guides help readers understand common responsibilities and find authoritative Canadian resources.", "Legal and municipal requirements vary by jurisdiction and property type. Verify specific obligations with the responsible authority or a qualified professional."] },
+];
+
+export type KeywordBrief = {
+  status: "provisional-awaiting-ahrefs";
+  country: "Canada";
+  primaryKeyword: string;
+  secondaryKeywords: string[];
+  longTailKeywords: string[];
+  questions: string[];
+  intent: "Informational" | "Commercial investigation";
+  ahrefs: { searchVolume: number | null; keywordDifficulty: number | null; trafficPotential: number | null; parentTopic: string | null; competingPages: string[] };
+  seoTitle: string;
+  metaDescription: string;
+  outline: string[];
+  internalLinks: string[];
+  sources: string[];
+};
+
+export type EditorialEntry = {
+  slug: string;
+  title: string;
+  category: string;
+  summary: string;
+  keywords: string[];
+  status: "published" | "planned";
+  publishedAt?: string;
+  updatedAt?: string;
+  readTime?: string;
+  brief: KeywordBrief;
+};
+
+const sourceSets: Record<string, string[]> = {
+  "mortgages-home-loans": ["https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html", "https://www.cmhc-schl.gc.ca/consumers/home-buying"],
+  "personal-loans": ["https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html", "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html"],
+  "home-insurance": ["https://www.ibc.ca/insurance-basics/home", "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water"],
+  "auto-insurance": ["https://www.ibc.ca/insurance-basics/auto", "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements"],
+  "roofing-windows": ["https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/canadian-construction-materials-centre"],
+  "heating-cooling": ["https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump", "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/make-your-home-more-energy-efficient.html"],
+  "home-renovation": ["https://www.canada.ca/en/services/business/permits/federally-regulated-business-activities/provincial-municipal-licences.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/canadian-construction-materials-centre"],
+  "smart-home": ["https://www.cyber.gc.ca/en/guidance/internet-things-iot-security-itsap00012", "https://www.cyber.gc.ca/en/guidance/routers-cyber-security-best-practices-itsap80019"],
+  property: ["https://www.cmhc-schl.gc.ca/consumers/home-buying", "https://www.canada.ca/en/services/finance/manage.html"],
+};
+
+const outlineByCategory: Record<string, string[]> = {
+  "mortgages-home-loans": ["How the product works in Canada", "Costs, terms and risks to compare", "Questions to ask a lender or broker", "Provincial and federal considerations"],
+  "personal-loans": ["How the borrowing option works", "Rates, fees and repayment terms", "How to compare offers", "Risks and alternatives"],
+  "home-insurance": ["How the coverage works", "Common limits, exclusions and endorsements", "Questions to ask your insurer", "How provincial context can matter"],
+  "auto-insurance": ["How the coverage works in Canada", "Provincial differences and policy terms", "How to compare protection", "Claims and next steps"],
+  "roofing-windows": ["Assess the existing condition", "Compare materials and project options", "Plan contractors, permits and timing", "Maintenance and safety considerations"],
+  "heating-cooling": ["How the system works", "Climate and home factors", "Installation, operation and maintenance", "Questions for a qualified contractor"],
+  "home-renovation": ["Define scope and priorities", "Permits, codes and qualified trades", "Budget, contracts and schedule", "Safety and project closeout"],
+  "smart-home": ["How the technology works", "Compatibility, setup and privacy", "Maintenance and security", "Choosing an approach for your home"],
+  property: ["What Canadian owners should know", "Planning and recurring responsibilities", "Local rules and professional help", "Practical checklist"],
+};
+
+const topicRows: [string, string, string, string[]][] = [
+  ["Understanding Mortgages in Canada", "mortgages-home-loans", "mortgages in Canada", ["how Canadian mortgages work", "mortgage term and amortization Canada"]],
+  ["Fixed vs Variable Mortgage Rates in Canada", "mortgages-home-loans", "fixed vs variable mortgage Canada", ["fixed or variable mortgage pros and cons Canada", "what happens when variable mortgage rates change"]],
+  ["First-Time Home Buyer Guide in Canada", "mortgages-home-loans", "first-time home buyer Canada", ["steps to buy a first home in Canada", "first home costs and mortgage Canada"]],
+  ["Mortgage Refinancing Explained", "mortgages-home-loans", "mortgage refinancing Canada", ["when to refinance a mortgage Canada", "mortgage refinance costs and penalties"]],
+  ["Mortgage Pre-Approval: What Buyers Should Know", "mortgages-home-loans", "mortgage pre-approval Canada", ["what documents for mortgage preapproval Canada", "does mortgage preapproval guarantee approval"]],
+  ["Home Equity Loans and HELOCs Explained", "mortgages-home-loans", "HELOC Canada", ["home equity loan vs HELOC Canada", "HELOC risks and repayment Canada"]],
+  ["Personal Loans in Canada: A Complete Guide", "personal-loans", "personal loans Canada", ["how personal loans work Canada", "questions to ask before taking a personal loan"]],
+  ["Understanding Loan Interest and Repayment", "personal-loans", "loan interest and repayment Canada", ["how loan interest is calculated Canada", "loan payment schedule and total cost"]],
+  ["Debt Consolidation Loans Explained", "personal-loans", "debt consolidation loan Canada", ["debt consolidation loan costs Canada", "questions to ask about consolidating debt"]],
+  ["How Credit Scores Affect Borrowing", "personal-loans", "credit score borrowing Canada", ["how lenders use credit scores Canada", "check your credit report Canada"]],
+  ["Secured vs Unsecured Loans", "personal-loans", "secured vs unsecured loan Canada", ["difference between secured and unsecured loans", "risks of secured borrowing Canada"]],
+  ["Home Insurance in Canada: Complete Guide", "home-insurance", "home insurance Canada", ["how home insurance works in Canada", "compare Canadian home insurance policies"]],
+  ["What Does Home Insurance Usually Cover?", "home-insurance", "what does home insurance cover Canada", ["home insurance exclusions Canada", "home insurance policy wording explained"]],
+  ["Understanding Home Insurance Deductibles", "home-insurance", "home insurance deductible Canada", ["how a home insurance deductible works", "choosing a home insurance deductible Canada"]],
+  ["Water Damage and Home Insurance", "home-insurance", "water damage home insurance Canada", ["does home insurance cover flooding Canada", "sewer backup water coverage endorsement Canada"]],
+  ["How to Prepare a Home Insurance Claim", "home-insurance", "home insurance claim Canada", ["steps after home damage insurance claim", "documents for home insurance claim Canada"]],
+  ["Car Insurance in Canada: Complete Guide", "auto-insurance", "car insurance Canada", ["how auto insurance works by province Canada", "mandatory car insurance Canada"]],
+  ["Understanding Auto Insurance Coverage", "auto-insurance", "auto insurance coverage Canada", ["third party liability coverage Canada explained", "optional auto insurance coverage Canada"]],
+  ["Factors That Affect Car Insurance Premiums", "auto-insurance", "car insurance premiums Canada factors", ["what affects auto insurance price Canada", "compare car insurance quotes fairly"]],
+  ["What to Do After a Car Accident", "auto-insurance", "what to do after car accident Canada", ["steps after collision Canada insurance", "reporting a car accident by province Canada"]],
+  ["Comprehensive vs Collision Coverage", "auto-insurance", "comprehensive vs collision insurance Canada", ["what collision insurance covers Canada", "what comprehensive auto insurance covers"]],
+  ["Canadian Roof Replacement Guide", "roofing-windows", "roof replacement Canada", ["plan a roof replacement Canada", "questions to ask roofing contractor Canada"]],
+  ["Roof Repair vs Roof Replacement", "roofing-windows", "roof repair vs replacement Canada", ["when to repair or replace roof Canada", "roof inspection warning signs Canada"]],
+  ["Understanding Roofing Materials", "roofing-windows", "roofing materials Canada", ["compare asphalt and metal roofing Canada", "roof material climate considerations Canada"]],
+  ["Window Replacement in Canada", "roofing-windows", "window replacement Canada", ["planning window replacement Canadian home", "window contractor questions Canada"]],
+  ["Energy-Efficient Windows Explained", "roofing-windows", "energy efficient windows Canada", ["window energy ratings Canada", "choose efficient windows for Canadian climate"]],
+  ["Heat Pumps in Canada", "heating-cooling", "heat pumps Canada", ["how heat pumps work in Canadian climate", "heat pump home suitability Canada"]],
+  ["Furnaces vs Heat Pumps", "heating-cooling", "furnace vs heat pump Canada", ["compare furnace and heat pump for Canadian home", "heat pump furnace backup system Canada"]],
+  ["Understanding Home Heating Costs", "heating-cooling", "home heating costs Canada", ["what affects home heating energy use Canada", "reduce heating energy use safely"]],
+  ["Air Conditioning Systems for Canadian Homes", "heating-cooling", "air conditioning Canada home", ["central air vs heat pump Canada", "choose air conditioner for Canadian home"]],
+  ["Home Insulation and Energy Efficiency", "heating-cooling", "home insulation Canada", ["where to insulate Canadian home", "air sealing and ventilation Canada"]],
+  ["Canadian Home Winter Preparation", "property", "prepare home for winter Canada", ["Canadian home winter maintenance checklist", "protect pipes and exterior before winter"]],
+  ["Basement Renovation Planning", "home-renovation", "basement renovation Canada", ["plan basement renovation permits Canada", "basement moisture checks before renovation"]],
+  ["Kitchen Renovation Planning", "home-renovation", "kitchen renovation Canada", ["plan kitchen renovation contractor Canada", "kitchen renovation permits and electrical Canada"]],
+  ["Home Maintenance Checklist", "property", "home maintenance checklist Canada", ["seasonal home maintenance checklist Canada", "annual home maintenance tasks Canada"]],
+  ["Understanding Home Renovation Permits", "home-renovation", "home renovation permits Canada", ["when do I need a renovation permit Canada", "check municipal building permit requirements"]],
+  ["Smart Home Technology Guide", "smart-home", "smart home technology Canada", ["plan a smart home system", "smart home privacy and security basics"]],
+  ["Smart Thermostats", "smart-home", "smart thermostat Canada", ["smart thermostat compatibility furnace Canada", "smart thermostat setup and privacy"]],
+  ["Home Security Cameras", "smart-home", "home security cameras Canada", ["home camera privacy considerations Canada", "install home security camera without privacy issues"]],
+  ["Smart Home Energy Management", "smart-home", "smart home energy management Canada", ["monitor household energy use smart home", "home energy monitoring devices Canada"]],
+];
+
+function buildBrief(title: string, category: Category, primary: string, related: string[]): KeywordBrief {
+  const questions = [`What should Canadian consumers know about ${primary}?`, `How can readers compare options for ${primary}?`, `What Canadian or provincial rules apply to ${category.shortName.toLowerCase()}?`];
+  return {
+    status: "provisional-awaiting-ahrefs", country: "Canada", primaryKeyword: primary,
+    secondaryKeywords: related,
+    longTailKeywords: related.map((keyword) => `${keyword} guide for Canadians`),
+    questions, intent: "Informational",
+    ahrefs: { searchVolume: null, keywordDifficulty: null, trafficPotential: null, parentTopic: null, competingPages: [] },
+    seoTitle: `${title}`,
+    metaDescription: `${title} in Canada: understand ${primary}, key choices and where to verify current information.`,
+    outline: outlineByCategory[category.slug],
+    internalLinks: category.related,
+    sources: sourceSets[category.slug],
+  };
+}
+
+const publishedRows: [string, string, string, string, string[]][] = [
+  ["window-roof-replacement", "Window and Roof Replacement in Canada", "roofing-windows", "A practical overview of window and roof replacement choices, Canadian weather factors and contractor planning.", ["window replacement Canada", "roof replacement Canada", "Canadian home exterior upgrade"]],
+  ["smart-home-repair", "Smart Home Repair and Maintenance Guide", "smart-home", "Troubleshooting, device upkeep and account security for connected home devices.", ["smart home repair", "smart device troubleshooting", "connected home maintenance"]],
+  ["home-heating-guide", "Home Heating Guide for Canadian Homeowners", "heating-cooling", "An introduction to common Canadian home heating systems and efficiency considerations.", ["home heating Canada", "Canadian heating systems", "home heating efficiency"]],
+  ["home-insulation-guide", "Home Insulation Guide for Canadian Homes", "heating-cooling", "Understand insulation, air sealing, ventilation and planning an energy retrofit.", ["home insulation Canada", "air sealing", "home energy efficiency"]],
+  ["understanding-mortgages-canada", "Understanding Mortgages in Canada", "mortgages-home-loans", "Learn how mortgage terms, amortization, interest rates and lender qualification fit together in Canada.", ["mortgage Canada", "Canadian mortgage terms", "mortgage term vs amortization"]],
+  ["personal-loans-canada", "Personal Loans in Canada: A Complete Guide", "personal-loans", "Compare common personal loan features, interest costs, fees, security and repayment before borrowing.", ["personal loan Canada", "loan interest and fees", "compare personal loan offers"]],
+  ["home-insurance-canada", "Home Insurance in Canada: Complete Guide", "home-insurance", "Understand common home insurance protections, exclusions, deductibles and questions to ask your insurer.", ["home insurance Canada", "home insurance coverage", "home insurance exclusions"]],
+  ["car-insurance-canada", "Car Insurance in Canada: Complete Guide", "auto-insurance", "A Canadian overview of mandatory auto coverage, optional protection and provincial differences.", ["car insurance Canada", "auto insurance coverage Canada", "mandatory auto insurance by province"]],
+];
+
+const publishedReadTimes: Record<string, string> = {
+  "window-roof-replacement": "7 min read",
+  "smart-home-repair": "7 min read",
+  "home-heating-guide": "8 min read",
+  "home-insulation-guide": "8 min read",
+  "understanding-mortgages-canada": "8 min read",
+  "personal-loans-canada": "8 min read",
+  "home-insurance-canada": "9 min read",
+  "car-insurance-canada": "9 min read",
+};
+
+export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
+  const category = categories.find((entry) => entry.slug === categorySlug)!;
+  const publishedAt = ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  return { slug, title, category: categorySlug, summary, keywords, status: "published", publishedAt, updatedAt: "2026-11-13", readTime: publishedReadTimes[slug], brief: buildBrief(title, category, keywords[0], keywords.slice(1)) };
+});
+
+export const roadmapEntries: EditorialEntry[] = topicRows.filter(([title]) => !publishedEntries.some((entry) => entry.title.toLocaleLowerCase() === title.toLocaleLowerCase())).map(([title, categorySlug, primary, related]) => {
+  const category = categories.find((entry) => entry.slug === categorySlug)!;
+  const slug = title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return { slug, title, category: categorySlug, summary: category.description, keywords: [primary, ...related], status: "planned", brief: buildBrief(title, category, primary, related) };
+});
+
+export const editorialEntries = [...publishedEntries, ...roadmapEntries];
+export const getCategory = (slug: string) => categories.find((category) => category.slug === slug);
+export const getPublishedInCategory = (slug: string) => publishedEntries.filter((entry) => entry.category === slug);
+
+export const seoKeywordPlan = editorialEntries.map((entry) => ({
+  articleUrl: entry.status === "published" ? `/search/article/${entry.slug}` : null,
+  suggestedUrlSlug: entry.slug,
+  category: entry.category,
+  primaryKeyword: entry.brief.primaryKeyword,
+  secondaryKeywords: entry.brief.secondaryKeywords,
+  intent: entry.brief.intent,
+  ahrefsSearchVolumeCanada: entry.brief.ahrefs.searchVolume,
+  ahrefsKeywordDifficulty: entry.brief.ahrefs.keywordDifficulty,
+  ahrefsTrafficPotential: entry.brief.ahrefs.trafficPotential,
+  parentTopic: entry.brief.ahrefs.parentTopic,
+  publicationDate: entry.publishedAt ?? null,
+  lastUpdatedDate: entry.updatedAt ?? null,
+  status: entry.status,
+}));
+
