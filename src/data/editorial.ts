@@ -119,6 +119,12 @@ const topicRows: [string, string, string, string[]][] = [
 
 function buildBrief(title: string, category: Category, primary: string, related: string[]): KeywordBrief {
   const questions = [`What should Canadian consumers know about ${primary}?`, `How can readers compare options for ${primary}?`, `What Canadian or provincial rules apply to ${category.shortName.toLowerCase()}?`];
+  const descriptionTopic = title
+    .replace(/\s+in Canada(?::\s+(?:A )?Complete Guide)?$/i, "")
+    .replace(/\s+for Canadian (?:Homeowners|Homes)$/i, "")
+    .replace(/:\s+(?:A )?Complete Guide$/i, "")
+    .replace(/\s+Guide$/i, "")
+    .toLocaleLowerCase();
   return {
     status: "provisional-awaiting-ahrefs", country: "Canada", primaryKeyword: primary,
     secondaryKeywords: related,
@@ -126,7 +132,7 @@ function buildBrief(title: string, category: Category, primary: string, related:
     questions, intent: "Informational",
     ahrefs: { searchVolume: null, keywordDifficulty: null, trafficPotential: null, parentTopic: null, competingPages: [] },
     seoTitle: `${title}`,
-    metaDescription: `${title} in Canada: understand ${primary}, key choices and where to verify current information.`,
+    metaDescription: `A practical Canadian guide to ${descriptionTopic}, with key considerations, questions to ask and details to verify.`,
     outline: outlineByCategory[category.slug],
     internalLinks: category.related,
     sources: sourceSets[category.slug],
