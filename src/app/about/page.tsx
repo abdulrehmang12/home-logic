@@ -7,11 +7,11 @@ import { canonicalMetadata } from "@/lib/seo";
 export const metadata = {
   title: "About Home Logic",
   description:
-    "Learn about Home Logic, an independent informational publication focused on Canadian homes, property and homeownership.",
+    "Learn about Home Logic, an independently published Canadian home, property, mortgage, insurance and renovation information resource.",
   ...canonicalMetadata(
     "/about",
     "About Home Logic",
-    "Learn about Home Logic, an independent informational publication focused on Canadian homes, property and homeownership.",
+    "Learn about Home Logic, an independently published Canadian home, property, mortgage, insurance and renovation information resource.",
   ),
 };
 
@@ -22,15 +22,6 @@ const audiences = [
   "People comparing mortgages or financing options",
   "Homeowners planning repairs, upgrades or renovations",
   "Readers researching insurance and property ownership",
-];
-
-const editorialApproach = [
-  "Use clear, straightforward language.",
-  "Explain important terms and considerations.",
-  "Provide practical checklists and comparison questions.",
-  "Link to relevant Canadian government, regulatory and established industry resources.",
-  "Distinguish general educational information from professional advice.",
-  "Avoid presenting changing rates, costs, regulations or coverage terms as universal facts.",
 ];
 
 export default function AboutPage() {
@@ -46,9 +37,11 @@ export default function AboutPage() {
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-[#46515c]">
             Home Logic is an independent informational publication focused on Canadian homes,
-            property and homeownership. We make practical information easier to understand so
-            readers can research their options, compare considerations and make more informed
-            decisions.
+            property, mortgages, insurance, renovations and homeownership. It is personally
+            managed and operated by an individual publisher. Home Logic is not a financial
+            institution, lender, insurer, brokerage or licensed professional service. Its purpose
+            is to make practical information easier to understand so readers can research their
+            options, compare considerations and make more informed decisions.
           </p>
         </div>
       </header>
@@ -74,7 +67,7 @@ export default function AboutPage() {
         </section>
 
         <section aria-labelledby="who-its-for" className="border-b border-[#e5e0d7] py-10 md:py-12">
-          <h2 id="who-its-for" className="text-2xl font-bold md:text-3xl">Who It’s For</h2>
+          <h2 id="who-its-for" className="text-2xl font-bold md:text-3xl">Who It&apos;s For</h2>
           <p className="mt-4 max-w-3xl leading-7 text-[#46515c]">
             Home Logic is for readers looking for a clear starting point as they explore housing,
             financing, insurance and property topics.
@@ -84,26 +77,48 @@ export default function AboutPage() {
           </ul>
         </section>
 
-        <section aria-labelledby="our-approach" className="border-b border-[#e5e0d7] py-10 md:py-12">
-          <h2 id="our-approach" className="text-2xl font-bold md:text-3xl">Our Approach</h2>
+        <section aria-labelledby="editorial-standards" className="border-b border-[#e5e0d7] py-10 md:py-12">
+          <h2 id="editorial-standards" className="text-2xl font-bold md:text-3xl">Editorial Standards</h2>
           <p className="mt-4 max-w-3xl leading-7 text-[#46515c]">
-            We aim to make useful information easier to work with, while being clear about what a
-            general guide can and cannot tell you.
+            Home Logic publishes general educational guides. The standards below describe the
+            approach used to prepare and maintain that information; they do not imply a separate
+            editorial team or professional review service.
           </p>
-          <ul className="mt-5 list-disc space-y-3 pl-5 leading-7 text-[#46515c]">
-            {editorialApproach.map((principle) => <li key={principle}>{principle}</li>)}
-          </ul>
-        </section>
-
-        <section aria-labelledby="accuracy-updates" className="border-b border-[#e5e0d7] py-10 md:py-12">
-          <h2 id="accuracy-updates" className="text-2xl font-bold md:text-3xl">Accuracy and Updates</h2>
-          <p className="mt-4 max-w-3xl leading-7 text-[#46515c]">
-            Information can change, particularly financial products, insurance rules, building
-            requirements and provincial regulations. Requirements may also differ by province,
-            territory, municipality, provider or individual circumstances. Check important details
-            with the relevant provider or regulator, and consult a qualified professional when a
-            decision calls for specific advice.
-          </p>
+          <div className="mt-6 max-w-3xl space-y-6">
+            <div>
+              <h3 className="text-lg font-bold">Research and source selection</h3>
+              <p className="mt-2 leading-7 text-[#46515c]">
+                Guides use clear language to explain relevant terms and practical considerations.
+                Where useful, they link to Canadian government and regulatory information, along
+                with established industry sources for additional context. A link is provided for
+                readers to consult the original material; it is not an endorsement of a provider
+                or product.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold">Accuracy and context</h3>
+              <p className="mt-2 leading-7 text-[#46515c]">
+                Care is taken to distinguish general information from rules or terms that depend on
+                a province, territory, municipality, provider, policy or individual circumstances.
+                Rates, costs, eligibility, coverage and requirements can change, so readers should
+                confirm important details with the responsible source before acting.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold">Corrections and content updates</h3>
+              <p className="mt-2 leading-7 text-[#46515c]">
+                Readers can report a possible error or suggest an update through the <Link href="/contact" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">Contact page</Link>. Please include the guide and section, explain what should be checked, and share a supporting source when available. Home Logic reviews submitted corrections and updates content when a correction is confirmed or relevant information changes. There is no promised review schedule.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold">Educational information</h3>
+              <p className="mt-2 leading-7 text-[#46515c]">
+                Mortgage, insurance and property content is general education, not individualized
+                financial, insurance, legal or professional advice. It does not replace guidance
+                from a qualified professional who understands a reader&apos;s circumstances.
+              </p>
+            </div>
+          </div>
         </section>
 
         <section aria-labelledby="explore-home-logic" className="pt-10 md:pt-12">
