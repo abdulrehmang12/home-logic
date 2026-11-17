@@ -3,6 +3,7 @@ import { categories, publishedEntries } from "@/data/editorial";
 import { canonicalMetadata } from "@/lib/seo";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { ArticleImage } from "@/components/article-image";
 
 export const metadata = {
   title: "Canadian Consumer & Home Guides",
@@ -31,7 +32,7 @@ export default function Home() {
       <SiteHeader />
       <section className="bg-[#172b46] text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-center">
-          <div>
+          <div className="motion-enter">
             <p className="text-sm font-semibold text-[#dfbd8b]">Canadian consumer and home information</p>
             <h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
               Clear information for the decisions that shape home and everyday life.
@@ -40,7 +41,7 @@ export default function Home() {
               Independent, source-backed guides on mortgages, insurance, vehicles, property and making a home work better.
             </p>
           </div>
-          <form action="/search" method="get" className="rounded-xl bg-white p-5 text-[#172b46]">
+          <form action="/search" method="get" className="motion-enter rounded-xl bg-white p-5 text-[#172b46]">
             <label htmlFor="home-search" className="block text-sm font-bold">What would you like to understand?</label>
             <div className="mt-3 flex gap-2">
               <input id="home-search" name="q" maxLength={100} placeholder="Try mortgages or roofing" className="min-w-0 flex-1 rounded-lg border border-[#8793a0] px-3 py-3 text-sm placeholder:text-[#536170] focus:border-[#172b46]" />
@@ -59,7 +60,7 @@ export default function Home() {
         </div>
         <div className="grid gap-x-8 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
           {categories.map((category) => (
-            <Link key={category.slug} href={`/category/${category.slug}`} className="group border-t border-[#e5e0d7] bg-white px-5 py-5 transition-colors hover:border-[#bd9860]">
+            <Link key={category.slug} href={`/category/${category.slug}`} className="editorial-card motion-reveal group border-t border-[#e5e0d7] bg-white px-5 py-5 transition-colors hover:border-[#bd9860]">
               <h3 className="text-lg font-bold group-hover:text-[#765a33]">{category.name}</h3>
               <p className="mt-2 text-sm leading-6 text-[#536170]">{category.description}</p>
               <span className="mt-4 inline-block text-sm font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4">
@@ -100,13 +101,16 @@ export default function Home() {
             {featured.map((article) => {
               const category = categories.find((item) => item.slug === article.category);
               return (
-                <article key={article.slug} className="rounded-xl border border-[#e5e0d7] bg-[#faf9f6] p-6">
+                <article key={article.slug} className="editorial-card motion-reveal overflow-hidden rounded-xl border border-[#e5e0d7] bg-[#faf9f6]">
+                  <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`}><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 768px) 100vw, 33vw" /></Link>
+                  <div className="p-6">
                   <p className="text-sm font-semibold text-[#765a33]">{category?.shortName}</p>
                   <h3 className="mt-3 text-xl font-bold leading-snug">
                     <Link href={`/search/article/${article.slug}`} className="hover:text-[#765a33]">{article.title}</Link>
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-[#536170]">{article.summary}</p>
                   <Link href={`/search/article/${article.slug}`} className="mt-5 inline-block text-sm font-bold text-[#315c80] underline decoration-[#bd9860] underline-offset-4">Read guide</Link>
+                  </div>
                 </article>
               );
             })}
@@ -121,7 +125,8 @@ export default function Home() {
         </div>
         <div className="divide-y divide-[#e5e0d7] border-y border-[#e5e0d7] bg-white px-5">
           {publishedEntries.map((article) => (
-            <article key={article.slug} className="flex flex-wrap items-center justify-between gap-4 py-5">
+            <article key={article.slug} className="editorial-card motion-reveal flex flex-wrap items-center gap-4 py-5 sm:flex-nowrap">
+              <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 160px" /></Link>
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-[#765a33]">{categories.find((item) => item.slug === article.category)?.shortName}</p>
                 <h3 className="mt-1 font-bold"><Link href={`/search/article/${article.slug}`} className="hover:text-[#765a33]">{article.title}</Link></h3>

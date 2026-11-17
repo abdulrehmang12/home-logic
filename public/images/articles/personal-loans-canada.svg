@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Comparing personal borrowing options</title><desc id="desc">Editorial illustration of a repayment worksheet with a descending balance chart and calculator.</desc>
+  <rect width="1200" height="675" fill="#edf1ef"/><path d="M0 532h1200v143H0z" fill="#e3e8e3"/>
+  <rect x="151" y="114" width="615" height="430" rx="16" fill="#fffdf8" stroke="#172b46" stroke-width="12"/><path d="M204 184h501" stroke="#bd9860" stroke-width="15" stroke-linecap="round"/>
+  <path d="M226 464V275h401" fill="none" stroke="#aebbb8" stroke-width="8"/><path d="m254 319 104 34 92 28 100 36 79 28" fill="none" stroke="#315c80" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="254" cy="319" r="12" fill="#bd9860"/><circle cx="358" cy="353" r="12" fill="#bd9860"/><circle cx="450" cy="381" r="12" fill="#bd9860"/><circle cx="550" cy="417" r="12" fill="#bd9860"/><circle cx="629" cy="445" r="12" fill="#bd9860"/>
+  <rect x="827" y="204" width="220" height="294" rx="24" fill="#172b46"/><rect x="848" y="227" width="178" height="73" rx="8" fill="#d7e6e8"/><path d="M859 339h40m23 0h40m23 0h40m-166 54h40m23 0h40m23 0h40m-166 54h40m23 0h40m23 0h40" stroke="#fffdf8" stroke-width="14" stroke-linecap="round"/><circle cx="997" cy="447" r="10" fill="#bd9860"/>
+  <path d="M706 555h341" stroke="#aebbb8" stroke-width="10" stroke-linecap="round"/>
+</svg>

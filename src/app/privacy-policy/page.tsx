@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
         </h1>
 
         <p className="mb-10 text-sm text-gray-500">
-          Last updated: November 13, 2026
+          Last updated: November 17, 2026
         </p>
 
         <div className="space-y-10 text-gray-600 leading-8">
@@ -80,12 +80,26 @@ export default function PrivacyPolicyPage() {
               4. Cookies and Similar Technologies
             </h2>
             <p>
-              The current Home Logic project does not include analytics tags,
-              advertising scripts or a custom cookie-based tracking feature.
-              Hosting and infrastructure providers may process technical
-              information needed to deliver and secure the website. We will
-              update this policy before adding analytics, advertising or other
-              non-essential tracking technologies.
+              Home Logic loads Google AdSense code on its pages. Depending on
+              the services enabled, browser settings, location and advertising
+              configuration, Google may use cookies, device identifiers,
+              pixels or similar technologies and process information such as
+              IP address, browser or device details, and activity associated
+              with an ad request. Depending on the advertising configuration,
+              Google or other enabled vendors may use cookies to show ads
+              based on prior visits to this site or other sites. Ads may be
+              personalized or non-personalized according to applicable
+              settings and consent. These technologies may also be used to
+              deliver, measure, limit or help protect advertising. The presence of
+              the AdSense code does not confirm that ads are currently being
+              served. We do not add a separate analytics product in the site
+              code reviewed for this policy.
+            </p>
+            <p className="mt-3">
+              Hosting and infrastructure providers may also process technical
+              information needed to deliver and secure the website. Their
+              processing and retention details depend on the services and
+              deployment settings in use.
             </p>
             <p className="mt-3">
               Browser settings can be used to manage or clear cookies. The
@@ -99,10 +113,29 @@ export default function PrivacyPolicyPage() {
               5. Advertising and Third-Party Services
             </h2>
             <p>
-              No advertising service is currently integrated into the Home
-              Logic project. If an advertising service is approved and later
-              enabled, this policy will be revised to describe the service and
-              its data practices before it is used.
+              Google AdSense code is installed on the website. Google and, if
+              enabled through the advertising configuration, other advertising
+              partners may use information and technologies described above
+              under their own policies. We have not verified from this website
+              whether advertising is currently being served or which
+              personalization options are active. Google explains its use of
+              information on partner sites in its{" "}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#315c80] underline"
+              >
+                partner-site privacy explanation
+              </a> and provides an overview of{" "}
+              <a
+                href="https://support.google.com/adsense/answer/7549925"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#315c80] underline"
+              >
+                how AdSense uses cookies
+              </a>.
             </p>
             <p className="mt-3">
               Third-party providers process information according to
@@ -145,11 +178,22 @@ export default function PrivacyPolicyPage() {
               Depending on your location and applicable privacy laws,
               you may have rights to request access to, correction of
               or deletion of certain personal information, or to object
-              to certain processing.
+              to certain processing. You can manage or clear cookies through
+              your browser, though blocking them may affect website or ad
+              features.
             </p>
             <p className="mt-3">
-              You can manage browser cookies. If optional services are added
-              later, this policy will explain any applicable controls.
+              You can review or change Google advertising preferences through{" "}
+              <a
+                href="https://adssettings.google.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#315c80] underline"
+              >
+                Google Ads Settings
+              </a>. The controls available and their effect depend on your
+              account, region and device. These settings do not control every
+              third-party service.
             </p>
           </section>
 

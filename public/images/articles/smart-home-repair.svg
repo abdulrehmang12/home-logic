@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Connected home troubleshooting</title><desc id="desc">Editorial diagram of a smart thermostat connected to a home network and household devices.</desc>
+  <rect width="1200" height="675" fill="#edf1ef"/><path d="M0 516h1200v159H0z" fill="#e3e8e3"/>
+  <path d="m176 294 278-177 281 177v248H176z" fill="#fffdf8" stroke="#172b46" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m145 302 309-205 311 205" fill="none" stroke="#bd9860" stroke-width="23" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="271" y="343" width="116" height="124" rx="10" fill="#d7e6e8" stroke="#172b46" stroke-width="9"/><circle cx="329" cy="405" r="22" fill="#bd9860"/><path d="M451 543V371h151v172" fill="#f0e7d6" stroke="#172b46" stroke-width="10"/>
+  <rect x="811" y="188" width="190" height="292" rx="28" fill="#172b46"/><rect x="829" y="208" width="154" height="252" rx="19" fill="#fffdf8"/><circle cx="906" cy="333" r="58" fill="#e6d2aa" stroke="#315c80" stroke-width="9"/><path d="M906 290v44l31 20" fill="none" stroke="#172b46" stroke-width="8" stroke-linecap="round"/><circle cx="906" cy="439" r="8" fill="#315c80"/>
+  <path d="M671 338c30-59 70-89 125-89m-120 138c23-32 48-48 78-49" fill="none" stroke="#315c80" stroke-width="11" stroke-linecap="round"/><circle cx="668" cy="407" r="13" fill="#bd9860"/><path d="M714 174c34-42 71-63 112-65m-97 102c18-22 40-33 64-34" fill="none" stroke="#bd9860" stroke-width="9" stroke-linecap="round"/>
+</svg>

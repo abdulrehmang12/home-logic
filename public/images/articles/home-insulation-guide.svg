@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Insulation and air-sealing cross-section</title><desc id="desc">Editorial cutaway of an attic and exterior wall showing insulation layers, air barrier, and heat-flow arrows.</desc>
+  <rect width="1200" height="675" fill="#edf1ef"/><path d="M0 545h1200v130H0z" fill="#e3e8e3"/>
+  <path d="M155 552V301L469 112l315 189v251" fill="#fffdf8" stroke="#172b46" stroke-width="12" stroke-linejoin="round"/><path d="m123 309 346-223 348 223" fill="none" stroke="#bd9860" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 317 468 144l268 173v35L468 186 200 359z" fill="#e6d2aa" stroke="#8e6938" stroke-width="6"/>
+  <path d="M203 384h264v139H203z" fill="#e8ddc8" stroke="#172b46" stroke-width="8"/><path d="M226 397v112m31-112v112m31-112v112m31-112v112m31-112v112m31-112v112m31-112v112" stroke="#bd9860" stroke-width="9"/>
+  <path d="M472 383h264v140H472z" fill="#dce7e6" stroke="#172b46" stroke-width="8"/><path d="M486 383v140" stroke="#315c80" stroke-width="10" stroke-dasharray="14 12"/>
+  <path d="M310 477c-54-39-49-94 0-126m-8 0 8-15 10 15M606 481c51-39 46-94 0-126m9 0-9-15-10 15" fill="none" stroke="#315c80" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="899" cy="278" r="78" fill="#e6d2aa"/><path d="M899 203v32m0 87v32m75-76h-32m-86 0h-32m128-53-23 23m-61 61-23 23m107 0-23-23m-61-61-23-23" stroke="#8e6938" stroke-width="8" stroke-linecap="round"/>
+  <path d="M832 412h170m-170 36h170m-170 36h170" stroke="#aebbb8" stroke-width="10" stroke-linecap="round"/>
+</svg>

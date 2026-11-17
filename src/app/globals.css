@@ -45,6 +45,93 @@ select,
   box-shadow: 0 0 0 6px #ffffff;
 }
 
+@keyframes editorial-enter {
+  from {
+    opacity: 0.98;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.motion-enter {
+  animation: editorial-enter 420ms cubic-bezier(0.2, 0.7, 0.25, 1) both;
+}
+
+@keyframes editorial-reveal {
+  from {
+    transform: translateY(8px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .motion-reveal {
+    animation: editorial-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 22%;
+  }
+}
+
+a,
+button {
+  transition-property: color, background-color, border-color, box-shadow, text-decoration-color, transform;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+}
+
+button:not(:disabled):hover,
+.motion-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 9px rgb(23 43 70 / 12%);
+}
+
+button:not(:disabled):active,
+.motion-button:active {
+  transform: translateY(1px) scale(0.99);
+  box-shadow: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.site-header nav a {
+  transition: color 160ms ease-out;
+}
+
+.site-header nav a:hover {
+  color: #172b46;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
+
+.editorial-card {
+  transition: transform 180ms ease-out, box-shadow 180ms ease-out, border-color 180ms ease-out;
+}
+
+.editorial-card img {
+  transition: transform 240ms ease-out;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .editorial-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgb(23 43 70 / 9%);
+  }
+
+  .editorial-card:hover img {
+    transform: scale(1.015);
+  }
+}
+
 ::selection {
   background: #e8d5b8;
   color: #172b46;
@@ -58,5 +145,25 @@ select,
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .motion-enter,
+  .motion-reveal {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  button:not(:disabled):hover,
+  button:not(:disabled):active,
+  .motion-button:hover,
+  .motion-button:active {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+
+  .editorial-card,
+  .editorial-card img {
+    transition: none !important;
+    transform: none !important;
   }
 }

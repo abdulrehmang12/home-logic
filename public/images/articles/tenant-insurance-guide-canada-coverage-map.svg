@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Questions renters can ask about tenant insurance</title>
+  <desc id="desc">Three connected areas to review: belongings, personal liability, and additional living expenses. The illustration does not represent a specific policy.</desc>
+  <rect width="1200" height="675" fill="#faf9f6"/>
+  <rect x="48" y="48" width="1104" height="579" rx="24" fill="#fff" stroke="#e5e0d7" stroke-width="3"/>
+  <text x="88" y="126" fill="#172b46" font-family="Arial, sans-serif" font-size="34" font-weight="700">Three questions to review in a tenant policy</text>
+  <text x="88" y="166" fill="#536170" font-family="Arial, sans-serif" font-size="20">Coverage varies by insurer, policy wording and selected endorsements.</text>
+  <path d="M600 256v64M280 320h640M280 320v34M600 320v34M920 320v34" fill="none" stroke="#bd9860" stroke-width="6" stroke-linecap="round"/>
+  <rect x="102" y="354" width="356" height="164" rx="18" fill="#f3f0e9" stroke="#ded7cb" stroke-width="2"/>
+  <rect x="422" y="354" width="356" height="164" rx="18" fill="#f3f0e9" stroke="#ded7cb" stroke-width="2" transform="translate(0 0)"/>
+  <rect x="742" y="354" width="356" height="164" rx="18" fill="#f3f0e9" stroke="#ded7cb" stroke-width="2"/>
+  <text x="280" y="412" text-anchor="middle" fill="#172b46" font-family="Arial, sans-serif" font-size="25" font-weight="700">Belongings</text>
+  <text x="280" y="453" text-anchor="middle" fill="#46515c" font-family="Arial, sans-serif" font-size="18">What property, events and limits?</text>
+  <text x="600" y="412" text-anchor="middle" fill="#172b46" font-family="Arial, sans-serif" font-size="25" font-weight="700">Personal liability</text>
+  <text x="600" y="453" text-anchor="middle" fill="#46515c" font-family="Arial, sans-serif" font-size="18">Who is insured, and for what?</text>
+  <text x="920" y="412" text-anchor="middle" fill="#172b46" font-family="Arial, sans-serif" font-size="25" font-weight="700">Extra living costs</text>
+  <text x="920" y="453" text-anchor="middle" fill="#46515c" font-family="Arial, sans-serif" font-size="18">When and how may they apply?</text>
+  <text x="88" y="572" fill="#765a33" font-family="Arial, sans-serif" font-size="17" font-weight="700">EDITORIAL ILLUSTRATION • NOT A POLICY SUMMARY OR COVERAGE PROMISE</text>
+</svg>

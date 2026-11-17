@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Planning a first home purchase</title>
+  <desc id="desc">Editorial illustration of a Canadian home, a home-buying checklist and a set of keys.</desc>
+  <rect width="1200" height="675" fill="#edf1ef"/>
+  <circle cx="967" cy="132" r="68" fill="#e6d2aa"/>
+  <path d="M0 536h1200v139H0z" fill="#e3e8e3"/>
+  <path d="m99 337 262-194 263 194" fill="none" stroke="#172b46" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148 326v222h426V326L361 170z" fill="#fffdf8" stroke="#172b46" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m120 334 241-180 242 180-20 29-222-163-222 163z" fill="#bd9860" stroke="#172b46" stroke-width="9" stroke-linejoin="round"/>
+  <rect x="206" y="379" width="118" height="103" rx="5" fill="#d7e6e8" stroke="#172b46" stroke-width="9"/>
+  <path d="M265 383v95m-55-47h110" stroke="#172b46" stroke-width="7"/>
+  <rect x="392" y="379" width="118" height="103" rx="5" fill="#d7e6e8" stroke="#172b46" stroke-width="9"/>
+  <path d="M451 383v95m-55-47h110" stroke="#172b46" stroke-width="7"/>
+  <rect x="319" y="451" width="92" height="97" rx="5" fill="#e6d2aa" stroke="#172b46" stroke-width="9"/>
+  <circle cx="389" cy="503" r="5" fill="#172b46"/>
+  <rect x="701" y="167" width="326" height="342" rx="18" fill="#fffdf8" stroke="#172b46" stroke-width="10"/>
+  <path d="M755 231h212" stroke="#bd9860" stroke-width="13" stroke-linecap="round"/>
+  <rect x="757" y="279" width="31" height="31" rx="5" fill="#e6d2aa" stroke="#172b46" stroke-width="5"/>
+  <path d="m764 294 8 8 14-19" fill="none" stroke="#315c80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M814 295h152" stroke="#aebbb8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="757" y="344" width="31" height="31" rx="5" fill="#e6d2aa" stroke="#172b46" stroke-width="5"/>
+  <path d="m764 359 8 8 14-19" fill="none" stroke="#315c80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M814 360h126" stroke="#aebbb8" stroke-width="10" stroke-linecap="round"/>
+  <rect x="757" y="409" width="31" height="31" rx="5" fill="#fff" stroke="#172b46" stroke-width="5"/>
+  <path d="M814 425h165" stroke="#aebbb8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M611 400c36-38 57-49 85-51" fill="none" stroke="#315c80" stroke-width="8" stroke-linecap="round" stroke-dasharray="3 19"/>
+  <circle cx="644" cy="375" r="12" fill="#bd9860"/>
+  <circle cx="676" cy="356" r="12" fill="#bd9860"/>
+  <circle cx="709" cy="350" r="12" fill="#bd9860"/>
+  <circle cx="1049" cy="478" r="47" fill="#e6d2aa" stroke="#172b46" stroke-width="8"/>
+  <path d="M1080 510 1142 572m-34-29 21-21m-40 2 20-20" fill="none" stroke="#172b46" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99 578h1060" stroke="#aebbb8" stroke-width="9" stroke-linecap="round"/>
+</svg>

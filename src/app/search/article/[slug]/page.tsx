@@ -1,8 +1,10 @@
-
+﻿
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { ArticleImage } from "@/components/article-image";
 import { notFound } from "next/navigation";
 import { categories, publishedEntries } from "@/data/editorial";
 import { canonicalMetadata, siteBaseUrl } from "@/lib/seo";
@@ -18,8 +20,10 @@ type Article = {
     heading: string;
     body: string | string[];
     sourceLinks?: { label: string; url: string }[];
+    internalLinks?: { label: string; href: string }[];
     table?: { caption: string; headers: string[]; rows: string[][] };
     checklist?: { heading: string; items: string[] };
+    image?: { src: string; alt: string; caption: string };
   }[];
   faqs: { question: string; answer: string }[];
   sources: { name: string; url: string }[];
@@ -46,12 +50,58 @@ const articles: Record<string, Article> = {
         checklist: { heading: "Before requesting window quotes", items: ["Record the room, window location and conditions when the problem appears.", "Photograph visible damage or condensation and note whether it is between panes or on a surface.", "Ask whether hardware, weatherstripping, glazing or a sealed unit can be repaired.", "For replacement, record the proposed window type, performance label, installation scope and disposal costs.", "Ask who is responsible for permits, flashing, air sealing and making good interior or exterior finishes."] },
       },
       {
+        heading: "Understanding window energy-efficiency ratings in Canada",
+        body: [
+          "Window labels use several ratings that describe different parts of performance. U-factor measures the rate at which heat transfers through the window; a lower value generally means less heat passes through. Energy Rating (ER) combines heat loss, air leakage and potential solar heat gain into one rating under the Canadian system; a higher ER generally indicates better overall energy performance. Solar Heat Gain Coefficient (SHGC) indicates how much solar heat enters through the window. The appropriate SHGC depends on the window's orientation, local climate, shading and whether reducing summer cooling needs is important.",
+          "ENERGY STAR certification is based on current Canadian criteria. Check the current NRCan criteria and searchable product listing for the exact model rather than relying only on a sales description or logo. Compare the certified performance of the complete window unit, not just centre-of-glass performance or the frame material. Climate, orientation, installation quality and air sealing around the opening all affect how a window performs in the home."
+        ],
+        sourceLinks: [
+          { label: "NRCan: window ratings and certification", url: "https://natural-resources.canada.ca/energy-efficiency/product-energy-ratings/ratings-certification" },
+          { label: "NRCan: ENERGY STAR windows, doors and skylights", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights" },
+          { label: "NRCan: searchable certified product list for windows", url: "https://spl-lpi.nrcan-rncan.gc.ca/en-US/product/?page=1&product=Windows" },
+        ],
+      },
+      {
         heading: "Understanding Roofing Materials",
         body: [
           "Asphalt shingles, metal roofing and other roofing systems differ in weight, installation details, maintenance and compatibility with the existing roof. A material that performs well on one house may not suit another roof's slope, structure, drainage details or exposure. Have the contractor explain the system as a whole, including underlayment, flashing, ventilation and the manufacturer's installation requirements.",
           "Do not compare proposals by material name alone. Ask each contractor to describe whether the quote includes removal of existing layers, replacement of damaged sheathing if found, ice and water protection where specified, flashing at penetrations, ventilation changes, cleanup and warranty terms. Local building and permit requirements depend on the project and municipality."
         ],
         table: { caption: "Roofing proposal comparison", headers: ["Question", "What to record"], rows: [["Scope", "Repair or full replacement; tear-off and disposal included?"], ["Materials", "Product and system components, specifications and colour"], ["Existing conditions", "How hidden damage is documented and priced if discovered"], ["Water management", "Flashing, valleys, penetrations and edge details"], ["Ventilation", "Whether existing ventilation is assessed and any changes explained"], ["Project terms", "Permits, insurance, schedule, payment milestones and written warranties"]] },
+      },
+      {
+        heading: "Compare common roofing materials",
+        body: [
+          "Roofing materials are parts of a roof assembly, and suitability depends on the roof structure, slope, local weather exposure, detailing and installer experience. Expected service life is not the same as a warranty period: product quality, installation, climate, ventilation, maintenance and exposure all affect how long a roof performs. Review the manufacturer's warranty terms and exclusions separately from any contractor workmanship warranty."
+        ],
+        table: {
+          caption: "Questions to consider when comparing common roofing materials",
+          headers: ["Roofing material", "Common characteristics", "Potential advantages", "Limitations and maintenance considerations", "What homeowners should check before choosing"],
+          rows: [
+            ["Asphalt shingles", "Individual overlapping shingles installed over roof sheathing and underlayment.", "Widely used on sloped roofs; individual areas may be repairable when matching products and qualified installers are available.", "Performance depends on product, fastening, ventilation and weather exposure. Inspect for wear or damage and follow the product's maintenance guidance.", "Confirm the exact product and system components, roof slope suitability, wind and ice details, underlayment, flashing, ventilation and warranty exclusions."],
+            ["Metal roofing", "Panels or sheets, including different profiles and seam systems, attached to a roof structure.", "Available in a range of panel profiles and finishes; suitable options depend on the roof design and product system.", "Panel type, fasteners, flashing and installation method matter. Snow shedding, noise, expansion and repair expertise should be considered for the specific product and site.", "Check structural suitability, attachment and underlayment requirements, snow and ice management, compatibility with roof penetrations, local installer experience and warranty coverage."],
+            ["Wood shingles or shakes", "Wood roofing pieces installed in overlapping courses; products and thickness vary.", "A natural material that can suit particular architectural styles when locally permitted and correctly installed.", "Moisture, shade, debris and weather exposure affect maintenance needs. Confirm fire-related rules and product suitability for the location; repairs may require installers familiar with the material.", "Check municipal or fire-safety requirements, ventilation, treatment and maintenance instructions, local availability of matching materials and the scope of the warranty."],
+            ["Slate or tile roofing", "Individual slate pieces or manufactured tiles installed as an overlapping roof covering; weight and profiles vary by product.", "Can provide a distinctive finish when the roof structure and installation system are designed for it.", "Weight, breakage, fastening and roof geometry can make installation and repairs more specialized. Confirm the structure can support the selected system and that qualified installers are available.", "Ask for a structural assessment, product-specific installation details, repair plan, availability of replacement pieces, local weather suitability and written warranty terms."],
+          ],
+        },
+        sourceLinks: [
+          { label: "CMHC Housing Design Catalogue: Materials Guide (roofing material selection and service-life variability)", url: "https://assets.cmhc-schl.gc.ca/sites/housing%20catalog/resources/housing-hesign-catalogue-materials-guide-en.pdf?rev=aafca114-08f0-4e87-af22-d8bfc18932c4" },
+        ],
+      },
+      {
+        heading: "Roof replacement planning checklist",
+        body: "Use this list to organize questions before approving a roof replacement. The contractor and local building department can confirm what applies to your roof and municipality.",
+        checklist: {
+          heading: "Before work begins and at close-out",
+          items: [
+            "Inspect and document the existing roof condition, including leaks, damaged areas and any visible deck concerns.",
+            "Ask whether attic ventilation and signs of moisture or condensation will be assessed, and what findings would change the scope.",
+            "Confirm the written scope for underlayment, flashing and ice-and-water protection, including where these are required by the design, product instructions or local rules.",
+            "Check local building requirements and ask who obtains permits or arranges any required inspection.",
+            "Compare written quotations with the same scope, materials, payment terms, change-order process and manufacturer and workmanship warranty terms.",
+            "Confirm debris cleanup and disposal, protection of the property, and how the completed work and any final inspection will be documented."
+          ],
+        },
       },
       {
         heading: "What Should Canadian Homeowners Consider?",
@@ -119,6 +169,22 @@ const articles: Record<string, Article> = {
         name: "Innovation, Science and Economic Development Canada — Home renovations",
         url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations",
       },
+      {
+        name: "Natural Resources Canada — Ratings and certification for windows, doors and skylights",
+        url: "https://natural-resources.canada.ca/energy-efficiency/product-energy-ratings/ratings-certification",
+      },
+      {
+        name: "Natural Resources Canada — ENERGY STAR windows, doors and skylights",
+        url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights",
+      },
+      {
+        name: "Natural Resources Canada — Searchable product list for windows",
+        url: "https://spl-lpi.nrcan-rncan.gc.ca/en-US/product/?page=1&product=Windows",
+      },
+      {
+        name: "CMHC Housing Design Catalogue — Materials Guide (developed by Ha/f Climate Design)",
+        url: "https://assets.cmhc-schl.gc.ca/sites/housing%20catalog/resources/housing-hesign-catalogue-materials-guide-en.pdf?rev=aafca114-08f0-4e87-af22-d8bfc18932c4",
+      },
     ],
     related: [
       { title: "Home Insulation Guide", slug: "home-insulation-guide" },
@@ -151,15 +217,41 @@ const articles: Record<string, Article> = {
           "Install manufacturer-recommended software updates, inspect power connections and replace batteries when necessary. Clean sensors and other components according to the product's maintenance instructions.",
       },
       {
+        heading: "Smart home maintenance schedule",
+        body: "Use this schedule as a general starting point, not a substitute for the manufacturer's instructions. Product-specific update, cleaning and battery guidance takes priority; do not replace batteries or equipment on a universal schedule when requirements differ.",
+        table: {
+          caption: "Routine checks for connected home devices",
+          headers: ["Frequency", "Maintenance checks"],
+          rows: [
+            ["Monthly", "Check device connectivity and unusual offline alerts. Review available security and firmware updates. Check camera, sensor and battery notifications."],
+            ["Quarterly", "Review user accounts and remove access no longer needed. Check device permissions and privacy settings. Inspect visible cables, plugs and equipment for damage. Test important automation routines."],
+            ["Every six months", "Review router and Wi-Fi settings. Check battery-powered sensors and backup batteries according to manufacturer guidance. Review device compatibility and manufacturer support notices."],
+            ["Annually", "Review the complete device inventory. Check whether devices still receive security updates. Review account recovery methods and household access. Consider replacing unsupported or insecure devices where appropriate."],
+          ],
+        },
+      },
+      {
         heading: "Troubleshoot Common Problems",
         body:
           "If a device stops responding, check its power supply, network connection and application settings. Restarting a device may help. Before resetting it to factory settings, review the manufacturer's support guidance because a reset may remove saved configurations.",
       },
       {
+        heading: "Troubleshooting common smart home problems",
+        body: [
+          "For example, if a smart thermostat stops responding in its mobile app, first check whether the thermostat has power and is operating normally at the device. Then check whether the home's Wi-Fi and internet work on another device, and confirm the thermostat is connected to the intended network. In the manufacturer's app, review the thermostat's status, required phone permissions, account sign-in and available app or firmware updates. A temporary service outage may also affect remote control.",
+          "Restart the thermostat or router only when appropriate and follow the manufacturer's instructions; avoid a factory reset until you understand what settings or routines it will erase. Check the exact model's compatibility and support documentation. If the problem persists, contact the manufacturer or a qualified technician rather than opening electrical equipment or bypassing controls. Cameras may show different symptoms, such as a missing live feed or notification delay. For a smart lock, keep an accessible physical key or other manufacturer-approved entry method and never rely solely on remote connectivity to enter the home."
+        ],
+      },
+      {
         heading: "Protect Your Connected Home",
         body: [
-          "Use a unique password for each important account, enable multi-factor authentication when available, and install updates through the manufacturer's official app or support process. Review which household members and third-party services can access cameras, locks, speakers and location data. Remove old users and devices when you sell or give them away.",
-          "A separate guest Wi-Fi network can reduce how directly visitor devices interact with computers or storage on your main network, if your router supports it. Check the product's support period before purchase; if updates end, review the manufacturer's mitigation advice and consider replacing a device that controls an important function."
+          "Use a strong, unique password for each important account, enable multi-factor authentication when available, and install firmware and app updates through the manufacturer's official process. Before choosing a device, review what personal information it collects, how that information is used or shared, how long it is retained and whether it can be deleted. Review which household members and third-party services can access cameras, locks, speakers and location data.",
+          "If your router supports it, consider placing smart devices on a guest or separate network from computers and storage. Check how long the manufacturer expects to provide security updates; if support ends, review its mitigation guidance and consider replacing a device that controls an important function. Before selling, recycling or disposing of a device, remove account access and follow the manufacturer's instructions to erase stored information and restore factory settings."
+        ],
+        sourceLinks: [
+          { label: "Office of the Privacy Commissioner: smart devices and your privacy", url: "https://www.priv.gc.ca/en/privacy-topics/technology/02_05_d_72_iot/" },
+          { label: "Office of the Privacy Commissioner: reducing Internet of Things privacy risk", url: "https://www.priv.gc.ca/en/privacy-topics/technology/info-c_iot/" },
+          { label: "Innovation, Science and Economic Development Canada: consumer IoT checklist", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/connected-consumer/internet-things-iot-checklist-consumers" },
         ],
         checklist: { heading: "Connected-device security review", items: ["Change default device and router administrator passwords.", "Turn on automatic updates where the manufacturer supports them, or schedule regular checks.", "Enable multi-factor authentication for accounts that offer it.", "Review camera, microphone, location and household-member access permissions.", "Remove devices and accounts you no longer use, and factory-reset devices before transfer.", "Check whether the manufacturer still provides security updates and support."] },
       },
@@ -170,6 +262,30 @@ const articles: Record<string, Article> = {
           "Look beyond the feature list. Ask how long security updates are expected, what functions require a cloud account or paid subscription, whether the core feature works when the internet is down, and how stored recordings or household data can be deleted. A device that depends on an unsupported service may lose important features even when its hardware still works. These questions are useful before purchase and again when a manufacturer announces an end-of-support date."
         ],
         checklist: { heading: "Before connecting a new device", items: ["Confirm compatibility using the exact model and existing system details.", "Check which features require internet, a hub, account or subscription.", "Review data collection, sharing, deletion and offline behaviour.", "Find the manufacturer's stated support and security-update period.", "Save setup instructions and recovery steps in a secure place."] },
+      },
+      {
+        heading: "Understanding smart home connectivity",
+        body: [
+          "Smart devices use different ways to communicate. A device's wireless logo does not guarantee that it will work with every router, hub or app. Check the exact model's compatibility with the equipment and platform already in your home before buying. Depending on the technology and device, setup or control may require a hub, border router or compatible controller.",
+          "Ask which functions work locally when the internet is unavailable, and which depend on a manufacturer's app or cloud service. Manufacturer support and firmware updates also matter: confirm how long updates are expected and how the device behaves when support ends."
+        ],
+        table: {
+          caption: "Common smart home connection technologies",
+          headers: ["Technology", "In plain language", "What to check"],
+          rows: [
+            ["Wi-Fi", "Connects devices to a home network and often to the internet.", "Confirm the device supports your router's network settings and coverage in its intended location."],
+            ["Bluetooth", "Provides short-range wireless communication, often for pairing or nearby device control.", "Check the phone, device and app requirements and whether Bluetooth must remain enabled for a feature."],
+            ["Zigbee", "A low-power wireless protocol commonly used by home sensors, lights and other connected devices.", "Many products need a compatible hub or coordinator. Check the exact device and hub support; Zigbee branding alone does not guarantee every feature works together."],
+            ["Z-Wave", "A low-power wireless technology used by many home automation products, including sensors, lighting controls and locks.", "A compatible hub or controller is generally needed. Confirm product, controller and regional compatibility before purchase."],
+            ["Matter", "A smart home interoperability standard intended to help compatible devices from different manufacturers work together.", "Check the Matter version, supported device functions and required controller or network equipment. Matter support does not guarantee that every feature works across every app or product combination."],
+          ],
+        },
+        sourceLinks: [
+          { label: "Bluetooth SIG: Bluetooth technology", url: "https://www.bluetooth.com/communicating-supported-bluetooth-functionality/" },
+          { label: "Connectivity Standards Alliance: Matter FAQs", url: "https://csa-iot.org/all-solutions/matter/matter-faq/" },
+          { label: "Connectivity Standards Alliance: Zigbee", url: "https://csa-iot.org/all-solutions/zigbee/" },
+          { label: "Z-Wave Alliance: consumer guide to devices and hubs", url: "https://z-wavealliance.org/for-consumers/" },
+        ],
       },
       {
         heading: "Keep a simple device and account inventory",
@@ -220,6 +336,30 @@ const articles: Record<string, Article> = {
         name: "Canadian Centre for Cyber Security — Router security best practices",
         url: "https://www.cyber.gc.ca/en/guidance/routers-cyber-security-best-practices-itsap80019",
       },
+      {
+        name: "Office of the Privacy Commissioner of Canada — Smart devices and your privacy",
+        url: "https://www.priv.gc.ca/en/privacy-topics/technology/02_05_d_72_iot/",
+      },
+      {
+        name: "Office of the Privacy Commissioner of Canada — Internet of Things privacy risk",
+        url: "https://www.priv.gc.ca/en/privacy-topics/technology/info-c_iot/",
+      },
+      {
+        name: "Connectivity Standards Alliance — Matter FAQs",
+        url: "https://csa-iot.org/all-solutions/matter/matter-faq/",
+      },
+      {
+        name: "Bluetooth SIG — Bluetooth technology",
+        url: "https://www.bluetooth.com/communicating-supported-bluetooth-functionality/",
+      },
+      {
+        name: "Connectivity Standards Alliance — Zigbee",
+        url: "https://csa-iot.org/all-solutions/zigbee/",
+      },
+      {
+        name: "Z-Wave Alliance — Consumer guide to devices and hubs",
+        url: "https://z-wavealliance.org/for-consumers/",
+      },
     ],
     related: [
       { title: "Home Heating Guide", slug: "home-heating-guide" },
@@ -245,6 +385,36 @@ const articles: Record<string, Article> = {
           "A system label alone cannot tell you what replacement is suitable. Before changing equipment, ask a qualified HVAC contractor to assess the home's heat-loss needs, distribution system, electrical capacity, ventilation and any backup requirements. Request a written explanation of sizing assumptions and what work is included."
         ],
         table: { caption: "Questions to ask about the system already in your home", headers: ["System", "Useful starting questions"], rows: [["Forced-air furnace", "When was it last serviced? Are filters, ducts, controls and venting in good condition?"], ["Boiler or hydronic heat", "Which zones and emitters are served? Are there leaks, air or balancing issues?"], ["Electric baseboards", "Are thermostats working, and are rooms consistently comfortable?"], ["Heat pump", "What are the model's operating limits, maintenance schedule and backup arrangements?"]] },
+      },
+      {
+        heading: "Compare common home heating systems",
+        body: [
+          "The right comparison depends on the home, climate, available energy services and how heat can be distributed. A qualified heating professional can assess system sizing, the building and any existing equipment before you compare proposals."
+        ],
+        table: {
+          caption: "Common heating-system characteristics to discuss with a qualified installer",
+          headers: ["Heating system", "How it works", "Potential advantages", "Limitations and considerations", "Suitable applications"],
+          rows: [
+            ["Natural gas and propane furnaces", "A burner heats air, which a blower distributes through ducts.", "Can work with existing forced-air ducts; may use natural gas from a utility or delivered propane, depending on local availability.", "Requires fuel supply, combustion venting and appropriate maintenance. Fuel rates vary by location. A furnace does not provide cooling by itself; separate or paired cooling equipment may be needed.", "Homes with suitable ductwork and a reliable local gas or propane supply. A professional should assess venting, equipment condition and heat requirements."],
+            ["Electric baseboard heating", "Electric resistance elements heat rooms directly, usually with individual thermostats.", "Does not require ducts or a central boiler and can provide room-by-room control where electrical capacity is adequate.", "Operating costs depend on local electricity rates and use. It does not provide central cooling, and room layout and heat distribution affect comfort. Electrical work should be assessed by a qualified professional.", "Smaller homes, additions, individual rooms or properties where ductwork is impractical, subject to utility rates and electrical capacity."],
+            ["Air-source heat pumps, including cold-climate models", "The system transfers heat between outdoor air and the home; some models can reverse operation to provide cooling.", "May connect to ducts or serve rooms through ductless indoor units. One system may provide both heating and cooling.", "Capacity and operation vary with the model and outdoor temperature. Ask whether supplemental heat is needed, how existing ducts or electrical service fit, and what maintenance and installation work are required.", "Homes where the chosen model and distribution design suit the local winter climate and the building. Have a qualified contractor assess sizing, placement and backup arrangements."],
+            ["Ground-source (geothermal) heat pumps", "A heat pump exchanges heat with a buried ground loop or another suitable ground source.", "Can provide heating and, in many designs, cooling; the ground loop is not exposed to outdoor air temperature in the same way as an air-source unit.", "Installation involves designing and installing a ground loop, with site access, ground conditions, property layout and project scope affecting feasibility. Requires specialist design, installation and ongoing equipment maintenance.", "Properties where the site and project can accommodate a suitable ground loop and a qualified contractor confirms that the design fits the home."],
+          ],
+        },
+        sourceLinks: [
+          { label: "NRCan: heating and cooling with a heat pump", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump" },
+          { label: "NRCan: heat pump types, sizing and installation", url: "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps" },
+        ],
+      },
+      {
+        heading: "What affects home heating costs?",
+        body: [
+          "Operating costs depend on the home's size, insulation and air leakage; local climate and winter temperatures; equipment efficiency, sizing and condition; local fuel and electricity rates; thermostat settings and household use; and the condition of ducts or other heat-distribution equipment. A drafty home, a system that is poorly matched to the building or a damaged distribution system can affect comfort and energy use.",
+          "When comparing options, ask for an estimate of annual energy use using assumptions that reflect your home, then apply the relevant local utility rates and rate structure. Compare expected operating costs and the work included over the equipment's life, not purchase prices alone. Estimates are not guarantees; actual use and bills depend on weather, rates, household choices and how the system is installed and maintained."
+        ],
+        sourceLinks: [
+          { label: "NRCan: heating equipment and operating-cost considerations", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/heating-equipment-residential-use" },
+        ],
       },
       {
         heading: "Improve Heating Efficiency",
@@ -313,6 +483,18 @@ const articles: Record<string, Article> = {
         name: "Government of Canada — Facts about electric heat pumps",
         url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/heat-pumps/find-facts-about-electric-heat-pumps.html",
       },
+      {
+        name: "Natural Resources Canada — Heating and cooling with a heat pump",
+        url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump",
+      },
+      {
+        name: "Natural Resources Canada — Heating equipment for residential use",
+        url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/heating-equipment-residential-use",
+      },
+      {
+        name: "Natural Resources Canada — Heat pumps",
+        url: "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/heat-pumps",
+      },
     ],
     related: [
       { title: "Home Insulation Guide", slug: "home-insulation-guide" },
@@ -338,6 +520,20 @@ const articles: Record<string, Article> = {
           "Compare the assembly, not just the insulation: air control, moisture movement, vapour control, thermal bridging and ventilation all affect durability. In older homes, avoid disturbing unknown insulation or finishes until you understand potential hazards and have an appropriate assessment."
         ],
         table: { caption: "Questions before choosing an insulation approach", headers: ["Location or condition", "What to assess"], rows: [["Attic", "Existing depth and condition, air leaks from below, ventilation and moisture signs"], ["Exterior wall", "Wall construction, wiring, moisture exposure and how cavities can be accessed"], ["Basement or crawlspace", "Water entry, drainage, foundation condition and whether work is interior or exterior"], ["Any older assembly", "Potential hazardous materials and safe assessment before disturbance"]] },
+      },
+      {
+        heading: "Understanding R-value",
+        body: [
+          "R-value measures an insulation material's resistance to heat flow; a higher R-value generally means greater resistance. Canadian product information may show R-value or its metric equivalent, RSI. Compare the product label and manufacturer specifications at the thickness and installation method being considered. Do not assume every fibreglass, mineral wool, cellulose or rigid-foam product has the same R-value per inch; formulations and product designs vary.",
+          "A label describes the product under specified conditions, not the performance of the whole wall, attic or floor after installation. Gaps, compressed or uneven insulation, moisture, air leakage and thermal bridges such as framing can reduce the assembly's effective performance. Ask how the proposed insulation fits with air, water, vapour and ventilation control in the complete assembly."
+        ],
+        sourceLinks: [{ label: "Natural Resources Canada: R-value, RSI and insulation installation", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" }],
+      },
+      {
+        heading: "Compare common insulation materials",
+        body: ["The table is a starting point for questions, not a product ranking. The right material depends on the location, assembly, product specifications, moisture conditions and installation details. Follow the manufacturer's instructions and confirm local requirements before work begins."],
+        table: { caption: "Practical comparison of common home insulation materials", headers: ["Material", "Typical home uses", "Potential strengths", "Limitations and installation considerations"], rows: [["Fibreglass", "Batts in accessible wall or ceiling cavities; loose-fill products in suitable attic spaces.", "Available in batt and loose-fill forms; batts can be cut to fit accessible cavities.", "Gaps and compression reduce the intended resistance. Loose-fill must be installed evenly and to the manufacturer's specified depth or density; follow handling and protective-equipment guidance."], ["Mineral wool", "Batts or loose-fill in suitable wall, attic, roof or floor cavities; some products are made as rigid boards.", "Product forms can suit different cavity or board applications; some products are classified as non-combustible.", "Properties differ by product and form. Fit it without gaps or compression, check the exact product specifications, and confirm local requirements for locations such as near chimneys."], ["Cellulose", "Usually loose-fill, including blown attic applications and appropriately designed dense-pack wall retrofits.", "Small fibres can fill around some cavity obstructions such as wiring and nails when installed for the application.", "Installation density and technique matter; poorly installed loose-fill may settle and leave voids. Blown installation can create dust, so use appropriate containment and follow product safety instructions."], ["Rigid foam", "Board layers in selected wall, roof or foundation assemblies, often where a continuous layer or limited space is part of the design.", "Can provide substantial resistance for its thickness and, when designed as a continuous layer, can reduce framing-related thermal bridging.", "Boards need careful fitting and joint treatment. Products differ in moisture and vapour behaviour. Plastic-based rigid-board insulation installed on interior surfaces must be covered with a fire-resistant material, such as gypsum board (drywall), where required by applicable building-code provisions. Confirm the product instructions and local code requirements before installation."]] },
+        sourceLinks: [{ label: "Natural Resources Canada: insulation materials, R-values and installation considerations", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" }],
       },
       {
         heading: "Why Air Sealing Matters",
@@ -420,18 +616,234 @@ type Props = {
 };
 
 const expansionArticles: Record<string, Article> = {
+  "first-time-home-buyer-guide-canada": {
+    title: "First-Time Home Buyer Guide in Canada",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "A practical, step-by-step guide to planning a first home purchase in Canada, from setting a budget and arranging financing to reviewing an offer, closing and moving in.",
+    published: "November 17, 2026",
+    readTime: "12 min read",
+    introduction: "Buying a first home is a sequence of decisions, not just a mortgage application. You will need to decide what fits your household, plan for the down payment and other cash costs, arrange financing, evaluate a specific property, understand the purchase agreement and prepare for closing. The legal process, taxes, forms and available programs differ by province or territory. This guide is a starting point for organizing those decisions; confirm current rules and contract terms with the authorities and professionals responsible for your transaction.",
+    sections: [
+      {
+        heading: "Decide whether homeownership fits your plans",
+        body: [
+          "Start with the home and life you need rather than an advertised purchase price. Consider how long you expect to stay, the kind of space and location you need, commuting and service access, and whether your household can manage repairs and ongoing responsibilities. Buying can provide stability and control over a property, but it also ties up savings and exposes the owner to maintenance, tax, insurance and market changes. A purchase is not automatically less expensive than renting over every time horizon.",
+          "A useful test is to compare a realistic ownership budget with your current household budget, including irregular expenses. If a lender's maximum approval would leave no room for property costs or a reserve for an unexpected repair, set a lower personal price ceiling. The lender's calculation answers whether the application may meet its criteria; it does not determine what feels manageable for your household."
+        ],
+        checklist: {
+          heading: "Before you start looking",
+          items: [
+            "Write down the location, home type and features your household needs now and may need soon.",
+            "Separate essential requirements from preferences that can change the price or location.",
+            "Estimate the full monthly ownership cost, not only principal and interest.",
+            "Consider income changes, existing debt, planned expenses and how much cash you want left after closing.",
+            "Discuss how shared ownership costs and decisions would be handled if buying with another person."
+          ]
+        },
+        sourceLinks: [
+          { label: "CMHC: Homebuying Step by Step", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
+          { label: "FCAC: Buying a home", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }
+        ]
+      },
+      {
+        heading: "Build a budget for monthly costs and cash to close",
+        body: [
+          "A mortgage payment is only one part of owning a home. Estimate property tax, home insurance, electricity and other utilities, heating, condominium or strata fees where applicable, transportation, regular maintenance and repairs. Some costs are billed monthly, some annually and others arrive unexpectedly. Use actual local tax information, utility estimates and insurance quotations where available instead of assuming a national average.",
+          "Keep purchase-day funds separate from the money you will need after possession. Closing costs may include legal or notarial services, registration, property or land transfer taxes where applicable, inspections, appraisal, title-related charges, adjustments for prepaid taxes or utilities, and moving or service connection costs. Which costs apply and when they are due depends on the property, lender, province or territory, and municipality.",
+          "For example, a buyer may have enough saved for the planned down payment but not enough for the deposit timing, legal bill, applicable transfer tax, moving costs and an early repair. A cash-to-close worksheet can reveal that gap before an offer is made. Ask each professional for a current estimate and keep a contingency appropriate to your circumstances; do not rely on one general percentage as a quote for your transaction."
+        ],
+        table: {
+          caption: "Cash-to-close planning worksheet",
+          headers: ["Cost to investigate", "What to confirm", "Your estimate"],
+          rows: [
+            ["Down payment and deposit", "Required amount, source of funds, deposit deadline and how the deposit is credited at closing", ""],
+            ["Legal, notarial and registration costs", "Who will act on the transfer and mortgage, disbursements, registration and payment timing", ""],
+            ["Property or land transfer taxes", "Whether provincial, territorial or municipal taxes apply and whether a current rebate or exemption may fit", ""],
+            ["Inspection, appraisal or specialist review", "Which inspections the buyer wants and whether the lender requires an appraisal", ""],
+            ["Insurance and closing adjustments", "When home insurance must start and any tax, utility, fee or other adjustments", ""],
+            ["Moving and immediate setup", "Movers or vehicle rental, utility connections, locks, essential supplies and immediate maintenance", ""],
+            ["Cash remaining after possession", "A household reserve for routine ownership costs and unexpected needs", ""]
+          ]
+        },
+        sourceLinks: [
+          { label: "FCAC: Buying a home and common closing-cost categories", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }
+        ]
+      },
+      {
+        heading: "Plan the down payment and understand mortgage loan insurance",
+        body: [
+          "A down payment is the part of the purchase price you pay from your own funds or another permitted source; the mortgage finances the remaining amount and may include eligible costs. Minimum down-payment rules are linked to purchase price and financing eligibility. When the down payment is below 20%, mortgage loan insurance is commonly required for eligible mortgages. This insurance protects the lender against certain default losses, not the homeowner. Its availability, premium and eligibility depend on the property, borrower, insurer and current rules. Confirm the amount with the lender and mortgage insurer before relying on a calculation.",
+          "A deposit is different from the total down payment. It is an amount specified in the offer and usually due on the schedule in the agreement. The agreement and local practice determine who holds it, how it is handled and how it is credited toward the purchase funds. Make sure the deposit deadline and the availability of those funds fit your plan.",
+          "Ask the lender which down-payment sources it accepts and what proof it needs. A gift, account transfer, sale proceeds or borrowed funds may be treated differently by the lender or insurer. Do not move or borrow funds on the assumption they will be accepted; disclose the source and get instructions before committing."
+        ],
+        sourceLinks: [
+          { label: "CMHC: mortgage loan insurance for home purchases", url: "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase" }
+        ]
+      },
+      {
+        heading: "Check federal programs and provincial or territorial differences",
+        body: [
+          "Federal savings programs have eligibility, contribution, withdrawal and reporting rules. The First Home Savings Account (FHSA) is a registered plan: eligible contributions are generally deductible and qualifying withdrawals for a qualifying first home are tax-free, subject to CRA rules and participation limits. The CRA currently lists first-year participation room of $8,000 and a lifetime limit of $40,000; room depends on when an account is opened and what has already been contributed or transferred. Check your CRA account and current CRA guidance before contributing or withdrawing.",
+          "The Home Buyers' Plan (HBP) allows an eligible participant to withdraw from an RRSP for a qualifying home. As checked on November 17, 2026, the CRA lists a withdrawal limit of $60,000 and temporary repayment relief for first withdrawals made from January 1, 2026, through December 31, 2028. HBP withdrawals are not a grant: amounts generally have to be repaid under the program rules, and amounts not repaid as required may have tax consequences. FHSA and HBP eligibility use their own definitions and conditions; CRA says both may be used for the same home only when the requirements for each are met.",
+          "Provinces and territories may have their own first-buyer tax relief or other programs, each with separate definitions, property conditions, deadlines and application steps. Land or property transfer taxes and registration charges also differ by jurisdiction, and some municipalities have additional charges. A program described as ‘first-time buyer’ may not use the same definition as the federal FHSA or HBP. Verify the current program with the relevant provincial, territorial or municipal government before including it in your budget."
+        ],
+        sourceLinks: [
+          { label: "CRA: First Home Savings Account", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html" },
+          { label: "CRA: FHSA contribution and participation limits", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html" },
+          { label: "CRA: Home Buyers' Plan", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html" },
+          { label: "FCAC: Federal and provincial or territorial home-buying programs", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }
+        ]
+      },
+      {
+        heading: "Prepare your mortgage application and get pre-approved",
+        body: [
+          "A lender or mortgage broker may review income, employment, assets, debts, credit history, down-payment funds and expected housing costs. Gather identification, recent pay information, tax documents if requested, account statements, and details of current debts. If you are self-employed, have variable income, recently changed jobs or receive funds from another source, ask what documentation will be required before you make an offer.",
+          "Pre-approval is an early assessment based on information available at that time. It may estimate a borrowing range and include a rate hold with conditions and an expiry date, but it does not guarantee final approval for a particular property. The lender can still verify your information, assess the home and require an appraisal or additional documents. A qualifying-rate assessment may also affect the amount for which you qualify; ask the lender which current rules apply to your application.",
+          "Compare written offers beyond the rate. Record the term, amortization, payment amount and frequency, fixed or variable structure, fees, prepayment privileges, portability, rate-hold conditions and the cost of changing or ending the contract early. Keep your own budget below the lender's maximum if that is what your expenses and comfort level require. Avoid taking on new credit or changing employment without discussing the effect with your lender while approval is in progress."
+        ],
+        checklist: {
+          heading: "Questions for a lender or mortgage broker",
+          items: [
+            "What does this pre-approval confirm, and what remains subject to final review?",
+            "What is the rate-hold period, what conditions apply and can it be extended?",
+            "Which documents will you need for my income, debts and down-payment source?",
+            "What payment and qualifying assumptions are being used?",
+            "Which fees, mortgage loan insurance costs and optional products could apply?",
+            "What are the prepayment, portability and early payout terms?",
+            "If I change the purchase price or property type, what must be reassessed?"
+          ]
+        },
+        sourceLinks: [
+          { label: "FCAC: Getting pre-approved for a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" },
+          { label: "FCAC: Preparing to get a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html" },
+          { label: "FCAC: Choosing a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" }
+        ]
+      },
+      {
+        heading: "Search for a home and evaluate the property",
+        body: [
+          "Turn your budget and needs into a short list of property requirements. When comparing homes, consider the condition of the roof, windows, heating and plumbing, the age and maintenance history of major systems, and the cost of any work you may need. Check location-specific matters such as transit, services, drainage, access and local rules through the appropriate authorities. A listing description is not a substitute for documents, inspection or independent verification.",
+          "For a condominium or strata property, include monthly fees, what the corporation maintains and insures, and the documents and financial information a buyer should review. The document names, disclosure rights and deadlines differ by jurisdiction. Have the appropriate professional explain the records and any legal or financial concerns before you waive a related condition or commit to the purchase.",
+          "A home inspection can help identify visible concerns within the inspector's scope, but it is not a guarantee against hidden defects and does not replace specialist review where needed. Ask what areas will be inspected, what is excluded, whether the home can be accessed safely, and how urgent findings should be assessed. A roof, electrical, structural, well, septic or environmental issue may need a separate qualified professional."
+        ],
+        sourceLinks: [
+          { label: "CMHC: Homebuying Step by Step guide and inspection resources", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
+          { label: "CMHC: Condominium buyer's guide", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium" }
+        ]
+      },
+      {
+        heading: "Make an offer and understand its conditions",
+        body: [
+          "An offer to purchase—also called an agreement of purchase and sale in many places—is a legal contract once accepted according to its terms. It commonly records the parties, property, price, deposit, included items, closing date, expiry and any conditions. Forms and required terms vary across Canada. Before signing, understand every clause, deadline, deposit obligation and consequence if a condition is not fulfilled.",
+          "A buyer may ask for conditions such as satisfactory financing, an inspection or review of condominium documents. The exact wording matters: it should identify what must happen, who must give notice, how and by when. A pre-approval alone is not final financing approval. If a condition is missed or not properly fulfilled, the outcome depends on the agreement and applicable law. Ask a real estate lawyer or notary to explain legal terms you do not understand; a real estate professional can explain their role and local process.",
+          "Do not assume that removing a condition is a routine way to make an offer stronger. It can leave you exposed to costs or legal obligations if financing, inspection or document review reveals a problem. Do not waive a protection unless you understand the specific risk and have obtained appropriate advice."
+        ],
+        table: {
+          caption: "Offer details to review before signing",
+          headers: ["Offer item", "What to confirm"],
+          rows: [
+            ["Property and included items", "Legal/civic description, parking or storage rights, appliances and fixtures included or excluded"],
+            ["Price, deposit and deadlines", "Amount, payment method, who holds the deposit, due date and how it is credited at closing"],
+            ["Closing and possession", "Completion date, possession timing and any arrangements for keys or occupancy"],
+            ["Conditions", "What must be satisfied, by whom, notice method and exact deadline"],
+            ["Documents and approvals", "Financing, inspection, title, condominium or other property-specific review and required professional advice"],
+            ["Changes or termination", "How amendments must be made and what the written agreement says if a condition is not met"]
+          ]
+        },
+        sourceLinks: [
+          { label: "CMHC: Making an offer to purchase a home", url: "https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/resources-for-mortgage-professionals/making-offer-purchase-a-home" },
+          { label: "CMHC: Homebuying Step by Step", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" }
+        ]
+      },
+      {
+        heading: "Complete due diligence, final financing and legal work",
+        body: [
+          "Once the offer is accepted, track each condition and document deadline in writing. Book any agreed inspection or review promptly, provide the signed agreement and property documents to the lender, and respond to requests for updated income or account information. The lender may assess the property's value and suitability separately from your personal qualification. Do not assume that the amount shown in a pre-approval will be advanced for every property.",
+          "Choose a lawyer or notary who handles residential conveyancing in the jurisdiction where the property is located. Their work commonly includes reviewing title and transaction documents, coordinating mortgage instructions, calculating funds required to close, registering the transfer and mortgage, and completing the exchange of funds. The professional's exact role and the process differ by province or territory; Quebec commonly uses notaries for real-estate transactions. Ask what work is included, what disbursements are extra and when cleared funds are due.",
+          "Arrange home insurance for the effective date required by your lender and transaction. Review the closing statement for the remaining down payment, legal and registration charges, applicable taxes, and adjustments for items such as property tax or utilities already paid by the seller. Ask your lawyer or notary to explain any amount you do not recognize. Confirm the title, possession and key-release arrangements through the closing professional rather than relying on an informal message."
+        ],
+        checklist: {
+          heading: "Before closing day",
+          items: [
+            "Confirm all offer conditions and notices were handled within the written deadlines.",
+            "Obtain final lender approval and confirm mortgage funds and signing requirements.",
+            "Ask the lawyer or notary for a current statement of funds required and payment instructions.",
+            "Arrange home insurance for the required start date and provide proof if requested.",
+            "Review the closing statement, adjustments and registration details with your legal professional.",
+            "Use independently verified payment instructions and confirm any change by a known phone number to reduce fraud risk.",
+            "Confirm when possession begins and how keys will be released."
+          ]
+        },
+        sourceLinks: [
+          { label: "FCAC: Home-buying steps and closing costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }
+        ]
+      },
+      {
+        heading: "Plan the move and your first weeks as an owner",
+        body: [
+          "After closing, keep the signed purchase documents, mortgage agreement, insurance policy, inspection report, warranties, receipts and service records together. Record utility meter readings where relevant, confirm account transfers and address changes, and locate shut-offs and equipment manuals. If you plan immediate work, check permit requirements and contractor scope with the municipality and qualified trades before starting.",
+          "Make a simple maintenance record for recurring service, seasonal observations and repairs. The first year often reveals how the home uses energy and where routine care is needed. Use the records to ask informed questions of contractors and your insurer; do not assume that a prior owner's maintenance history or an inspection report transfers responsibility for future conditions."
+        ],
+        checklist: {
+          heading: "First-week home checklist",
+          items: [
+            "Confirm electricity, water, heating fuel, internet and other service accounts are active in your name.",
+            "Update your address with relevant government agencies, financial institutions, insurers and service providers.",
+            "Store the purchase, mortgage, insurance, inspection and warranty documents securely.",
+            "Find the main water shut-off, electrical panel, heating controls and smoke or carbon-monoxide alarms.",
+            "Record maintenance needs and ask qualified professionals about urgent or safety-related findings.",
+            "Check municipal waste, snow, parking and property-maintenance information for your address."
+          ]
+        },
+        sourceLinks: [
+          { label: "CMHC: Homebuying Step by Step workbook and checklist", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" }
+        ]
+      }
+    ],
+    faqs: [
+      { question: "Does mortgage pre-approval guarantee I can buy a particular home?", answer: "No. A pre-approval is an early assessment. The lender still verifies your information and assesses the specific property, financing terms and any conditions before final approval." },
+      { question: "How much should I save beyond the down payment?", answer: "There is no single amount that fits every purchase. Estimate legal and registration costs, applicable transfer taxes, inspections, appraisal, insurance, closing adjustments and moving expenses using current local estimates. Keep funds available for costs after possession as well." },
+      { question: "Are first-time home buyer programs the same across Canada?", answer: "No. Federal programs such as the FHSA and HBP have their own eligibility and tax rules. Provinces, territories and sometimes municipalities may offer separate programs with different definitions, property criteria and deadlines. Verify each program with its administering authority." },
+      { question: "Can I use both an FHSA and the Home Buyers' Plan?", answer: "The CRA says eligible buyers may use both for the same qualifying home if they meet the conditions for each. Contributions, withdrawals, participation room, reporting and HBP repayment rules are separate, so check current CRA guidance before acting." },
+      { question: "Should I include a financing or inspection condition in an offer?", answer: "Conditions can address financing, inspection or other due diligence, but their wording, notice rules and deadlines matter. The right terms depend on the property and local law. Get advice before signing or waiving a condition; a pre-approval is not final financing." },
+      { question: "Do I need a lawyer or notary to buy a home?", answer: "A legal professional commonly handles title transfer, mortgage registration and closing funds. The role and requirements differ by province or territory; confirm the appropriate professional and process for the property's location." },
+      { question: "Are closing costs the same in every province?", answer: "No. Legal and registration processes, property or land transfer taxes, rebates and other charges vary by province or territory and may also vary by municipality and transaction. Ask the local authorities and your lawyer or notary for current estimates." }
+    ],
+    sources: [
+      { name: "Canada Mortgage and Housing Corporation — Homebuying Step by Step", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
+      { name: "Canada Mortgage and Housing Corporation — Making an offer to purchase a home", url: "https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/resources-for-mortgage-professionals/making-offer-purchase-a-home" },
+      { name: "Financial Consumer Agency of Canada — Buying a home", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" },
+      { name: "Financial Consumer Agency of Canada — Getting pre-approved for a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" },
+      { name: "Financial Consumer Agency of Canada — Preparing to get a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html" },
+      { name: "Canada Mortgage and Housing Corporation — CMHC Purchase mortgage loan insurance", url: "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase" },
+      { name: "Canada Revenue Agency — First Home Savings Account", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html" },
+      { name: "Canada Revenue Agency — FHSA participation room", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html" },
+      { name: "Canada Revenue Agency — Home Buyers' Plan", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html" },
+      { name: "Canada Mortgage and Housing Corporation — Condominium buyer's guide", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium" }
+    ],
+    related: [
+      { title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" },
+      { title: "Home Insurance in Canada", slug: "home-insurance-canada" },
+      { title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" },
+      { title: "Home Heating Guide for Canadian Homeowners", slug: "home-heating-guide" },
+      { title: "Home Inspection Guide in Canada", slug: "home-inspection-guide-canada" }
+    ]
+  },
   "understanding-mortgages-canada": {
     title: "Understanding Mortgages in Canada", category: "MORTGAGES & HOME LOANS", description: "A plain-language introduction to Canadian mortgage terms, rates, qualification and the questions to ask before signing.", published: "November 13, 2026", readTime: "7 min read",
     introduction: "A mortgage is a loan secured against a property. To compare offers well, separate the contract term from the amortization period, understand how the rate can change, and look at the cost of changing or ending the contract early. A pre-approval is an early estimate based on information available at the time; it is not a promise that a lender will finance a particular home. This guide gives you a practical way to organize questions and documents before speaking with lenders or a mortgage professional.",
     sections: [
-      { heading: "Mortgage term, amortization and payment", body: ["The term is the period the current mortgage contract is in effect. The amortization period is the projected time to repay the full balance if the scheduled payments and assumptions continue. Many borrowers have several terms during one amortization period, so renewal is a decision point rather than the end of the original repayment plan.", "A longer amortization generally spreads repayment over more time and can lower scheduled payments, while increasing the time interest accrues. Your actual payment also depends on the balance, rate, payment frequency and contract terms. Ask the lender to show how much of a sample payment goes to principal and interest and how the balance changes under the offered schedule."] },
+      { heading: "Mortgage term, amortization and payment", body: ["The term is the period the current mortgage contract is in effect. The amortization period is the projected time to repay the full balance if the scheduled payments and assumptions continue. Many borrowers have several terms during one amortization period, so renewal is a decision point rather than the end of the original repayment plan.", "A longer amortization generally spreads repayment over more time and can lower scheduled payments, while increasing the time interest accrues. Your actual payment also depends on the balance, rate, payment frequency and contract terms. Ask the lender to show how much of a sample payment goes to principal and interest and how the balance changes under the offered schedule.", "Hypothetical payment illustration (not a current market quote): assume a $400,000 mortgage principal, a fixed nominal annual rate of 5.00% compounded semi-annually, a 25-year amortization and monthly payments. Using the Canadian semi-annual compounding convention converted to a monthly rate, the estimated principal-and-interest payment is about $2,326.42 per month. If that same rate and payment continued for all 25 years with no prepayments, total payments would be about $697,925.98, including about $297,925.98 in interest. This excludes property tax, utilities, home insurance, mortgage loan insurance, lender or legal fees and any renewal-rate changes; a lender's calculation and contract may differ. Use the FCAC calculator with your own assumptions before relying on a payment estimate."], sourceLinks: [{ label: "FCAC mortgage calculator", url: "https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MC-CH-eng.aspx" }] },
         { heading: "Fixed and variable rates", body: ["A fixed rate stays unchanged for the agreed term. A variable rate can move according to the contract and its reference rate. A variable-rate mortgage may have an adjustable payment, or a payment that stays fixed while the share applied to interest changes. With the latter, a rate increase can slow repayment and may trigger a contract-specific payment or balance threshold.", "Compare the consequences rather than trying to predict rate movements. Ask how often the rate can change, what drives the change, how much notice you receive, whether the payment changes automatically, and what happens if the payment no longer covers the interest. The lender's documents should define any trigger rate, trigger point or required payment increase that applies to that product."] },
+        { heading: "Compare common mortgage options in Canada", body: ["The labels below describe common structures, but terminology, rate benchmarks and payment features vary by lender and contract. In particular, variable-rate mortgages do not all use the same payment structure. Ask the lender to explain what happens to both the payment and the unpaid balance if rates change."],
+          table: { caption: "How common mortgage rate and payment structures can differ", headers: ["Mortgage option", "How the rate and payment behave", "Predictability and possible effect of rate changes", "Questions to ask the lender"], rows: [["Fixed-rate mortgage", "The interest rate is set for the term. Scheduled payments are generally predictable under the contract.", "The rate does not change during the term, so market-rate changes generally do not alter the scheduled payment during that term. Contract terms still govern payment changes and renewal.", "Is the payment fixed for the full term? What fees or penalties apply if I pay out or change the mortgage early?"], ["Variable-rate mortgage", "The interest rate can move according to the lender's reference rate and the contract. Payment design depends on the particular product.", "The rate and resulting cost are less predictable than a fixed rate. The payment may or may not change immediately when the rate changes.", "What reference rate applies? How does this product handle rate changes: by adjusting the payment, changing principal repayment, or another method?"], ["Adjustable-payment variable-rate mortgage", "The interest rate and scheduled payment can change when the reference rate changes.", "A rate increase can raise the required payment; a decrease can lower it. Confirm the timing and calculation with the lender.", "How often are payment changes made, how is the new amount calculated, and how much notice will I receive?"], ["Fixed-payment variable-rate mortgage", "The payment amount may stay the same as the variable rate changes, while the amount allocated to principal and interest shifts.", "A rate increase may reduce principal repayment and extend amortization; if the payment no longer covers interest, the contract may require a change or other action.", "What trigger rate or balance threshold applies, and what happens to my payment, balance and amortization if it is reached?"]] } },
         { heading: "Pre-approval and final qualification", body: ["A pre-approval can help estimate a borrowing range and may hold a quoted rate for a limited period, depending on the lender's terms. It does not guarantee final approval. The lender may still verify income, employment, debts, down payment, property details and value, and may apply its lending criteria to the specific home.", "Treat the approved ceiling as a lender's estimate, not a household budget. Add expected property tax, utilities, maintenance, closing and moving costs, and leave room for changes in income or expenses. Federally regulated lenders may apply a mortgage stress test; the rules and how they apply depend on the product and borrower. Check current FCAC and lender guidance rather than relying on an old online threshold."], sourceLinks: [{ label: "FCAC mortgage pre-approval guidance", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" }, { label: "FCAC mortgage qualification guidance", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html" }] },
         { heading: "Compare offers beyond the advertised rate", body: ["A useful comparison records the same details for every offer: rate type and term, amortization, payment amount and frequency, fees, prepayment privileges, portability, renewal process and the charge for paying out or transferring early. A low advertised rate may depend on conditions or come with less flexibility. Ask for the full written offer and a sample disclosure, and confirm what could change before funding.", "For example, imagine two hypothetical offers with similar scheduled payments but different prepayment rules. If you expect to sell or make extra payments, the contract with more flexibility could matter even if its initial rate is not the lowest. This is an illustration of how contract features can affect fit; it does not predict which offer is cheaper for a particular borrower."],
           table: { caption: "Mortgage offer comparison worksheet", headers: ["Item to record", "Offer A", "Offer B"], rows: [["Rate type and contract term", "", ""], ["Amortization and payment frequency", "", ""], ["Payment amount and what can change it", "", ""], ["Prepayment privileges and limits", "", ""], ["Early payout or transfer cost", "", ""], ["Fees, conditions and rate-hold expiry", "", ""]] } },
-        { heading: "Down payment, mortgage insurance and closing costs", body: ["A down payment is the amount paid toward the purchase price from funds outside the mortgage. Depending on the down payment and transaction, mortgage loan insurance may be required or otherwise form part of the financing. This is different from optional creditor life, illness or disability insurance offered to protect a borrower or lender against certain events. Ask which insurance is required for the specific transaction, who it protects, how the premium is paid and what exclusions apply.", "Build a separate cash-to-close list. Depending on location and transaction, costs may include legal or notary services, inspection, appraisal, title-related expenses, adjustments, moving and local taxes or fees. These are not one national fixed amount; request an estimate from the relevant professionals and authorities."], sourceLinks: [{ label: "FCAC down payment and mortgage loan insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html" }, { label: "FCAC optional mortgage insurance products", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/optional-insurance-products.html" }] },
+        { heading: "Other costs to consider when getting a mortgage", body: ["A down payment is the amount paid toward the purchase price from funds outside the mortgage. Depending on the down payment and transaction, mortgage loan insurance (also called mortgage default insurance) may be required or otherwise form part of the financing. This protects the lender against certain losses if the borrower defaults. It is different from optional creditor life, illness or disability insurance, which may pay under specified terms after an insured event. Ask which insurance applies, who it protects, how any premium is paid and what exclusions apply.", "Build a separate cash-to-close list. Depending on location and transaction, costs may include legal or notary and registration services, inspection, appraisal, title-related expenses, property-tax adjustments, home insurance, moving and local taxes or fees. Land transfer or property transfer taxes apply only where relevant, and amounts or relief vary by province and sometimes municipality. Ontario publishes a first-time homebuyer land-transfer-tax refund, while British Columbia has a property-transfer-tax exemption with its own eligibility rules. These are examples, not a complete list or a promise of eligibility; check current provincial requirements and local charges. Ask whether your transaction may also involve lender, broker or mortgage-discharge fees. CMHC's home-purchase cost guidance can help identify categories to ask about, but obtain current quotes and estimates for your own transaction."], sourceLinks: [{ label: "FCAC down payment and mortgage loan insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html" }, { label: "FCAC optional mortgage insurance products", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/optional-insurance-products.html" }, { label: "CMHC home-purchase cost guidance", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/what-are-the-general-requirements-to-qualify-for-homeowner-mortgage-loan-insurance" }, { label: "Ontario first-time homebuyer land transfer tax refund", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" }, { label: "British Columbia first-time home buyers' property transfer tax exemption", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers/current-amount" }, { label: "CMHC home buying programs", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/government-of-canada-programs-to-support-homebuyers" }] },
         { heading: "Build a household budget around the payment", body: ["A lender's payment illustration usually describes the mortgage payment, not every cost of owning the home. Prepare a separate monthly worksheet for property tax, utilities, home insurance, maintenance, transportation and any condominium fees. Keep one-time purchase expenses such as legal services, inspection, moving and local taxes in a separate cash-to-close list so they are not mistaken for recurring costs.", "Use your own current bills and estimates from providers or local authorities rather than a national rule of thumb. A simple stress check is to ask what would happen if a household expense increased, income temporarily fell or a repair arrived soon after moving. This is not a prediction or a required reserve amount; it is a way to see whether the proposed commitment leaves room for ordinary uncertainty. If you are buying with another person, agree in advance how shared payments and unexpected costs will be handled."] },
         { heading: "A practical lender conversation checklist", body: "Take the same questions to each lender or mortgage broker so the answers are comparable.", checklist: { heading: "Before you choose", items: ["What conditions remain before final approval and funding?", "How long is this rate offer valid, and what could void it?", "How do payments and the outstanding balance respond if a variable rate rises?", "What prepayments can I make without a charge, and how is a penalty calculated?", "Can I transfer or port the mortgage, and what restrictions apply?", "Which fees and insurance costs are mandatory, optional or conditional?", "What information and documents should I use to build a realistic monthly housing budget?"] } },
+        { heading: "Preparing for mortgage renewal", body: ["Start by checking the remaining balance and amortization, then note the renewal date and review the lender's written offer. Compare it with offers from other lenders and review the rate, payment frequency, term, prepayment privileges and any applicable penalty or fee. Consider whether household income, expenses or financial goals have changed since the mortgage was arranged. Do not sign until you understand the terms and how they fit your circumstances.", "Switching lenders requires the new lender to approve the application, and qualification requirements may apply. The process and rules can depend on the mortgage type and transaction. Ask about appraisal, legal, registration, transfer or discharge costs and whether mortgage loan insurance could be affected. FCAC explains renewal statements, shopping around and switching costs; confirm your own contract details with the lenders involved."], checklist: { heading: "Renewal review", items: ["Record the remaining mortgage balance and amortization.", "Check the renewal date and read the lender's renewal offer.", "Compare written offers from other lenders using the same term and payment details.", "Review the rate, payment frequency, term and any conditions.", "Ask about prepayment privileges, payout penalties and other contract costs.", "Ask whether switching may involve legal, appraisal, registration or discharge costs.", "Reassess household income, expenses and financial goals.", "Do not sign until you understand the terms and any qualification conditions."] }, sourceLinks: [{ label: "FCAC: Renewing your mortgage and switching lenders", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }] },
     ],
     faqs: [
       { question: "Does a mortgage pre-approval guarantee financing?", answer: "No. It is an early assessment. Final approval depends on verified borrower information, the property, lender criteria and any outstanding conditions." },
@@ -439,20 +851,266 @@ const expansionArticles: Record<string, Article> = {
       { question: "What should I ask about a variable-rate mortgage?", answer: "Ask what reference rate it follows, how often it can change, how your payment and principal repayment respond, and which thresholds or payment changes are described in the contract." },
       { question: "Is mortgage loan insurance the same as creditor mortgage insurance?", answer: "No. Mortgage loan insurance protects the lender against certain default losses, while optional creditor insurance is a separate product that may pay under specified life, illness or disability terms. Confirm the purpose and conditions of each product." },
     ],
-    sources: [{ name: "Financial Consumer Agency of Canada — Choosing a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" }, { name: "Financial Consumer Agency of Canada — Getting preapproved for a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" }, { name: "Canada Mortgage and Housing Corporation — Home buying", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying" }],
-    related: [{ title: "Personal Loans in Canada", slug: "personal-loans-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
+    sources: [{ name: "Financial Consumer Agency of Canada — Choosing a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" }, { name: "Financial Consumer Agency of Canada — Getting preapproved for a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" }, { name: "Financial Consumer Agency of Canada — Renewing your mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }, { name: "Canada Mortgage and Housing Corporation — Home buying", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying" }, { name: "Canada Mortgage and Housing Corporation — Home-purchase costs and mortgage loan insurance", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/what-are-the-general-requirements-to-qualify-for-homeowner-mortgage-loan-insurance" }],
+    related: [{ title: "Personal Loans in Canada", slug: "personal-loans-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }, { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" }],
+  },
+  "home-inspection-guide-canada": {
+    title: "Home Inspection Guide in Canada: What Buyers Need to Know",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "Prepare for a Canadian home inspection, choose an inspector, understand what a visual report can and cannot tell you, and plan sensible follow-up steps.",
+    published: "November 17, 2026",
+    readTime: "15 min read",
+    introduction: "A pre-purchase home inspection is one way to learn more about a property's visible condition before you commit to buying it. It can help you identify questions, maintenance needs and areas that may warrant specialist attention. It is not an exhaustive investigation, a code-compliance certificate or a guarantee that hidden defects will be found. Inspection scope, professional requirements and real-estate procedures differ across Canada, so agree on the work in writing and confirm local rules before relying on a report or making an offer.",
+    sections: [
+      {
+        heading: "What a home inspection can and cannot tell you",
+        body: [
+          "A home inspection is generally a non-invasive visual assessment of a home's readily accessible components, carried out within an agreed scope. The inspector observes conditions at the time of the visit and reports on visible concerns. The report can help a buyer decide what to ask, maintain, investigate further or discuss with the appropriate professional. It is a snapshot, not a prediction of how long a system will last.",
+          "A visual inspection cannot reveal every condition behind finished walls, under floors, inside sealed equipment or in areas that are unsafe or inaccessible. A roof covered by snow, locked utility room, stored belongings or inaccessible crawlspace may limit what can be observed. The report should explain material access restrictions and the inspection contract should describe what is and is not included. An inspection also does not automatically establish a property's market value, identify every code issue, test every environmental hazard or provide a repair quote. A seller disclosure, municipal file search, insurance review and specialist assessment answer different questions.",
+          "The federal Office of Consumer Affairs describes an inspection as a visual, non-invasive review of accessible home systems and components. Its guidance also explains that the report is limited by what the inspector can see and access. Use that as a general description, then read the inspector's own scope and contract."
+        ],
+        sourceLinks: [{ label: "Innovation, Science and Economic Development Canada: Home inspections", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-inspections" }]
+      },
+      {
+        heading: "What a standard inspection may cover",
+        body: "There is no single checklist that every inspector in Canada must use. A general home inspection commonly reviews major visible systems and components, subject to the contract, the property's design and safe access. The federal consumer guidance lists examples such as the site, structure, building envelope, plumbing, interior finishes, heating and cooling, life-safety items and electrical systems.",
+        table: {
+          caption: "Examples of areas a general visual inspection may review",
+          headers: ["Area", "What the inspector may observe", "Why access and scope matter"],
+          rows: [
+            ["Site, drainage and exterior", "Visible grading, walkways, decks, retaining features, exterior surfaces, doors and windows", "Snow, vegetation, stored items and weather may conceal conditions; drainage diagnosis may need a specialist."],
+            ["Roof and structure", "Visible roof surfaces from a safe location, attic where accessible, foundation, framing and signs of movement", "The inspector may not walk a roof or open finished surfaces; structural concerns need an engineer or other qualified professional."],
+            ["Basement and interior", "Floors, walls, ceilings, stairs, visible moisture clues, doors and windows", "Fresh finishes, stored belongings and concealed assemblies can limit observations; a visual clue does not confirm a cause."],
+            ["Plumbing and water heating", "Visible piping, fixtures, drains, water flow and accessible equipment", "A visual review is not a full plumbing performance test or a laboratory test of drinking water."],
+            ["Electrical", "Visible service equipment and accessible switches, receptacles or fixtures, as set out in the scope", "Inspectors may not dismantle equipment or test every circuit; a qualified electrician can investigate concerns."],
+            ["Heating, cooling and ventilation", "Accessible equipment and basic operation under the inspector's stated procedure", "Season, temperature, safety and equipment controls can prevent operation; servicing and detailed diagnostics are separate."],
+            ["Life-safety features", "Visible smoke alarms, carbon monoxide alarms, guards, handrails and fire-separation observations", "A visual observation is not a complete fire-safety or code review; verify applicable local requirements."],
+          ]
+        },
+        sourceLinks: [{ label: "ISED: common home inspection areas and access limitations", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-inspections" }]
+      },
+      {
+        heading: "What an inspector may not examine",
+        body: [
+          "Do not assume a general inspection includes every system, test or destructive investigation. The written scope may exclude concealed materials, laboratory sampling, pests, radon, indoor air quality, chimney interiors, sewer lines, wells, septic systems, pool equipment or detailed engineering and code analysis. This is not a universal exclusions list: inspectors and contracts differ, and some providers offer additional services. Ask what will be examined, what tools or tests will be used, what the report will say and what remains outside the assignment.",
+          "A general inspection can identify visible signs that justify more investigation, but it may not determine the cause or the repair method. If the report notes a possible structural movement, electrical hazard, active leak or unusual odour, ask what type of specialist can assess it and whether the timing fits your purchase agreement. Do not rely on the inspector to certify specialized systems unless that work is expressly within their qualifications and contract."
+        ]
+      },
+      {
+        heading: "How to choose and hire a home inspector",
+        body: [
+          "Start by checking the rules where the property is located. Inspector licensing, certification, insurance and consumer protections are not uniform nationwide. Federal consumer guidance recommends checking whether the province or territory regulates inspectors and verifying a current licence where applicable. For example, Alberta publishes separate licensing requirements for inspectors and inspection businesses; British Columbia's Consumer Protection BC administers inspector licensing. Those examples do not describe every province or territory.",
+          "Ask about training and experience with the type of property you are buying, such as an older house, condominium, rural property or seasonal home. Request a recent sample report and look for clear explanations, photographs, limitations and practical recommendations for follow-up. Ask whether the inspector follows a recognized standard, such as CSA A770, and what that means for the contracted scope. A standard or association membership is one point to evaluate; neither is a substitute for checking the actual contract, local requirements and the inspector's qualifications.",
+          "Before booking, get a written agreement that identifies the property, inspection date, components included, exclusions, fee, report format and expected delivery time. Ask whether the inspector carries professional liability or errors-and-omissions insurance and what recourse is available if you have a concern. ISED advises buyers to review a sample report, confirm cost and scope in writing, and check licensing and insurance where applicable."
+        ],
+        checklist: {
+          heading: "Questions to ask before hiring an inspector",
+          items: [
+            "Are you licensed or registered where this property is located, if local rules require it? Can I verify that status?",
+            "What training and recent experience do you have with this age and type of property?",
+            "What systems, structures and accessible areas are included, and what is excluded?",
+            "Do you follow a written standard or inspection protocol? Which parts of it are included in this contract?",
+            "Can I review a sample report before booking? When will the completed report be delivered?",
+            "What is the full fee, and are taxes, travel, add-on services or follow-up visits included?",
+            "Do you carry professional liability or errors-and-omissions insurance?",
+            "Can I attend, and how will urgent or specialist findings be communicated?"
+          ]
+        },
+        sourceLinks: [
+          { label: "ISED: choosing an inspector and reviewing a contract", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-inspections" },
+          { label: "Alberta: hiring a home inspector", url: "https://www.alberta.ca/hiring-home-inspector" },
+          { label: "Consumer Protection BC: home inspector licensing", url: "https://www.consumerprotectionbc.ca/get-keep-licence/home-inspections/" }
+        ]
+      },
+      {
+        heading: "Inspection fees and what affects the quote",
+        body: [
+          "There is no single Canadian inspection price that can reliably describe every home and service. Fees are set by the provider and the scope requested. Ask whether the quote changes based on the property's size or layout, age, location, access, type, or any separately requested testing or follow-up. Confirm whether taxes and any optional assessments are included. The federal consumer guidance specifically recommends getting the total cost and items to be inspected in a written contract before work begins; use a written quote rather than relying on an unverified national average.",
+          "A general inspection report is not a contractor estimate. ISED advises that home inspectors should not provide estimates of repair or renovation costs during the inspection or in the report. If a finding may affect your decision, request a separate assessment and written scope from a qualified trade or specialist."
+        ],
+        sourceLinks: [{ label: "ISED: inspection contract, scope and cost", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-inspections" }]
+      },
+      {
+        heading: "Prepare for inspection day and decide whether to attend",
+        body: [
+          "Once access is arranged, ask the seller or their representative to make the agreed areas available, including utility rooms, attic access and crawlspace entrances where safe. A locked door, stored belongings, disconnected service or unsafe condition can limit what is inspected. Share known concerns or documents with the inspector, but let the inspection follow the agreed scope. If the home has unusual systems, additions or recent work, ask whether relevant permits, service records or manuals would help interpret the observations.",
+          "If the inspector permits it, attending can help you understand where a concern appears and what follow-up question to ask. It is not necessary to follow the inspector into an unsafe area or interrupt the examination. Take notes, ask the inspector to distinguish a visible observation from a suspected cause, and wait for the written report before drawing conclusions. If you cannot attend, arrange a call or report walkthrough within the time allowed by your purchase agreement."
+        ],
+        checklist: {
+          heading: "Before the inspection appointment",
+          items: [
+            "Confirm the date, expected duration, fee, report timing and who may attend.",
+            "Confirm that the seller or property representative will arrange access to the agreed areas.",
+            "Send the inspector the property type, known concerns and available system or renovation records.",
+            "Ask whether utilities and equipment need to be operating for the planned observations.",
+            "Bring a copy of the contract scope, a way to take notes and questions about the property.",
+            "Avoid entering attics, roofs, crawlspaces or mechanical areas unless the inspector says it is safe."
+          ]
+        }
+      },
+      {
+        heading: "Read findings about structure, roof and building systems carefully",
+        body: [
+          "Reports can contain both routine maintenance observations and findings that call for prompt assessment. Read the description and recommendation together. A note about a foundation crack, uneven floor or roof wear does not by itself establish severity, movement rate, water entry or remaining service life. Ask the inspector what was visible, what could not be seen, and whether a structural engineer, roofing contractor or other specialist should assess it before a decision deadline.",
+          "For plumbing and electrical notes, a visual report may point out an apparent defect without diagnosing the entire system. Ask a licensed or otherwise appropriately qualified trade to investigate potential hazards, leaks, unsafe installations or repeated failures. For heating, cooling and ventilation concerns, clarify whether the system was operated and what the inspection conditions allowed. A separate service call can test performance and provide a repair scope.",
+          "Insulation, air leakage and attic ventilation may be observed where visible and accessible, but concealed wall assemblies cannot be judged from appearance alone. For concerns about insulation or moisture, ask a qualified building professional what further evaluation is appropriate. Roof, window or exterior observations may also require a focused assessment."
+        ],
+        internalLinks: [
+          { label: "Home Insulation Guide for Canadian Homes", href: "/search/article/home-insulation-guide" },
+          { label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" },
+          { label: "Home Heating Guide for Canadian Homeowners", href: "/search/article/home-heating-guide" }
+        ]
+      },
+      {
+        heading: "Look for water, moisture and drainage clues",
+        body: [
+          "Water stains, peeling finishes, musty odours, visible mould-like growth, efflorescence, standing water or damaged grading can be clues worth documenting. They do not prove a single cause. Moisture may be related to plumbing, exterior drainage, roof or window leakage, condensation, a past event or another source. Ask the inspector to describe the observation, its location, whether it appears active and what professional could investigate it. Do not treat a visual inspection as a mould test or a guarantee that hidden moisture is absent.",
+          "If the concern involves drainage, foundation movement or persistent water entry, ask for a focused assessment before committing to invasive repair. For an insurance question, coverage depends on the actual policy and circumstances; a pre-purchase inspection cannot determine future coverage. Keep the finding separate from your insurance review and ask an insurer about the property's insurability before a contract deadline if that is a concern."
+        ]
+      },
+      {
+        heading: "Older homes and potential environmental hazards",
+        body: [
+          "Older properties may contain materials or systems that are not identifiable through a routine visual inspection. Do not disturb suspected asbestos-containing materials to investigate them yourself. Health Canada explains that asbestos may be present in older building materials and that fibres can be released when materials are disturbed; seek advice from the appropriate public health authority or a qualified professional before renovation or sampling. The inspection can help identify a reason to investigate, but it does not certify a home as free of asbestos.",
+          "Radon is not visible or odorous, so a visual home inspection cannot establish the indoor concentration. Health Canada describes separate testing options and recommends a long-term test for at least three months. If radon is a concern, arrange an appropriate test and understand the timing and interpretation before relying on a short visit or a seller's informal assurance. Other potential concerns—such as lead-containing materials, fuel tanks or contaminated soil—also require the relevant specialist or authority rather than a general inspection conclusion."
+        ],
+        sourceLinks: [
+          { label: "Health Canada: asbestos and health", url: "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html" },
+          { label: "Health Canada: testing your home for radon", url: "https://www.canada.ca/en/health-canada/services/health-risks-safety/radiation/radon/testing-your-home.html" }
+        ]
+      },
+      {
+        heading: "When a specialist inspection may be useful",
+        body: [
+          "A general inspector may recommend a second opinion when a condition is specialized, concealed or potentially safety-critical. The right professional depends on the finding and local rules. Ask for the reason for the referral, the question the specialist should answer, and whether the report deadline leaves enough time. A targeted assessment can be more useful than asking a general inspector to make a diagnosis outside the agreed scope."
+        ],
+        table: {
+          caption: "Examples of follow-up assessments to discuss",
+          headers: ["Finding or property feature", "Possible follow-up", "Question to define the scope"],
+          rows: [
+            ["Visible structural movement or unusual framing", "Structural engineer or other locally qualified building professional", "Is the condition active, what areas need review, and what repair or monitoring options should be assessed?"],
+            ["Roof covering, flashing or chimney concerns", "Qualified roofing or chimney professional", "Can the assembly be accessed safely, and what specific components need closer review?"],
+            ["Electrical, plumbing or HVAC concern", "Licensed or appropriately qualified trade for the system", "Can the system be tested, and what immediate safety or repair work is recommended?"],
+            ["Possible pests or wood damage", "Pest inspection professional familiar with the suspected issue", "What evidence is present, what areas need treatment or repair, and is follow-up monitoring needed?"],
+            ["Rural property with private water or wastewater systems", "Well-water testing provider and septic-system professional, following local guidance", "What sampling, records and system checks are needed for this property and jurisdiction?"],
+            ["Possible radon or suspect hazardous material", "Qualified radon measurement professional or hazardous-material specialist", "What test or sampling method is appropriate, and how long will reliable results take?"],
+            ["Condominium building-wide condition", "Building-envelope, engineering or reserve-fund review by an appropriate specialist", "Which common elements and corporation records are outside the unit inspection?"],
+          ]
+        }
+      },
+      {
+        heading: "Understand the report and prioritize next steps",
+        body: [
+          "Read the full report, including limitations and photographs, rather than relying on a verbal summary or a traffic-light rating. Separate findings into immediate safety questions, specialist investigations, maintenance items and observations to monitor. Ask the inspector to clarify terms or access limitations. Then obtain a second opinion where a major concern could affect safety, use, insurability or the purchase decision. Do not assume a reported concern has a known repair cost or that a listed recommendation guarantees a complete diagnosis.",
+          "A practical example: a report notes staining below a second-floor window and says the surrounding area was dry on inspection day. That observation does not establish whether the stain came from a past leak, condensation or an active exterior problem. Ask for the visible evidence and limitation, review maintenance or repair records, and consider a focused window or building-envelope assessment. A contractor can then quote a defined repair scope if needed. This sequence avoids treating an uncertain clue as either harmless or a confirmed major defect.",
+          "Keep a copy of the report and specialist assessments with the property records. If the purchase proceeds, use them to plan maintenance, request service records or ask a qualified professional for estimates. If you are comparing property-condition issues with broader buying steps, the first-time buyer guide covers offer review, financing, closing and move-in planning."
+        ],
+        internalLinks: [{ label: "First-Time Home Buyer Guide in Canada", href: "/search/article/first-time-home-buyer-guide-canada" }],
+        checklist: {
+          heading: "After receiving the report",
+          items: [
+            "Read the scope, limitations, photographs and recommendations in the written report.",
+            "Ask the inspector to explain observations you do not understand and identify inaccessible areas.",
+            "Separate urgent safety concerns from maintenance and optional improvements.",
+            "Arrange specialist assessments for significant, uncertain or technical findings.",
+            "Request repair estimates from contractors only after the problem and work scope are clear.",
+            "Review the report against the exact condition wording and deadlines in the purchase agreement.",
+            "Keep written reports, estimates, questions and responses together for your records."
+          ]
+        }
+      },
+      {
+        heading: "Inspection findings, offers and negotiation",
+        body: [
+          "Whether an inspection can change or end a purchase depends on the agreement's exact wording, deadlines and applicable law. A buyer may have an inspection-related condition in an offer, but the presence, meaning and effect of a condition are not identical across provinces or transactions. Before signing, ask a real estate lawyer or notary to explain legal obligations and deadlines; discuss local transaction steps with an appropriately qualified real-estate professional. Do not assume you can renegotiate, cancel or extend a deadline based only on a report finding.",
+          "If the agreement permits further discussions, organize the evidence before raising a request. Identify the specific finding, obtain a focused assessment where needed, and distinguish a confirmed repair scope from a possible concern. Depending on the written agreement and negotiation, parties may discuss a repair, a price adjustment, a credit or another arrangement, but neither party is required to accept a particular request unless the agreement or applicable law says otherwise. Document any change properly and get advice before waiving a condition or making a commitment."
+        ]
+      },
+      {
+        heading: "Condominiums, new construction and rural homes",
+        body: [
+          "For a condominium, a unit inspection may assess visible conditions inside the unit but cannot replace review of common elements, building maintenance records, reserve-fund information, engineering reports or condominium documents. Responsibility for components can depend on the building design, governing documents and local law. CMHC's condominium buyer material explains that the scope of a unit inspection differs from a condition assessment of a larger building; review documents and specialist reports through the appropriate local process as well.",
+          "For a newly built home, ask what pre-delivery inspection, deficiency documentation, builder warranty and follow-up process apply in the province or territory. A pre-delivery walkthrough is not necessarily the same service as an independent pre-purchase inspection, and warranty coverage has its own terms and deadlines. Confirm these with the builder and applicable new-home warranty authority. For a resale property, the buyer's inspection also cannot guarantee future performance or substitute for checking applicable warranty records.",
+          "Rural and seasonal properties can include wells, septic systems, private roads, outbuildings, fuel storage or access arrangements that a general home inspection may not assess. Ask which systems are included, request records and arrange separate testing or inspection where appropriate. Requirements and available public guidance differ locally, so confirm with the municipality, health authority or other responsible local body."
+        ],
+        sourceLinks: [{ label: "CMHC: condominium buying and home-inspection considerations", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium/chapter-4-buying-a-condominium" }]
+      },
+      {
+        heading: "Buyer checklist: plan the inspection and protect your decision time",
+        body: "A home inspection is most useful when the scope, access, report timing and offer deadlines are coordinated before the appointment. Use this checklist as a planning aid, then confirm the steps that apply to your transaction.",
+        checklist: {
+          heading: "Home inspection planning checklist",
+          items: [
+            "Check local inspector licensing or registration rules and verify credentials where required.",
+            "Compare written scopes, sample reports, experience with the property type, fees and delivery times.",
+            "Read the inspection agreement and confirm exclusions, access limitations and extra-service fees.",
+            "Confirm the seller will provide access to the agreed areas and that relevant systems can be observed safely.",
+            "Attend if permitted, take notes and ask which observations need specialist follow-up.",
+            "Review the complete written report as soon as it is available.",
+            "Allow time for focused specialist assessments before any purchase-agreement deadline, if the terms permit.",
+            "Get legal advice about inspection conditions, notices, deadlines and any proposed amendment."
+          ]
+        }
+      }
+    ],
+    faqs: [
+      { question: "Is a home inspection required to buy a home in Canada?", answer: "There is no single Canada-wide requirement that every buyer obtain a general inspection. Purchase conditions, lender or insurer requests, property type and local transaction rules may matter. Decide what due diligence you need and get advice before signing or waiving a condition." },
+      { question: "Does a home inspection guarantee that there are no hidden defects?", answer: "No. It is generally a visual, non-invasive assessment of accessible areas within the agreed scope. Concealed, inaccessible or specialized conditions may not be identified, and a report cannot guarantee future performance." },
+      { question: "Are home inspectors licensed everywhere in Canada?", answer: "No. Licensing and professional requirements vary by province and territory. Check the authority responsible for the property location and verify a current licence where one is required." },
+      { question: "How much does a home inspection cost?", answer: "There is no single verified national price. Request a written quote that lists the property, scope, exclusions, optional tests, taxes and report timing. Compare the services as well as the fee." },
+      { question: "Should I attend the home inspection?", answer: "If the inspector permits it, attending can help you understand visible observations and ask questions. Follow safety directions and do not enter areas the inspector considers unsafe. The written report remains important even if you attend." },
+      { question: "Can a home inspector estimate repair costs?", answer: "A report may identify a concern or recommend further assessment, but ISED advises that inspectors should not provide repair or renovation cost estimates in the inspection or report. Ask a qualified contractor for a quote after the work scope is understood." },
+      { question: "What should I do if the report identifies a major concern?", answer: "Ask what was observed, what could not be assessed and whether a specialist should investigate. Review the purchase agreement's exact condition and deadlines with a real-estate lawyer or notary before deciding what to do." },
+      { question: "Can a general inspection test for radon, asbestos or mould?", answer: "Do not assume it can. These concerns may require specific testing or specialist assessment. For example, Health Canada recommends separate long-term radon testing, and suspect asbestos materials should not be disturbed without appropriate professional advice." },
+      { question: "Is a condominium inspection enough to assess the whole building?", answer: "Usually a unit inspection and a building-wide condition assessment are different scopes. Review condominium records and applicable specialist reports through the relevant local process; CMHC provides condominium buyer guidance." }
+    ],
+    sources: [
+      { name: "Innovation, Science and Economic Development Canada — Home inspections", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-inspections" },
+      { name: "Canada Mortgage and Housing Corporation — Homebuying Step by Step", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
+      { name: "Canada Mortgage and Housing Corporation — Condominium buyer's guide", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium/chapter-4-buying-a-condominium" },
+      { name: "Government of Alberta — Hiring a home inspector", url: "https://www.alberta.ca/hiring-home-inspector" },
+      { name: "Consumer Protection BC — Home inspector licensing", url: "https://www.consumerprotectionbc.ca/get-keep-licence/home-inspections/" },
+      { name: "Health Canada — Asbestos and health", url: "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html" },
+      { name: "Health Canada — Testing your home for radon", url: "https://www.canada.ca/en/health-canada/services/health-risks-safety/radiation/radon/testing-your-home.html" }
+    ],
+    related: [
+      { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" },
+      { title: "Home Insulation Guide for Canadian Homes", slug: "home-insulation-guide" },
+      { title: "Home Heating Guide for Canadian Homeowners", slug: "home-heating-guide" },
+      { title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" },
+      { title: "Smart Home Repair and Maintenance Guide", slug: "smart-home-repair" }
+    ]
   },
   "personal-loans-canada": {
     title: "Personal Loans in Canada: A Complete Guide", category: "PERSONAL LOANS & FINANCING", description: "How personal loans work, which costs to compare and what to ask before accepting a borrowing offer in Canada.", published: "November 13, 2026", readTime: "7 min read",
     introduction: "Personal borrowing can take several forms, and the product name alone does not tell you the full cost or risk. Compare the amount you receive, the total amount you must repay, fees, payment schedule, rate-change terms and whether an asset secures the debt. This Canadian guide provides a practical offer-review worksheet and explains where protections may differ between federally regulated banks and provincially or territorially regulated lenders. It is general education, not a recommendation to borrow.",
     sections: [
       { heading: "Choose the product type you are actually comparing", body: ["An instalment loan usually provides a set amount that is repaid on a schedule. A line of credit is reusable up to an approved limit; interest is generally charged on the amount borrowed, and the rate is commonly variable. Credit cards, retail financing, overdraft protection and payday loans have different pricing and legal rules. Compare like with like and read the agreement for the specific product rather than assuming that every form of credit works as a personal instalment loan.", "Secured credit is backed by an asset, such as a vehicle or home; unsecured credit is not secured by a specific asset. Security can affect the lender's remedies and the borrower's risk if payments stop. It does not guarantee a lower cost, and pledging a home or vehicle can put that property at risk."] },
-        { heading: "Compare the full cost and repayment terms", body: ["A payment that looks manageable can still result in a larger total cost if repayment lasts longer or fees apply. Ask for the amount advanced, interest-rate basis, whether the rate can change, payment amount and dates, total scheduled repayment, all fees, optional products, missed-payment consequences and early-repayment rules. Confirm which amounts are included in any quoted annual percentage or cost-of-borrowing disclosure; applicable disclosure requirements depend on the lender, product and jurisdiction.", "Hypothetical offer comparison: suppose one lender offers a shorter repayment schedule with a higher regular payment, while another offers a longer schedule with a lower payment and more interest over time. These are illustrative terms only, not market quotes. To compare, write down each offer's amount received, all payments, compulsory fees and total repayment, then check whether the payment fits your budget if income or expenses change."],
+      {
+        heading: "Compare borrowing options in Canada",
+        body: "The options below serve different needs and have different repayment rules. Compare the written terms and your ability to repay; no option is right for everyone.",
+        table: {
+          caption: "Questions to ask when comparing borrowing and debt-help options",
+          headers: ["Option", "How it works and repayment", "Potential advantages", "Risks and limitations", "Questions to ask before choosing"],
+          rows: [
+            ["Unsecured personal loan", "You receive a set amount without pledging a specific asset and repay it in scheduled instalments under the agreement.", "A fixed amount and schedule can make it easier to plan payments; some agreements have a fixed rate and payment, but confirm the terms.", "Interest and fees add to the amount repaid. Missed payments can have credit and collection consequences even though no specific asset secures the loan.", "What amount will I receive? Is the rate fixed or variable? What fees, total repayment, missed-payment consequences and early-payment terms apply?"],
+            ["Secured personal loan", "You receive a loan and pledge an asset as collateral; the agreement sets the payment schedule and security terms.", "Depending on the lender and product, collateral may affect the offer or available terms; it does not guarantee a lower borrowing cost.", "If payments are not made, the pledged asset is at risk and may be taken by the lender, subject to the agreement and applicable law. Fees and interest still apply.", "Exactly which asset secures the debt? What happens after missed payments? What is the total cost, and could I manage without that asset if it were repossessed?"],
+            ["Personal line of credit", "You can borrow, repay and borrow again up to an approved limit. Interest is generally charged on the amount used; many rates are variable, and minimum-payment rules depend on the agreement.", "Reusable access can help with expenses that arise at different times, and interest is generally not charged on the unused limit.", "A variable rate can rise, and a low or interest-only minimum payment may leave the balance outstanding. A secured line can put its pledged asset at risk.", "Is it secured? Can the rate change? What is the minimum payment, fees and total cost under a realistic payoff plan?"],
+            ["Credit counselling and debt management plan", "A counsellor can review a budget and may propose a debt management plan to creditors. It is not a new loan. If creditors accept the plan, you generally make regular payments through the agency for distribution under the plan.", "Counselling can help organize debts and repayment options; one scheduled payment may simplify payment administration if creditors accept the plan.", "Some creditors may not accept the proposal. Counselling or administration fees may apply, and secured debts may not be included. Confirm what happens to interest, fees and collection activity rather than assuming they stop.", "Which creditors and debts are included? Have creditors agreed? What fees apply, what services are provided, and what happens if a creditor declines or I miss a plan payment?"],
+          ],
+        },
+        sourceLinks: [
+          { label: "FCAC: personal loans, including secured and unsecured borrowing", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" },
+          { label: "FCAC: lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" },
+          { label: "FCAC: credit counselling and debt management plans", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
+        ],
+      },
+        { heading: "Compare the full cost and repayment terms", body: ["A payment that looks manageable can still result in a larger total cost if repayment lasts longer or fees apply. Ask for the amount advanced, interest-rate basis, whether the rate can change, payment amount and dates, total scheduled repayment, all fees, optional products, missed-payment consequences and early-repayment rules. Confirm which amounts are included in any quoted annual percentage or cost-of-borrowing disclosure; applicable disclosure requirements depend on the lender, product and jurisdiction.", "Hypothetical offer comparison: suppose one lender offers a shorter repayment schedule with a higher regular payment, while another offers a longer schedule with a lower payment and more interest over time. These are illustrative terms only, not market quotes. To compare, write down each offer's amount received, all payments, compulsory fees and total repayment, then check whether the payment fits your budget if income or expenses change.", "Numerical example (hypothetical only): if a borrower receives $10,000 and repays it over 24 months at a fixed 12% nominal annual interest assumption applied monthly to the declining balance, the calculated payment is about $470.73 per month. Twenty-four payments total about $11,297.63, or about $1,297.63 above principal. If a separate $100 fee is paid upfront and is not financed, the borrower's combined outlay is about $11,397.63. This assumes equal monthly payments, no other charges and no missed or late payments; it is not a lender offer or a representation of a typical rate. A longer term can reduce each payment while increasing the number of interest-bearing months, and fees add cost even when the advertised payment is unchanged."],
           table: { caption: "Personal borrowing offer worksheet", headers: ["Question", "Offer A", "Offer B"], rows: [["Amount actually advanced", "", ""], ["Rate and whether it can change", "", ""], ["Payment amount, frequency and term", "", ""], ["Total repayment and mandatory fees", "", ""], ["Optional insurance or add-ons", "", ""], ["Security and what happens after missed payments", "", ""], ["Early repayment, cancellation or change fees", "", ""]] } },
-        { heading: "Check the lender and understand Canadian protections", body: ["Start by confirming the lender's legal name, address, contact method and regulator. Banks and other federally regulated financial institutions have federal complaint-handling requirements; other lenders may be overseen under provincial or territorial laws. Licensing, interest-cost disclosures, cancellation rights and complaint routes depend on the lender and product. Use the FCAC's regulator directory or the relevant provincial/territorial authority to verify the route that applies; do not assume a single national licence covers every lender.", "Read every page before signing, including the security agreement, payment authorization and any optional creditor insurance. Ask for a copy to review without pressure. Treat guaranteed-approval promises or urgent demands for unusual advance payments as reasons to pause and independently verify the lender, not as proof of a scam by themselves."], sourceLinks: [{ label: "FCAC personal-loan disclosures and protections", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }] },
-        { heading: "Plan for repayment and compare alternatives", body: ["Before borrowing, map the proposed payment against essential expenses and existing debt. Consider whether the purchase can be delayed, paid for from savings, or financed another way at a lower total cost. A balance transfer, line of credit or consolidation loan is not automatically cheaper: compare fees, the time needed to repay, and whether an asset becomes collateral.", "If you think you may miss a payment, contact the lender early and keep notes of what was agreed. A non-profit credit counsellor can explain general options and help you review a budget, but ask about fees and services before engaging one. Avoid sharing banking passwords or sending sensitive identity documents through unverified channels."] },
+        { heading: "Check the lender and understand Canadian protections", body: ["Start by confirming the lender's legal name, address, contact method and regulator. Banks and other federally regulated financial institutions have federal complaint-handling requirements; other lenders may be overseen under provincial or territorial laws. OSFI supervises federally regulated institutions for financial soundness and applicable supervisory requirements; consumer-related rules are handled by other federal or provincial agencies. Licensing, interest-cost disclosures, cancellation rights and complaint routes depend on the lender and product. Use the FCAC's regulator directory or the relevant provincial/territorial authority to verify the route that applies; do not assume a single national licence covers every lender.", "Read every page before signing, including the security agreement, payment authorization and any optional creditor insurance. Ask for a copy to review without pressure. Treat guaranteed-approval promises or urgent demands for unusual advance payments as reasons to pause and independently verify the lender, not as proof of a scam by themselves."], sourceLinks: [{ label: "FCAC personal-loan disclosures and protections", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }, { label: "OSFI: what federal financial supervision covers", url: "https://www.osfi-bsif.gc.ca/en/supervision/what-it-means-be-regulated" }, { label: "FCAC: how to file a complaint with your bank", url: "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html" }, { label: "ISED: provincial and territorial consumer-protection legislation", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/complaint-roadmap/consumer-protection-legislation-canada" }] },
+        { heading: "Plan for repayment and compare alternatives", body: ["Before borrowing, map the proposed payment against essential expenses and existing debt. If the purchase is not urgent, delaying it and saving toward the cost can avoid interest and fees. A personal line of credit may offer flexible access to funds, but it is revolving credit, often variable-rate, and making only the minimum or interest payment can keep the balance outstanding; compare its rate, fees, security and a realistic payoff plan with the instalment loan. A balance transfer or consolidation loan is not automatically cheaper: include transfer or setup fees and compare the total time and amount to repay, including whether an asset becomes collateral.", "If existing payments are becoming difficult, a credit counsellor can help review a budget and explain options such as a debt management plan. FCAC advises consumers to check an agency's services, fees, reputation and written terms; not-for-profit status alone is not proof that a service is suitable. If you think you may miss a payment, contact the lender early and keep notes of what was agreed. Avoid sharing banking passwords or sending sensitive identity documents through unverified channels."], sourceLinks: [{ label: "FCAC: Getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" }, { label: "FCAC: Lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" }] },
         { heading: "Read the agreement before authorizing payments", body: ["Check that the written agreement matches the offer you compared. Confirm the legal lender, amount advanced, payment dates, interest calculation, mandatory fees, late-payment terms, security interest and any automatic debit authorization. If the agreement includes optional insurance, add-ons or a separate service contract, ask for each document and cost separately. Do not assume a verbal description changes the written terms; request corrections in writing before signing.", "Keep a copy of the signed agreement, disclosure, payment schedule and lender contact details. If a payment is withdrawn incorrectly, or the lender changes an amount or date you do not recognize, contact the lender promptly through a verified channel and review your bank's dispute process. The correct complaint route depends on the type of institution and jurisdiction, so use the regulator identified for that lender rather than assuming every lender uses the same process."], sourceLinks: [{ label: "FCAC complaint process for banks", url: "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html" }] },
-        { heading: "Before you accept an offer", body: "Use this short checklist for each written offer.", checklist: { heading: "Borrowing decision checklist", items: ["I know the lender's legal name and the regulator or complaint process that applies.", "I have the written agreement and understand the rate, fees and total repayment.", "I know whether the rate can change and what happens after a missed payment.", "I understand whether a home, vehicle or other asset secures the debt.", "I reviewed optional insurance separately and know whether it is optional.", "The scheduled payment fits my budget with room for essential costs and emergencies.", "I compared at least one realistic alternative and the time needed to repay it."] } },
+        { heading: "What to compare before accepting a loan", body: "Use this checklist with the written disclosure and agreement. A lower monthly payment can still mean a higher total borrowing cost when repayment takes longer.", checklist: { heading: "Loan offer comparison checklist", items: ["Confirm the lender's legal name and the regulator or complaint route that applies.", "Annual percentage rate (APR) or disclosed borrowing cost, including what the quoted measure covers.", "Whether the interest rate and payment are fixed or variable, and how a variable rate can change.", "The loan term and payment frequency.", "Origination, administration and all other required fees.", "Early repayment conditions and any applicable penalties or fees.", "The total amount repayable over the scheduled term.", "What the agreement says happens after a missed or late payment.", "Whether a home, vehicle or other asset secures the debt, and the consequence if payments stop.", "Whether creditor insurance is optional, what it costs and what exclusions apply.", "Whether the payment fits my budget alongside essential expenses and a reasonable contingency.", "At least one realistic alternative and the time needed to repay it."] } },
     ],
     faqs: [
       { question: "What should I compare when shopping for a personal loan?", answer: "Compare the amount advanced, rate and rate-change terms, fees, total repayment, payment schedule, security, optional add-ons, early-repayment rules and default terms." },
@@ -461,7 +1119,16 @@ const expansionArticles: Record<string, Article> = {
       { question: "Can a lender guarantee approval before checking my details?", answer: "A claim of guaranteed approval should prompt careful verification. Do not provide sensitive information or pay a fee until you have independently confirmed the lender and reviewed the written terms." },
       { question: "Does a lender have to offer credit insurance?", answer: "Creditor insurance is a separate product and is optional for a personal loan under FCAC guidance. Review its coverage, exclusions and cost independently before deciding." },
     ],
-    sources: [{ name: "Financial Consumer Agency of Canada — Personal loans", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }, { name: "Financial Consumer Agency of Canada — Lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" }, { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }, { name: "Financial Consumer Agency of Canada — Credit reports and scores", url: "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html" }],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Personal loans", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" },
+      { name: "Financial Consumer Agency of Canada — Lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" },
+      { name: "Financial Consumer Agency of Canada — Getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
+      { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" },
+      { name: "Financial Consumer Agency of Canada — Credit reports and scores", url: "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html" },
+      { name: "Office of the Superintendent of Financial Institutions — What it means to be regulated", url: "https://www.osfi-bsif.gc.ca/en/supervision/what-it-means-be-regulated" },
+      { name: "Financial Consumer Agency of Canada — How to file a complaint with your bank", url: "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html" },
+      { name: "Innovation, Science and Economic Development Canada — Provincial and territorial consumer-protection legislation", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/complaint-roadmap/consumer-protection-legislation-canada" },
+    ],
     related: [{ title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
   "home-insurance-canada": {
@@ -470,14 +1137,18 @@ const expansionArticles: Record<string, Article> = {
     sections: [
         { heading: "Start with the policy type and insured people", body: ["Home insurance is not one standard package. Owner-occupied houses, condominium units, rented homes, tenant contents and seasonal properties can involve different forms of coverage. A condo corporation's insurance and an individual unit owner's policy serve different purposes; tenants generally insure belongings and liability rather than the building itself. Landlords and people who rent out a home should tell the insurer about the use of the property because an unreported change can affect coverage.", "On the declarations page, confirm the insured address, named insureds, occupancy, policy period and limits. Then check whether detached structures, improvements, storage areas or belongings temporarily away from home are included and subject to separate limits. The insurer's current policy wording and endorsements take priority over any general summary."], sourceLinks: [{ label: "FCAC home, condominium and tenant insurance overview", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }],
           table: { caption: "Coverage review starting points", headers: ["Situation", "Questions to check in the policy"], rows: [["Homeowner", "Is the dwelling, contents, outbuildings and liability shown with limits that reflect the property?"], ["Condo or strata unit owner", "What does the corporation insure, and what unit improvements, contents, liability or assessments require your own policy?"], ["Tenant", "Are belongings, personal liability and additional living expenses included, and what limits or exclusions apply?"], ["Landlord or short-term rental host", "Has the insurer been told about rental use, occupancy changes and any business activity?"]] } },
-        { heading: "Understand covered causes, exclusions and water risks", body: ["Some policies describe named perils, while broader forms cover risks subject to listed exclusions. The labels and exact protections vary. Gradual wear, maintenance problems and sudden accidental damage are not interchangeable categories; do not assume a home policy pays for a problem simply because it caused physical damage.", "Water deserves a separate review. Sudden escape from plumbing, sewer backup, overland flooding and groundwater or seepage may be treated differently. Some protections may be optional, limited, excluded or unavailable based on the property and insurer. Ask about each cause in plain language and record the answer, endorsement name, limit and deductible. IBC is an industry association's consumer-information source; the actual policy and the relevant provincial regulator remain the controlling references for your situation."],
-          checklist: { heading: "Water coverage questions", items: ["Is sudden plumbing escape covered, and what exclusions apply?", "Is sewer backup included or available as an endorsement?", "How does the policy define overland water or flood?", "Are groundwater, seepage, storm surge or surface runoff treated separately?", "Does a special deductible or sub-limit apply to any water loss?", "What mitigation steps or vacancy conditions does the policy require?"] } },
-        { heading: "Limits, deductibles and settlement basis", body: ["A limit is the maximum amount payable for a covered item or loss, subject to policy terms. A deductible is the amount the insured must bear for a claim before eligible payment is calculated; a separate deductible or rule may apply to a particular loss. Ask the insurer to explain the arithmetic using the actual wording rather than relying on a generic example.", "For belongings, ask whether settlement is on a replacement-cost basis or actual cash value, which may account for depreciation. For the building, an insured rebuilding limit is not necessarily the same as the home's market value or municipal assessment. Ask how the insurer estimates rebuilding cost and how renovations, building materials, local labour costs and code requirements are reflected. Check sub-limits for valuables, tools, business property, watercraft or items kept off-site."], sourceLinks: [{ label: "FCAC home insurance deductibles and settlement options", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }],
+        { heading: "Understand covered causes, exclusions and water risks", body: ["Some policies describe named perils, while broader forms cover risks subject to listed exclusions. The labels and exact protections vary. Gradual wear, maintenance problems and sudden accidental damage are not interchangeable categories; do not assume a home policy pays for a problem simply because it caused physical damage.", "Water deserves a separate review. Sudden escape from plumbing, sewer backup, overland flooding and groundwater or seepage may be treated differently. Some protections may be optional, limited, excluded or unavailable based on the property and insurer. Ask about each cause in plain language and record the answer, endorsement name, limit and deductible. The Insurance Bureau of Canada explains common distinctions, but the policy wording and relevant provincial regulator control for a particular situation."],
+          checklist: { heading: "Water coverage questions", items: ["Is sudden plumbing escape covered, and what exclusions apply?", "Is sewer backup included or available as an endorsement?", "How does the policy define overland water or flood?", "Are groundwater, seepage, storm surge or surface runoff treated separately?", "Does a special deductible or sub-limit apply to any water loss?", "What mitigation steps or vacancy conditions does the policy require?"] }, sourceLinks: [{ label: "FCAC home insurance coverage overview", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { label: "IBC water damage: what may be covered and excluded", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }] },
+        { heading: "Compare common home insurance coverage", body: ["The table describes common coverage categories in broad terms. A policy may treat these as core sections, endorsements or exclusions, and definitions differ among insurers and provinces. Sewer backup, overland water/flood and groundwater are not interchangeable terms: check whether each risk is covered, excluded or available only by endorsement for your property. The FCAC overview and IBC coverage guidance explain common categories; your own wording and declarations determine the applicable terms."],
+          table: { caption: "Coverage categories to check in your home policy", headers: ["Coverage", "What it generally covers", "Important limitations or exclusions", "What to verify in your policy"], rows: [["Dwelling/building", "The insured home structure for damage caused by covered events.", "Excluded causes, maintenance-related damage, rebuilding-cost assumptions and policy conditions may limit payment.", "Insured address, rebuilding limit, covered causes, settlement basis, exclusions and required updates after renovations."], ["Detached structures", "Structures such as a detached garage or shed may be insured under a separate building limit or category.", "Separate limits, occupancy or use conditions and exclusions may apply; not every structure or item on the property is necessarily included.", "Which structures are insured, their limits, use restrictions and whether the limit is adequate for repair or replacement."], ["Personal belongings", "Household possessions may be covered against specified insured losses, including certain theft or damage.", "Special limits, exclusions, off-premises restrictions and actual-cash-value settlement may apply to some property.", "Contents limit, item sub-limits, off-site coverage and whether settlement is replacement cost or actual cash value."], ["Additional living expenses", "Certain extra accommodation and living costs when an insured loss makes the home unfit to live in.", "Only covered losses qualify; limits, time periods and eligible increased expenses are policy-specific.", "What counts as an eligible extra expense, the applicable limit and duration, and what receipts are needed."], ["Personal liability", "Covered amounts the insured becomes legally responsible to pay for certain bodily injury or property damage to others, subject to the policy.", "Exclusions and limits apply, and business or other activities may not be covered under a standard home policy.", "Who is insured, the liability limit, major exclusions and whether household or property use affects eligibility."], ["Sewer backup", "An endorsement may cover certain damage when water backs up through sewers or drains, as defined in the wording.", "Often not included in a standard policy; availability, exclusions, special deductibles and sub-limits vary.", "Whether an endorsement is present, what backup sources it includes, and its limit, deductible and conditions."], ["Overland water/flood", "An optional coverage may respond to specified surface water entering the property, such as overflow from a body of fresh water, as defined by the insurer.", "May be unavailable or limited based on risk; storm surge, groundwater, seepage and sewer backup may be treated separately.", "The insurer's definitions of flood and overland water, covered entry routes, exclusions, deductible, limit and whether groundwater or sewer backup needs separate protection."]] } },
+        { heading: "Understand deductibles, limits and exclusions", body: ["A limit is the maximum amount payable for a covered item or loss, subject to policy terms. A deductible is the amount the insured must bear for a claim before eligible payment is calculated; a separate deductible or rule may apply to a particular loss. Ask the insurer to explain the arithmetic using the actual wording rather than relying on a generic example.", "For belongings, replacement-cost settlement may pay the cost to repair or replace eligible property under policy conditions, while actual-cash-value settlement may account for depreciation; the contract defines how each is calculated and when conditions such as replacement must be met. For the building, an insured rebuilding limit is not necessarily the same as the home's market value or municipal assessment. Ask how the insurer estimates rebuilding cost and how renovations, building materials, local labour costs and code requirements are reflected. Check sub-limits for valuables, tools, business property, watercraft or items kept off-site.", "Some water damage, maintenance issues, vacancy conditions and gradual damage may be excluded or restricted, but the exact language varies by policy. Read the declarations page for the insured property, limits, deductibles and endorsements, then read the corresponding policy wording for definitions, exclusions and conditions. Do not rely on a coverage label alone to decide whether a particular loss would be covered."], sourceLinks: [{ label: "FCAC home insurance coverage and settlement information", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { label: "IBC: Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }],
           table: { caption: "Terms to locate in your policy", headers: ["Term", "Plain-language question"], rows: [["Limit", "What is the most the policy may pay for this property or type of loss?"], ["Deductible", "What amount do I pay, and does this loss have a separate deductible?"], ["Replacement cost", "What conditions must be met for repair or replacement-cost settlement?"], ["Actual cash value", "How can age, wear or depreciation affect a payment?"], ["Endorsement or rider", "What extra coverage or changed terms does this document add?"]] } },
         { heading: "Prepare a home inventory and claim record", body: ["An inventory is most useful before a loss. Record belongings room by room with a short description, make and model where available, approximate purchase date, receipts for higher-value items and clear photographs or video. Store a copy somewhere separate from the home, such as secure cloud storage or another location. Update it after major purchases or renovations.", "If damage occurs, first protect people and address immediate hazards. Follow emergency directions and take reasonable steps to prevent further damage when safe. Photograph the damage before cleanup if possible, keep receipts for urgent expenses, and contact the insurer promptly for claim instructions. Ask before disposing of damaged property unless keeping it creates a safety risk."],
-          checklist: { heading: "Before and after a loss", items: ["Keep the policy, endorsements and insurer claim contact together.", "Save an off-site inventory with photos and receipts for important items.", "Know who to call for an emergency and how to report a claim.", "Document damage and temporary expenses when safe to do so.", "Keep repair estimates, invoices and all claim correspondence.", "Ask the adjuster before discarding items or authorizing non-emergency work."] } },
+          checklist: { heading: "Home insurance claims checklist", items: ["Protect people first. Take reasonable steps to prevent further damage only where safe; follow emergency directions and do not delay urgent work needed to address an immediate hazard.", "Contact the insurer or its claims representative promptly and ask what to do next.", "When safe, photograph or video damage before cleanup or repairs where practical.", "Keep receipts for emergency repairs, cleanup and temporary accommodation or other additional living expenses.", "Make an inventory of damaged or missing belongings, with descriptions, photos and receipts where available; keep an off-site inventory of important items for future reference.", "Where practical and safe, keep damaged property until the insurer advises that it can be discarded; do not keep items that create a safety or health hazard.", "Keep copies of claim forms, estimates, invoices and communications with the insurer, adjuster and contractors.", "Ask whether the insurer has preferred contractors, how estimates are handled, and what approvals or next steps are required.", "Keep your policy, endorsements and insurer's claim contact accessible, and know how to report an emergency."] } },
         { heading: "Review your policy at renewal and after changes", body: ["Review coverage when the policy renews and after renovations, a new household member, a change in occupancy, a home-based business or a rental arrangement. Ask whether the change affects the insured value, liability, exclusions or eligibility. Provincial insurance regulation and available products differ, so use the provincial regulator's consumer material and your insurer's written answers for location-specific decisions.", "A practical annual review can use three columns: what changed at the property, which policy detail may be affected, and who confirmed the answer. This creates a small record of unresolved questions without assuming that a premium change automatically means coverage has changed."],
           checklist: { heading: "Annual policy review", items: ["Confirm occupancy, residents and rental use are accurate.", "Update the insurer about additions, renovations or major equipment.", "Review dwelling, contents, liability and additional-living-expense limits.", "Check deductibles, exclusions, water endorsements and special item limits.", "Refresh the home inventory and emergency contact information."] } },
+        { heading: "Hypothetical policy-review walkthrough", body: ["Fictional example: Maya owns an older detached home and recently finished part of the basement. At renewal, she compares the declarations page and endorsements with what has changed. She notes the policy's dwelling and contents limits, sees that sewer-backup protection is listed separately, and finds that the finished basement and new belongings are not described in the documents she has on hand. This does not establish that anything is uninsured; it gives her specific points to confirm in writing with the insurer or licensed representative."],
+          table: { caption: "Questions Maya could ask during her fictional policy review", headers: ["What changed or appears in the policy", "What to check", "Question for the insurer"], rows: [["Finished basement renovation", "Whether the dwelling estimate and policy information reflect the changed space and materials", "Does my current dwelling limit account for this work, and what records would help you review it?"], ["Sewer-backup endorsement", "Its limit, deductible, exclusions and any conditions", "What events does this endorsement cover, and how are overland water, groundwater and seepage treated separately?"], ["New belongings", "Contents limit, special-item sub-limits and settlement basis", "Are these items within the general limit, or do any need to be listed or insured separately?"], ["Temporary relocation and liability", "Additional-living-expense and personal-liability limits and conditions", "What limits and covered circumstances apply, and where are they stated in my policy?"]] } },
     ],
     faqs: [
       { question: "Does every home policy cover flooding?", answer: "No. Water coverage depends on the policy and endorsements. Ask separately about sewer backup, overland water, surface runoff and any special deductible or limit." },
@@ -486,19 +1157,20 @@ const expansionArticles: Record<string, Article> = {
       { question: "Does a condo corporation's policy cover everything in my unit?", answer: "No. The corporation's policy and a unit owner's policy cover different interests. Check the corporation's insurance summary and ask a licensed representative about unit improvements, contents, liability and loss assessments." },
       { question: "Will making a claim raise my premium?", answer: "Pricing and renewal decisions depend on the insurer, jurisdiction, policy and circumstances. Ask your insurer how claims history may affect your contract." },
     ],
-    sources: [{ name: "Financial Consumer Agency of Canada — Home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { name: "Insurance Bureau of Canada — Water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }, { name: "Insurance Bureau of Canada — Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }],
+    sources: [{ name: "Financial Consumer Agency of Canada — Home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { name: "Insurance Bureau of Canada — Water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }, { name: "Insurance Bureau of Canada — Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }, { name: "Insurance Bureau of Canada — How to file a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }],
     related: [{ title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" }, { title: "Car Insurance in Canada", slug: "car-insurance-canada" }],
   },
   "car-insurance-canada": {
     title: "Car Insurance in Canada: Complete Guide", category: "AUTO & CAR INSURANCE", description: "A Canadian overview of auto insurance, mandatory provincial coverage, optional protection and questions to ask when comparing policies.", published: "November 13, 2026", readTime: "8 min read",
     introduction: "Canadian auto insurance is shaped by provincial and territorial law, the policy contract, and the insurer or public plan that provides coverage. The same coverage label can have different details across jurisdictions, while requirements and claim systems can change. This guide explains the main concepts and gives you a quote-comparison worksheet. Use it as a starting point, then confirm the current rules and policy wording with the regulator and insurer for the vehicle's registration location.",
     sections: [
-        { heading: "Mandatory coverage and provincial insurance systems", body: ["Every province and territory sets minimum auto-insurance requirements, but coverage names, limits, insurers and claim routes vary. The Insurance Bureau of Canada describes a mixed landscape: British Columbia, Manitoba and Saskatchewan require drivers to obtain mandatory minimum coverage through a government insurer, while other jurisdictions generally use private insurers for mandatory coverage. Québec divides some responsibilities between its public bodily-injury plan and private property-damage liability coverage. These are broad descriptions, not a substitute for current local rules.", "Use the regulator or public insurer for the province where the vehicle is registered. Check the effective date of any information you find, especially when a province has recently changed accident-benefit or claims rules. A move between provinces can require a new policy and different proof, limits or coverage choices."], sourceLinks: [{ label: "IBC province-by-province mandatory coverage overview", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { label: "FCAC provincial and territorial insurance regulators", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
-          table: { caption: "Examples of why local verification matters", headers: ["Jurisdictional example", "What to verify locally"], rows: [["British Columbia, Manitoba and Saskatchewan", "Which coverages are included in the public basic plan and where optional coverage can be purchased."], ["Québec", "How public bodily-injury compensation and private civil-liability/property coverage work together."], ["Other provinces and territories", "Current minimum limits, required coverages, insurer availability and claim process."], ["After moving or changing vehicle use", "Registration deadline, new policy requirements, garaging address and any business or rideshare use."]] } },
-        { heading: "What the common coverage terms mean", body: ["Third-party liability can respond to covered claims that an insured driver is legally responsible for, up to the policy limit. Accident benefits provide specified benefits after an accident, subject to local rules, the policy and eligibility. Direct compensation property damage systems may let an insured claim certain vehicle damage through their own insurer when local conditions are met. None of these labels means every loss or injury is automatically paid.", "Collision or upset coverage generally concerns damage to the insured vehicle from a collision or overturning. Comprehensive coverage generally addresses specified non-collision losses, with the covered perils and exclusions defined by the contract. Some public plans package physical-damage protection differently. Check the declarations page, wording, deductibles and any endorsements rather than relying on a shorthand description."],
-          table: { caption: "Coverage terms to compare", headers: ["Coverage label", "Question for your insurer"], rows: [["Third-party liability", "What limit applies, and what claims or drivers are excluded?"], ["Accident benefits", "Which benefits are included or optional here, and who qualifies?"], ["Direct compensation property damage", "When does this respond, and what deductible or opt-out rules apply?"], ["Collision or upset", "Which collision events are covered, what is the deductible, and how is a total loss valued?"], ["Comprehensive or specified perils", "Which non-collision events are included, excluded or limited?"], ["Endorsements", "What extra or changed coverage does each form add, and what does it cost?"]] } },
-        { heading: "Build a comparable quote request", body: ["Insurance quotes only compare fairly when the information and selected coverage are similar. Provide accurate details about every regular driver, the vehicle identification and use, annual distance if requested, address, claims and convictions when asked. Do not omit a driver or describe personal use when the vehicle is used for delivery, rideshare or other business activity. Ask the insurer how each detail is used and how to correct an error.", "Compare the written coverage, not just the premium. Record the limits, deductibles, optional benefits, exclusions, endorsements, payment fees, cancellation terms and claims contact. If a quote is much cheaper, ask which coverage or assumption differs before choosing. Premiums depend on the individual, vehicle, location, insurer and chosen coverages; this guide does not estimate or predict a reader's price."],
-          table: { caption: "Auto-insurance quote worksheet", headers: ["Comparison item", "Quote A", "Quote B"], rows: [["Insurer or public plan and policy term", "", ""], ["Mandatory limits and benefits", "", ""], ["Collision/comprehensive or included damage protection", "", ""], ["Deductibles and exclusions", "", ""], ["Endorsements and optional benefits", "", ""], ["Premium, payment fees and cancellation terms", "", ""], ["Claims reporting and roadside/repair arrangements", "", ""]] } },
+        { heading: "Mandatory coverage and provincial insurance systems", body: ["Every province and territory sets its own mandatory auto-insurance requirements, but where drivers buy coverage and how the system is organized differ. The Insurance Bureau of Canada groups Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut as primarily private-market jurisdictions for mandatory coverage. British Columbia, Manitoba and Saskatchewan require drivers to obtain basic mandatory coverage through a government insurer; optional coverage arrangements can differ, including availability through private insurers. Québec has a distinct split: the SAAQ public plan compensates for bodily injury, while vehicle owners must obtain private civil-liability insurance for property damage. These are system-level summaries, not a complete description of each jurisdiction's policy.", "Before buying, renewing or moving, verify the applicable provincial or territorial minimum coverages, limits, terminology, claim process and registration requirements with the responsible government, regulator or public insurer. Requirements can change, and a coverage name or rule in one province may not carry over to another."], sourceLinks: [{ label: "IBC mandatory auto coverage by province and territory", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { label: "SAAQ: Québec's public automobile insurance plan", url: "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief" }, { label: "FCAC directory of provincial and territorial insurance regulators", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
+          table: { caption: "Broad differences in where mandatory auto coverage is obtained", headers: ["System overview", "Jurisdictions", "What to verify"], rows: [["Primarily private-market mandatory coverage", "Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut.", "The current mandatory coverages and limits, available insurers and claim procedures for your jurisdiction."], ["Government insurer provides basic mandatory coverage", "British Columbia, Manitoba and Saskatchewan.", "What the public basic plan includes and how optional coverage can be obtained; the public/private arrangement differs by province."], ["Public injury compensation with private property-damage liability", "Québec: the SAAQ public plan addresses bodily-injury compensation, while private insurance covers required civil liability for property damage.", "Which matters go to SAAQ and which require contacting the private insurer, along with current policy requirements."]] } },
+        { heading: "What the common coverage terms mean", body: ["Third-party liability can respond to covered claims that an insured driver is legally responsible for, up to the policy limit. Accident benefits or injury coverage can provide specified medical, rehabilitation, income-replacement or other benefits, subject to local law, eligibility and policy terms. Uninsured automobile coverage may respond to specified losses involving an uninsured or unidentified driver; whether it is mandatory, included in another coverage or separately described depends on the jurisdiction. Direct compensation property damage systems may let an insured claim certain vehicle damage through their own insurer when local conditions are met. None of these labels means every loss or injury is automatically paid.", "Collision or upset coverage generally concerns damage to the insured vehicle from a collision or overturning. Comprehensive coverage generally addresses specified non-collision losses, such as certain theft, weather or vandalism losses, with covered perils and exclusions defined by the contract. Collision and comprehensive are optional in many situations, though a lease or financing agreement may require physical-damage coverage. Public plans may package vehicle-damage protection differently. Check the declarations page, wording, deductibles and endorsements rather than relying on a shorthand description."], sourceLinks: [{ label: "IBC: Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { label: "FSRA Ontario: optional and extra coverage", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }],
+          table: { caption: "Main auto coverages to compare", headers: ["Coverage", "What it generally covers", "How it may vary", "Question to ask"], rows: [["Third-party liability", "Covered amounts the insured is legally responsible to pay for injury to others or damage to their property.", "Minimum limits and wording are set by each jurisdiction; the selected policy limit can be higher than the local minimum.", "What limit applies, who is insured, and what exclusions or situations affect it?"], ["Accident benefits or injury coverage", "Specified benefits for eligible people injured in a collision, which may include medical or rehabilitation support and other benefits.", "Names, benefit types, limits, eligibility and mandatory or optional status vary by jurisdiction and policy.", "Which benefits are included, which can be changed, and who qualifies under my policy?"], ["Collision", "Damage to the insured vehicle from a collision with another object or vehicle or from an upset, as the policy defines it.", "Often optional; a lender or lease contract may require it. A deductible and exclusions apply.", "What collision events are covered, what deductible applies, and how is a total loss settled?"], ["Comprehensive", "Specified non-collision losses, commonly including some theft, fire, weather or vandalism events, subject to the policy.", "Often optional; covered perils, exclusions and deductibles depend on the policy and local product structure.", "Which non-collision perils are covered or excluded, and what deductible applies?"], ["Uninsured automobile", "Specified losses involving an uninsured or unidentified motorist, as defined by the policy and local law.", "May be mandatory or included within a broader coverage in some jurisdictions; terminology, limits and eligible claims vary.", "Is it included, what events and people are covered, and what limit, deductible or claim conditions apply?"], ["Direct compensation property damage (where applicable)", "May cover certain damage to your vehicle through your own insurer when another driver is responsible and statutory conditions are met.", "Not used identically across jurisdictions; eligibility, options and deductibles depend on local rules and policy.", "Does this apply where my vehicle is insured, and what conditions or deductible govern a claim?"]] } },
+        { heading: "Build a comparable quote request", body: ["Insurance quotes only compare fairly when the information and selected coverage are similar. Provide accurate details about every regular driver, the vehicle identification and use, annual distance if requested, address, claims and convictions when asked. Do not omit a driver or describe personal use when the vehicle is used for delivery, rideshare or other business activity. Ask the insurer how each detail is used and how to correct an error.", "Hypothetical Ontario comparison only: imagine the same fictional driver and vehicle receives Quote A for $1,900 per year with a $2 million third-party liability limit, collision coverage with a $500 deductible, and comprehensive coverage with a $500 deductible. Quote B is $1,550 per year with a $1 million liability limit, no collision coverage, and comprehensive coverage with a $1,000 deductible. These invented figures are for comparison practice only; they are not market prices, a recommendation, or a statement of Ontario's required minimums. The offers do not provide equivalent protection: Quote B has a lower liability limit, leaves collision damage outside the selected coverage, and requires the driver to absorb a larger deductible for a covered comprehensive loss. Check that every quote meets local legal and any lease or finance requirements, then compare the full policy wording and the amount of loss you could afford to retain.", "Compare the written coverage, not just the premium. Record the limits, deductibles, optional benefits, exclusions, endorsements, payment fees, cancellation terms and claims contact. If a quote is much cheaper, ask which coverage or assumption differs before choosing. Premiums depend on the individual, vehicle, location, insurer and chosen coverages; this guide does not estimate or predict a reader's price."], sourceLinks: [{ label: "FSRA Ontario: optional vehicle coverage and deductibles", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }],
+          table: { caption: "Auto-insurance quote worksheet", headers: ["Comparison item", "Quote A", "Quote B"], rows: [["Insurer or public plan and policy term", "", ""], ["Mandatory limits and benefits", "", ""], ["Collision/comprehensive or included damage protection", "", ""], ["Deductibles and exclusions", "", ""], ["Endorsements and optional benefits", "", ""], ["Premium, payment fees and cancellation terms", "", ""], ["Claims reporting and roadside/repair arrangements", "", ""]] },
+          checklist: { heading: "Questions before choosing a policy", items: ["What liability limit is included, and what higher limits are available?", "What deductible applies to collision and comprehensive claims?", "Does the policy cover a rental vehicle or replacement transportation after a covered loss, and for how long or up to what limit?", "Which optional endorsements are available, and do they address a need I actually have?", "How are occasional drivers and other household drivers treated, and who must be listed or disclosed?", "What coverage applies if the vehicle is used for business, rideshare or delivery work?", "Which answers are set by local rules and which depend on my insurer's policy wording?"] } },
         { heading: "Decide whether optional physical-damage coverage fits", body: ["For an older or lower-value vehicle, compare the annual cost of optional physical-damage coverage and its deductible with the amount you could reasonably pay to repair or replace the vehicle. For a financed or leased vehicle, the contract may require particular coverage. The insurer's total-loss valuation method, exclusions and settlement terms also matter. A simple comparison can organize the questions, but it cannot predict whether a future claim will be accepted or what a vehicle will be worth then.", "An Ontario-specific example illustrates why location matters: Ontario's regulator lists collision/upset and comprehensive as distinct optional coverages and explains their covered perils and limits. Other provinces may use different wording, packages or public-plan structures. Do not carry Ontario descriptions over to another jurisdiction without checking its regulator and policy."] },
         { heading: "After a collision: prepare without assuming the claim outcome", body: ["Know in advance how to report an emergency and a claim, which documents to keep, and whether your insurer has preferred repair or appraisal steps. After a collision, prioritize safety, contact emergency services where needed and follow the applicable police-reporting requirements. Exchange required information, record what happened when safe, and contact the insurer promptly for instructions. Local collision-reporting rules and timelines vary.", "Keep the policy number, insurer's claims contact, driver and vehicle documents, photos when safe, witness information and receipts for necessary expenses. Do not admit legal responsibility or sign a settlement you do not understand. Ask the insurer to explain coverage, deductibles, the claims process and any deadlines in your jurisdiction."],
           checklist: { heading: "Policy and collision checklist", items: ["Confirm the policy reflects all regular drivers and actual vehicle use.", "Keep proof of insurance and the claims contact accessible.", "Know local emergency and collision-reporting requirements.", "Document the scene only when it is safe and lawful to do so.", "Ask the insurer before authorizing non-emergency repairs.", "Keep claim communications, estimates and receipts together."] } },
@@ -513,6 +1185,231 @@ const expansionArticles: Record<string, Article> = {
     sources: [{ name: "Insurance Bureau of Canada — Mandatory auto insurance requirements", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { name: "Insurance Bureau of Canada — Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { name: "Financial Services Regulatory Authority of Ontario — Optional and extra coverage (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }, { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
     related: [{ title: "Personal Loans in Canada", slug: "personal-loans-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
+  "tenant-insurance-guide-canada": {
+    title: "Tenant Insurance in Canada: Coverage, Costs and What Renters Need to Know",
+    category: "HOME INSURANCE",
+    description: "A practical guide to renters insurance in Canada, including belongings, liability, additional living expenses, policy limits, exclusions, quotes and claims.",
+    published: "November 17, 2026",
+    readTime: "15 min read",
+    introduction: "Renting a home does not remove every financial risk of a fire, theft, water incident or accidental injury. Tenant insurance—also called renters insurance—may protect a renter's belongings and provide other coverage described in the policy. The landlord's building policy is generally intended for the owner's insured property and liability; do not assume it protects a tenant's possessions or personal liability. Coverage, lease terms and legal responsibilities vary by province or territory, insurer and contract. This guide helps renters organize questions and compare written policies; it cannot determine what a particular policy will pay.",
+    sections: [
+      {
+        heading: "What tenant insurance is and why renters consider it",
+        body: [
+          "Tenant insurance is a package of coverages that may include personal belongings, personal liability and additional living expenses after an insured event makes the rented home temporarily unfit to live in. Exact coverage depends on the policy form, endorsements, exclusions, limits, deductible and facts of a loss. A policy might help after a covered fire or theft, for example, but the event and circumstances must meet the contract's terms. Never rely on a broad label such as “comprehensive” or “all-risk” without reading what the insurer means by it.",
+          "Renters often have more belongings than they realize: clothes, furniture, kitchen equipment, electronics, bicycles, tools and items stored away from the home. Replacing several everyday items at once can be difficult even when each item seems inexpensive. Liability coverage can also matter if the insured is legally responsible for covered injury or damage to another person's property. These are reasons to investigate protection, not a guarantee that a claim will be accepted or that insurance is right for every person.",
+          "The Financial Consumer Agency of Canada explains common home-insurance coverage, deductibles and how to compare protection, including tenant policies. Its overview is a starting point; the policy wording and insurer's written explanations govern a specific contract."
+        ],
+        sourceLinks: [{ label: "FCAC: Home insurance, including tenant insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }]
+      },
+      {
+        heading: "Tenant insurance and landlord insurance protect different interests",
+        body: [
+          "A landlord's property policy may insure the building or the landlord's own property and liability, subject to its terms. It should not be treated as the renter's contents policy. A tenant's possessions, personal liability and temporary living costs may require coverage arranged by the tenant. The renter should also avoid assuming that the landlord's policy will pay for damage the tenant causes; responsibility, negligence, policy terms and local law can all matter.",
+          "The rental agreement is separate from the insurance contract. A lease may address insurance as one of its terms, but whether a landlord can require particular coverage depends on the applicable provincial or territorial tenancy law and the agreement. For example, Ontario's standard lease guide describes an option for the parties to agree that a tenant obtain liability insurance, while contents insurance is the tenant's own choice under that guide. That Ontario example should not be generalized to another province or territory. Check the current tenancy authority for the location and ask a local legal professional if the lease wording is unclear.",
+          "If proof of insurance is requested, ask what coverage and evidence are required, who must be insured, the deadline, and whether the landlord needs notice if the policy changes. Do not send an entire policy or personal information unless it is necessary and you understand who will receive it."
+        ],
+        sourceLinks: [
+          { label: "FCAC: Renting an apartment or house", url: "https://www.canada.ca/en/financial-consumer-agency/services/renting-first-apartment.html" },
+          { label: "Ontario: Guide to the standard lease (Ontario-specific example)", url: "https://www.ontario.ca/page/guide-ontarios-standard-lease" }
+        ]
+      },
+      {
+        heading: "Compare common tenant insurance coverages",
+        body: "A policy can combine several protections, but availability, limits, definitions and exclusions are not identical among insurers. Use the table to identify questions for your own quote and wording.",
+        table: {
+          caption: "Common renter-policy coverage areas to verify",
+          headers: ["Coverage", "What it may address", "What to verify"],
+          rows: [
+            ["Personal belongings", "Covered loss or damage to the tenant's eligible possessions, subject to insured events, limits and conditions.", "Which events are insured; limits for jewellery, bikes, electronics or business property; off-premises coverage; replacement-cost or actual-cash-value settlement."],
+            ["Personal liability", "Certain claims alleging the insured is legally responsible for injury to another person or damage to another's property.", "Who is insured, the limit, exclusions, legal defence terms and whether accidental damage to a rented unit is addressed."],
+            ["Additional living expenses", "Specified reasonable extra costs if an insured event makes the rental temporarily unfit to live in, subject to policy conditions.", "What counts as unfit, covered causes, duration or dollar limits, approval process and receipts required."],
+            ["Water damage and sewer backup", "Only the water events and endorsements described by the policy; some protection may need to be added.", "Whether sewer backup, overland water, groundwater, plumbing escape and rain entry are treated differently, with what limits, deductibles and exclusions."],
+            ["Accidental damage or tenant-caused damage", "Some policies may address specific accidental damage or liability scenarios under particular terms.", "Whether the rented building or landlord's property is included, what “accidental” means, and which exclusions or separate endorsements apply."],
+            ["Theft, fire, smoke or vandalism", "Losses caused by an insured peril, if the event and damaged property meet the policy wording.", "Evidence needed, special item limits, vacancy conditions, reporting requirements and whether unattended or stored property has restrictions."]
+          ]
+        },
+        sourceLinks: [{ label: "IBC: Types of home insurance coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }]
+      },
+      {
+        heading: "Read the policy's limits, exclusions and water wording",
+        body: [
+          "A coverage name is only a summary. The declarations page identifies the insured people, address, policy dates, selected limits, deductibles and endorsements. The full wording explains definitions, covered causes of loss, exclusions, duties after a loss, and how a claim is valued. Check both documents and ask the insurer to explain terms you cannot match to your situation. Keep the version that applies to your policy period.",
+          "Water coverage deserves its own review. Sewer backup means water entering through a sewer or drain under the insurer's definition; overland water commonly describes water flowing over land into a building; groundwater and seepage can be addressed differently again. These terms are not interchangeable, and an endorsement for one kind of water event does not necessarily cover another. Policies may also restrict damage from repeated seepage, poor maintenance, freezing, vacancy or a known condition. Ask which source of water is covered, whether a separate endorsement is available, and what limit, deductible, waiting period or prevention condition applies.",
+          "IBC's flood and water information explains why homeowners and renters should distinguish water hazards and review insurer-specific protection. The article is industry guidance, not a substitute for the insurer's contract or the rules of a regulator."
+        ],
+        sourceLinks: [{ label: "IBC: Flood and water damage protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }, { label: "Government of Canada: Be a flood-ready renter", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/floods/flood-risk/be-a-flood-ready-renter.html" }]
+      },
+      {
+        heading: "Replacement cost, actual cash value and deductibles",
+        body: [
+          "Replacement-cost settlement generally refers to the cost of replacing eligible property with a comparable new item under the policy's conditions. Actual cash value may account for age, wear or depreciation. The labels do not tell you every claim rule: an insurer may apply conditions, item limits, proof requirements or a payment sequence before releasing a replacement-cost amount. Ask for the policy's definition and a plain-language example using an ordinary item you own.",
+          "A deductible is the portion of an insured loss the policyholder pays before the insurer contributes, subject to the contract and how the claim is adjusted. Higher deductibles may change a quote, but the tenant should consider whether that amount could be paid after an unexpected loss. The policy may have different deductibles for particular events, such as water-related claims. Record each deductible separately rather than assuming one figure applies to every claim.",
+          "Coverage limits cap what may be paid for a category or item; sublimits can apply to particular property, while a policy may set a total contents limit. Compare the possible settlement to the cost and practical difficulty of replacing the belongings that matter to you. Do not rely on an online estimate if the policy's valuation method or limits are unclear."
+        ],
+        sourceLinks: [{ label: "FCAC: Home insurance coverage, limits and deductibles", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }]
+      },
+      {
+        heading: "Estimate the value of belongings before requesting quotes",
+        body: [
+          "A room-by-room inventory makes it easier to choose a contents limit and to provide records after a loss. Walk through the home and list broad groups first: furniture, clothing, kitchen items, electronics, books, sports equipment, tools, decorations and personal documents. Include items in closets, storage lockers or other locations only after checking whether and how the policy covers them. List roommates' property separately so ownership is clear.",
+          "For higher-value or unusual items, record the make, model, approximate purchase date and available receipt, appraisal or photograph. Store a copy of the inventory somewhere other than the rental home, such as secure cloud storage or with a trusted person. A short phone video can help show a room's contents, but protect it with account security and avoid recording sensitive documents or other people without consent.",
+          "Do not confuse the amount paid years ago with the amount that may be available under a policy today. Ask whether settlement is replacement cost or actual cash value, whether special categories have sublimits, and what evidence is needed. If your belongings change substantially, update the insurer rather than assuming the original limit still fits."
+        ],
+        table: {
+          caption: "A simple contents-inventory worksheet",
+          headers: ["Area or category", "Examples to record", "Evidence to keep"],
+          rows: [
+            ["Living room", "Sofa, tables, television, lamps, rugs", "Photos, receipts or model details for higher-value items"],
+            ["Bedroom and clothing", "Bed, storage, clothing, accessories", "Room photos and purchase records where available"],
+            ["Kitchen", "Cookware, small appliances, dishes", "Photos and receipts for major appliances or costly items"],
+            ["Electronics and work equipment", "Computer, camera, audio gear, eligible work property", "Serial numbers, receipts and confirmation of policy limits"],
+            ["Storage and recreation", "Bicycle, tools, sports gear, seasonal belongings", "Photos, serial numbers and confirmation of off-premises limits"]
+          ]
+        }
+      },
+      {
+        heading: "What affects tenant insurance quotes?",
+        body: [
+          "Insurers set prices using their own rating methods and information about the applicant, rental address, selected limits, deductibles and requested protections. A quote may take account of building or neighbourhood characteristics, claims information, coverage choices, payment arrangements or other details the insurer asks for. The factors and their weight are not universal, and a quote is not a promise that the policy will be issued on identical terms.",
+          "Compare the protection as well as the premium. A lower quote may have a higher deductible, lower contents or liability limit, fewer endorsements, different water coverage, a different settlement basis or an eligibility condition. A higher price does not automatically mean broader protection either. Ask for written details from each insurer and compare the same household information and coverage selections. Never alter or omit facts to obtain a lower quote; correct information matters if a claim is later reviewed.",
+          "FCAC recommends considering coverage, limits and deductibles when comparing home insurance. Ask the insurer what assumptions appear in the quote, whether fees or taxes are included, how payment frequency affects the total, and what could change between quote and policy issuance."
+        ],
+        sourceLinks: [{ label: "FCAC: Compare home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }]
+      },
+      {
+        heading: "Questions to ask before buying a policy",
+        body: "Ask the same questions of each insurer or licensed representative and request important answers in writing. A concise written comparison can prevent a price-only decision.",
+        checklist: {
+          heading: "Policy questions for renters",
+          items: [
+            "Which people are insured, and which belongings are included?",
+            "What is the contents limit, and do valuables or business equipment have sublimits?",
+            "How are belongings settled: replacement cost, actual cash value or another method?",
+            "What are the liability limit and deductible for each coverage that applies?",
+            "Is accidental damage to the rented unit addressed, and under which wording or endorsement?",
+            "Are sewer backup, overland water and groundwater covered or available as separate options?",
+            "What conditions apply to vacancy, travel, freezing, security devices or reporting a change in occupancy?",
+            "What additional living expense protection applies if the unit cannot be occupied after a covered event?",
+            "Are roommates, partners, children, guests or occasional occupants insured under this contract?",
+            "What documents are needed to bind the policy, make a claim or prove the value of property?",
+            "How do cancellation, renewal, payment fees and moving to a new address work?"
+          ]
+        }
+      },
+      {
+        heading: "Landlord requirements, roommates and shared rentals",
+        body: [
+          "Whether tenant insurance can be required by a landlord is a legal and lease question that depends on the jurisdiction and agreement. Do not treat a practice in one province as a Canada-wide rule. Read the lease, check the official tenancy guidance for the rental location, and get local legal help if a term appears inconsistent with the applicable law. Insurance does not replace the tenant's duties under a lease or tenancy legislation.",
+          "Roommates should not assume one policy automatically covers every person and every item in a shared home. Insurers may define an insured person by relationship, residence or named status. If people are not related, share expenses, sublet rooms or move in and out at different times, the policy may need specific disclosure. Ask the insurer in writing whether each roommate is an insured, whether their belongings are included, and how a claim by one person could affect another. Separate policies may make ownership and claim handling clearer, but check the costs and terms rather than assuming.",
+          "Keep an updated list of who lives at the address and tell the insurer about material occupancy changes, such as a roommate leaving, a sublet, a long absence or a change in how the space is used. Do not share another person's personal details with an insurer unless you have permission or a clear reason to do so."
+        ]
+      },
+      {
+        heading: "Students, temporary accommodation and condominium rentals",
+        body: [
+          "A student living away from a parent's home should ask whether any existing policy extends to them, what kind of residence is included and what limits apply. Do not assume a parent's policy covers a dormitory, shared rental or belongings in another province. Confirm the student's own address, who owns the property and whether a separate tenant policy is needed. Residence rules, lease terms and insurer definitions can all matter.",
+          "For furnished or temporary accommodation, clarify which belongings are yours, which are supplied by the host or landlord, and who is responsible for damage. If a short-term rental, home-sharing arrangement, sublet or business use is involved, disclose it accurately and ask the insurer whether the policy responds. Standard tenant terms may not fit every non-standard occupancy.",
+          "A condominium renter may have to follow building rules and use common areas, but the condo corporation's policy and the landlord's policy are not the renter's contents coverage. Ask about personal liability, damage to another unit, water incidents and any requirements in the lease. The insurer can explain available coverages; the condominium corporation or landlord can provide relevant building documents, while a local legal adviser can explain rights and duties."
+        ]
+      },
+      {
+        heading: "Fire, smoke, theft, vandalism and accidental damage",
+        body: [
+          "Policies commonly describe specific insured events involving fire, smoke, theft or vandalism, but no label guarantees payment for every incident. The event must fit the wording, the property must fall within the covered category, and the policyholder must meet applicable duties such as reporting, documentation and reasonable steps to protect property. Some valuable items, property left in a vehicle, belongings in storage or business property may have special limits or conditions.",
+          "For accidental damage, separate a claim for your own belongings from a claim that you are legally responsible for damage to another person's property. The policy may treat these differently, and a lease can separately set out repair or reporting duties. Tell the insurer what happened accurately and promptly, preserve records and ask which coverage section is being considered. Do not promise a landlord or neighbour that insurance will pay before the insurer reviews the facts.",
+          "If an incident involves a safety concern, leave the area and contact emergency services or the appropriate utility first. Insurance paperwork can wait until people are safe."
+        ]
+      },
+      {
+        heading: "What to do after a loss or damage",
+        body: [
+          "First protect people. If there is a fire, unsafe structure, electrical hazard, gas smell, flooding near electricity or another immediate danger, leave and call emergency services or the responsible utility. Do not enter an unsafe area to photograph property or retrieve belongings. Notify the landlord or property manager about building damage and urgent access issues, then contact your insurer as soon as practical using the claims number in your documents.",
+          "Take reasonable steps to prevent further damage only when it is safe, and keep receipts for emergency expenses. Photograph or video affected areas and belongings after the immediate danger has passed. Make an itemized list of damaged or missing property, with purchase information or other evidence when available. Ask before discarding damaged items if practical; if health, safety or sanitation requires immediate disposal, document the condition first when safe and keep records of what was removed.",
+          "Keep copies of claim forms, emails, messages, estimates, receipts and notes of calls. Ask who will inspect the loss, which contractors may be used, whether estimates need prior approval, what temporary accommodation is covered, and when the insurer expects the next update. Do not authorize non-emergency work beyond what is necessary to prevent further harm without understanding how the insurer wants the claim documented."
+        ],
+        checklist: {
+          heading: "Tenant claim checklist",
+          items: [
+            "Move to safety and contact emergency services or a utility if needed.",
+            "Notify the landlord or property manager about damage to the rental unit or building.",
+            "Contact the insurer promptly and follow its claim instructions.",
+            "Take reasonable steps to prevent further damage, only where safe.",
+            "Photograph or video damage after the area is safe to enter.",
+            "List damaged belongings and keep receipts for emergency repairs or temporary accommodation.",
+            "Ask the insurer before discarding damaged property where practical; document it first if immediate disposal is necessary.",
+            "Keep copies of all communications, estimates, claim documents and payment records.",
+            "Ask about approved contractors, estimates, temporary living costs and next steps."
+          ]
+        },
+        sourceLinks: [{ label: "IBC: How to file a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }]
+      },
+      {
+        heading: "Update coverage when moving or changing your household",
+        body: [
+          "Tell the insurer about a move before the current policy ends and ask how coverage transfers, when the new address takes effect and whether the new building changes the quote. A policy tied to one address does not automatically mean every move is covered without notification. Coordinate the start date of the new policy with the end date of the old one so there is no unintended gap, and ask whether belongings are covered during transit or temporary storage.",
+          "Review limits after buying expensive property, receiving gifts, adding a roommate, working from home, adopting a pet or changing how the rental is used. These changes do not all affect every contract in the same way; the important step is to give accurate information and obtain the insurer's response. When cancelling, ask for the effective date, any return premium or cancellation charge, and written confirmation. Do not cancel until replacement coverage is arranged if you still need protection or the lease requires it."
+        ]
+      },
+      {
+        heading: "Renter's planning checklist",
+        body: "Use this list when preparing for a move-in, renewal or quote review. Keep the policy, inventory and lease documents in a secure place outside the rental unit.",
+        checklist: {
+          heading: "Before and after moving in",
+          items: [
+            "Read the lease and check the local tenancy authority's current guidance about insurance terms.",
+            "List the people who live in the unit and ask the insurer who is insured under the policy.",
+            "Make a room-by-room inventory and photograph belongings without exposing sensitive information.",
+            "Choose a contents limit based on the items and settlement basis you understand.",
+            "Compare liability, additional living expense, water options, deductibles, exclusions and limits across written quotes.",
+            "Confirm any landlord request for proof and share only the information that is required.",
+            "Save policy wording, declarations, receipts and claim contacts somewhere accessible if the unit is damaged.",
+            "Revisit coverage after a move, household change or major purchase."
+          ]
+        }
+      },
+      {
+        heading: "Related Home Logic guidance",
+        body: "Renters may also want to understand how home policies differ for owners and what to plan when buying a first home. These guides provide separate educational overviews; neither determines coverage under a tenant's contract.",
+        internalLinks: [
+          { label: "Home Insurance in Canada: Complete Guide", href: "/search/article/home-insurance-canada" },
+          { label: "First-Time Home Buyer Guide in Canada", href: "/search/article/first-time-home-buyer-guide-canada" },
+          { label: "Home Insurance category", href: "/category/home-insurance" }
+        ]
+      },
+      {
+        heading: "A visual map of common renter-policy questions",
+        body: "This diagram is an original editorial illustration, not a sample policy or a promise that every tenant policy contains each coverage. Ask the insurer which protections are included, optional or unavailable for your circumstances.",
+        image: { src: "/images/articles/tenant-insurance-guide-canada-coverage-map.webp", alt: "Diagram showing belongings, liability and temporary living costs as separate tenant insurance questions", caption: "Illustration only: actual tenant policy coverage depends on the contract and selected endorsements." }
+      }
+    ],
+    faqs: [
+      { question: "Is tenant insurance mandatory everywhere in Canada?", answer: "There is no single answer that applies to every province, territory, lease or rental arrangement. Check the tenancy law and agreement for the property location, and ask a local legal professional if a requirement is unclear." },
+      { question: "Does my landlord's insurance cover my belongings?", answer: "Do not assume so. A landlord's policy generally protects the owner's insured interests. Ask your landlord and insurer about their respective policies, and arrange your own contents coverage if you want it." },
+      { question: "Does tenant insurance cover every kind of water damage?", answer: "No. Sewer backup, overland water, groundwater, plumbing leaks and gradual seepage may be treated differently. Check the wording and endorsements for the exact source, limits, deductible and exclusions." },
+      { question: "Are roommates covered by one tenant policy?", answer: "Not automatically. The policy defines insured people and property. Ask the insurer in writing whether each roommate is insured and whether their belongings are included; separate policies may be appropriate." },
+      { question: "How much tenant insurance do I need?", answer: "There is no universal limit. Inventory belongings, review settlement terms and sublimits, and ask an insurer or licensed representative to explain available contents and liability limits." },
+      { question: "Can a student be covered by a parent's policy?", answer: "Possibly, depending on the policy, the student's residence and insurer definitions. Confirm the address, housing type, property limits and any conditions directly with the insurer before relying on it." },
+      { question: "What is the difference between replacement cost and actual cash value?", answer: "Replacement cost generally concerns replacing eligible property under policy conditions; actual cash value may account for depreciation. The exact definitions, evidence and claim-payment process are set out in the policy." },
+      { question: "What should I do first after a fire or water loss?", answer: "Protect people first and leave an unsafe area. Contact emergency services or a utility when needed, notify the landlord about building damage, then contact the insurer promptly and follow its claim instructions." },
+      { question: "Will my quote price stay the same after I apply?", answer: "Not necessarily. The insurer may verify application details and decide eligibility and final terms. Ask what information can change the quote, whether fees are included and when coverage becomes effective." },
+      { question: "Should I cancel tenant insurance when I move?", answer: "Contact the insurer before the move. Ask whether the policy can transfer, when the new address is covered, whether belongings are covered in transit, and how to cancel or replace the old contract without an unintended gap." }
+    ],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" },
+      { name: "Financial Consumer Agency of Canada — Renting an apartment or house", url: "https://www.canada.ca/en/financial-consumer-agency/services/renting-first-apartment.html" },
+      { name: "Government of Canada — Be a flood-ready renter", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/floods/flood-risk/be-a-flood-ready-renter.html" },
+      { name: "Insurance Bureau of Canada — Types of home insurance coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" },
+      { name: "Insurance Bureau of Canada — Flood and water protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+      { name: "Insurance Bureau of Canada — How to file a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" },
+      { name: "Ontario — Guide to the standard lease (Ontario-specific example)", url: "https://www.ontario.ca/page/guide-ontarios-standard-lease" }
+    ],
+    related: [
+      { title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" },
+      { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" },
+      { title: "Home Inspection Guide in Canada", slug: "home-inspection-guide-canada" }
+    ]
+  },
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -521,11 +1418,27 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const entry = publishedEntries.find((item) => item.slug === slug);
   const title = article ? (entry?.brief.seoTitle ?? `${article.title} | Home Logic`) : "Article Not Found";
   const description = article ? (entry?.brief.metaDescription ?? article.description) : "";
+  const image = entry?.image;
+  const imageUrl = image && siteBaseUrl ? new URL(image.src, siteBaseUrl).toString() : undefined;
 
   return {
     title,
     description: article ? description : undefined,
     ...canonicalMetadata(`/search/article/${slug}`, title, description),
+    ...(imageUrl && image
+      ? {
+          openGraph: {
+            type: "article" as const,
+            url: new URL(`/search/article/${slug}`, siteBaseUrl).toString(),
+            siteName: "Home Logic",
+            locale: "en_CA",
+            title,
+            description,
+            images: [{ url: imageUrl, width: 1200, height: 675, alt: image.alt }],
+          },
+          twitter: { card: "summary_large_image" as const, title, description, images: [imageUrl] },
+        }
+      : {}),
   };
 }
 
@@ -546,6 +1459,7 @@ export default async function ArticlePage({ params }: Props) {
     description: article.description,
     datePublished: entry?.publishedAt,
     dateModified: entry?.updatedAt,
+    ...(entry?.image ? { image: new URL(entry.image.src, siteBaseUrl).toString() } : {}),
     author: { "@type": "Organization", name: "Home Logic" },
     publisher: { "@type": "Organization", name: "Home Logic" },
     ...(articleUrl ? { mainEntityOfPage: articleUrl } : {}),
@@ -558,11 +1472,12 @@ export default async function ArticlePage({ params }: Props) {
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 py-5 text-xs text-[#536170]"><Link href="/" className="hover:text-[#8e6938]">Home</Link><span>/</span>{category ? <Link href={`/category/${category.slug}`} className="hover:text-[#8e6938]">{category.name}</Link> : <Link href="/#categories" className="hover:text-[#8e6938]">Home &amp; Property Guides</Link>}<span>/</span><span className="text-[#172b46]">{article.title}</span></nav>
       </div>
       <section className="border-y border-[#e8e5df] bg-white">
-        <div className="mx-auto max-w-5xl px-5 py-10 md:px-8 md:py-14">
+        <div className="motion-enter mx-auto max-w-5xl px-5 py-10 md:px-8 md:py-14">
           <p className="inline-flex rounded-md bg-[#f4ecdf] px-3 py-2 text-sm font-semibold text-[#765a33]">{categoryLabel}</p>
           <h1 className="mt-5 max-w-4xl text-4xl font-extrabold leading-[1.12] tracking-tight md:text-6xl">{article.title}</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-[#5c6670] md:text-xl">{article.description}</p>
           <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#ece9e3] pt-5 text-sm text-[#536170]"><span className="font-semibold text-[#34485b]">Home Logic</span><span>Published {article.published}</span>{entry?.updatedAt && <span>Last updated {new Date(`${entry.updatedAt}T00:00:00.000Z`).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</span>}<span>{article.readTime}</span></div>
+          {entry?.image && <ArticleImage slug={slug} className="mt-8 rounded-xl" sizes="(max-width: 768px) calc(100vw - 40px), 960px" preload showCredit />}
         </div>
       </section>
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 md:px-8 lg:grid-cols-[260px_minmax(0,760px)] lg:justify-center lg:gap-14 lg:py-14">
@@ -571,11 +1486,11 @@ export default async function ArticlePage({ params }: Props) {
           <div className="mt-4 rounded-xl bg-[#172b46] p-5 text-white"><p className="text-xs font-bold  text-[#dfbd8b]">Explore Home Logic</p><p className="mt-2 text-sm leading-6 text-slate-200">Browse more Canadian consumer and home guides.</p><Link href="/search" className="mt-4 inline-block text-sm font-semibold text-white underline decoration-[#bd9860] underline-offset-4">Find a guide</Link></div>
         </aside>
         <article className="min-w-0">
-          <section id="introduction" className="scroll-mt-8 rounded-xl border border-[#e8e3da] bg-white p-6 shadow-[0_8px_28px_rgba(23,43,70,.04)] md:p-9"><h2 className="text-2xl font-bold">Introduction</h2><p className="mt-4 text-[17px] leading-8 text-[#394653]">{article.introduction}</p></section>
-          <div className="mt-8 space-y-3">{article.sections.map((section, index) => <section key={section.heading} id={`section-${index}`} className="scroll-mt-8 border-b border-[#e7e3dc] py-7 first:pt-2"><h2 className="mt-2 text-2xl font-bold leading-snug md:text-[28px]">{section.heading}</h2>{(Array.isArray(section.body) ? section.body : [section.body]).map((paragraph, paragraphIndex) => <p key={paragraphIndex} className="mt-4 text-base leading-8 text-[#46515c]">{paragraph}</p>)}{section.sourceLinks?.length ? <p className="mt-4 text-sm leading-6 text-[#536170]">Related guidance: {section.sourceLinks.map((source, sourceIndex) => <span key={source.url}>{sourceIndex > 0 ? "; " : ""}<a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172b46]">{source.label}</a></span>)}</p> : null}{section.table && <><div className="mt-6 overflow-x-auto rounded-xl border border-[#e5e0d7] bg-white" role="region" aria-label={section.table.caption} tabIndex={0}><table className="w-full min-w-[640px] border-collapse text-left text-sm"><caption className="px-4 py-3 text-left font-semibold text-[#34485b]">{section.table.caption}</caption><thead className="bg-[#f2f0eb] text-[#34485b]"><tr>{section.table.headers.map((header) => <th key={header} scope="col" className="border-y border-[#e5e0d7] px-4 py-3 font-bold">{header}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex} className="odd:bg-white even:bg-[#faf9f6]">{row.map((cell, cellIndex) => cell ? <td key={cellIndex} className="border-b border-[#eeeae3] px-4 py-3 align-top leading-6 text-[#46515c]">{cell}</td> : <td key={cellIndex} className="border-b border-[#eeeae3] px-4 py-3 align-top"><span className="sr-only">Enter a value</span></td>)}</tr>)}</tbody></table></div><p className="mt-2 text-xs text-[#536170] md:hidden">Swipe horizontally to read all columns.</p></>}{section.checklist && <div className="mt-6 rounded-xl border border-[#e8e3da] bg-white p-5 md:p-6"><h3 className="text-lg font-bold">{section.checklist.heading}</h3><ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-7 text-[#46515c]">{section.checklist.items.map((item) => <li key={item}>{item}</li>)}</ul></div>}</section>)}</div>
+          <section id="introduction" className="motion-reveal scroll-mt-8 rounded-xl border border-[#e8e3da] bg-white p-6 shadow-[0_8px_28px_rgba(23,43,70,.04)] md:p-9"><h2 className="text-2xl font-bold">Introduction</h2><p className="mt-4 text-[17px] leading-8 text-[#394653]">{article.introduction}</p></section>
+          <div className="mt-8 space-y-3">{article.sections.map((section, index) => <section key={section.heading} id={`section-${index}`} className="scroll-mt-8 border-b border-[#e7e3dc] py-7 first:pt-2 motion-reveal"><h2 className="mt-2 text-2xl font-bold leading-snug md:text-[28px]">{section.heading}</h2>{(Array.isArray(section.body) ? section.body : [section.body]).map((paragraph, paragraphIndex) => <p key={paragraphIndex} className="mt-4 text-base leading-8 text-[#46515c]">{paragraph}</p>)}{section.image && <figure className="mt-6 max-w-3xl"><Image src={section.image.src} alt={section.image.alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" /><figcaption className="mt-2 text-xs leading-5 text-[#536170]">{section.image.caption}</figcaption></figure>}{section.internalLinks?.length ? <p className="mt-4 text-sm leading-6 text-[#536170]">Related Home Logic guides: {section.internalLinks.map((item, itemIndex) => <span key={item.href}>{itemIndex > 0 ? "; " : ""}<Link href={item.href} className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">{item.label}</Link></span>)}</p> : null}{section.sourceLinks?.length ? <p className="mt-4 text-sm leading-6 text-[#536170]">Related guidance: {section.sourceLinks.map((source, sourceIndex) => <span key={source.url}>{sourceIndex > 0 ? "; " : ""}<a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172b46]">{source.label}</a></span>)}</p> : null}{section.table && <><div className="mt-6 overflow-x-auto rounded-xl border border-[#e5e0d7] bg-white" role="region" aria-label={section.table.caption} tabIndex={0}><table className="w-full min-w-[640px] border-collapse text-left text-sm"><caption className="px-4 py-3 text-left font-semibold text-[#34485b]">{section.table.caption}</caption><thead className="bg-[#f2f0eb] text-[#34485b]"><tr>{section.table.headers.map((header) => <th key={header} scope="col" className="border-y border-[#e5e0d7] px-4 py-3 font-bold">{header}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex} className="odd:bg-white even:bg-[#faf9f6]">{row.map((cell, cellIndex) => cell ? <td key={cellIndex} className="border-b border-[#eeeae3] px-4 py-3 align-top leading-6 text-[#46515c]">{cell}</td> : <td key={cellIndex} className="border-b border-[#eeeae3] px-4 py-3 align-top"><span className="sr-only">Enter a value</span></td>)}</tr>)}</tbody></table></div><p className="mt-2 text-xs text-[#536170] md:hidden">Swipe horizontally to read all columns.</p></>}{section.checklist && <div className="mt-6 rounded-xl border border-[#e8e3da] bg-white p-5 md:p-6"><h3 className="text-lg font-bold">{section.checklist.heading}</h3><ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-7 text-[#46515c]">{section.checklist.items.map((item) => <li key={item}>{item}</li>)}</ul></div>}</section>)}</div>
           <section id="faqs" className="scroll-mt-8 mt-10 rounded-xl border border-[#e8e3da] bg-white p-6 md:p-8"><h2 className="mt-2 text-2xl font-bold">Frequently asked questions</h2><div className="mt-4 divide-y divide-[#eeeae3]">{article.faqs.map((faq) => <div key={faq.question} className="py-5"><h3 className="font-bold leading-6 text-[#26394c]">{faq.question}</h3><p className="mt-2 text-[15px] leading-7 text-[#5b6670]">{faq.answer}</p></div>)}</div></section>
           <section id="sources" className="scroll-mt-8 mt-8 rounded-xl border border-[#e8e3da] bg-[#f2f0eb] p-6 md:p-8"><h2 className="mt-2 text-2xl font-bold">Sources and references</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Consult the original guidance and confirm current requirements with the authorities relevant to your location.</p><ul className="mt-5 grid gap-3">{article.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-4 rounded-xl border border-[#e3ddd2] bg-white px-4 py-3 text-sm font-semibold text-[#315c80] transition hover:border-[#bd9860] hover:text-[#8e6938]"><span>{source.name}</span><span aria-hidden="true">↗</span></a></li>)}</ul><p className="mt-5 text-sm leading-6 text-[#536170]">Explore more Canadian government and established industry references in the <Link href="/resources" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4">Home Logic Resources directory</Link>.</p></section>
-          {relatedArticles.length > 0 && <section className="mt-10"><p className="text-sm font-semibold text-[#765a33]">Keep exploring</p><h2 className="mt-2 text-2xl font-bold">Related home topics</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Continue with practical guides connected to this topic.</p><div className="mt-5 grid gap-4 sm:grid-cols-2">{relatedArticles.map((item) => <Link key={item.slug} href={`/search/article/${item.slug}`} className="group rounded-xl border border-[#e4dfd6] bg-white p-5 transition-colors hover:border-[#bd9860]"><span className="text-[11px] font-bold  text-[#765a33]">Home Logic Guide</span><span className="mt-2 block text-lg font-bold leading-6 text-[#20374d] group-hover:text-[#8e6938]">{item.title}</span><span className="mt-4 block text-sm font-semibold text-[#315c80]">Read guide</span></Link>)}</div></section>}
+          {relatedArticles.length > 0 && <section className="mt-10"><p className="text-sm font-semibold text-[#765a33]">Keep exploring</p><h2 className="mt-2 text-2xl font-bold">Related home topics</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Continue with practical guides connected to this topic.</p><div className="mt-5 grid gap-4 sm:grid-cols-2">{relatedArticles.map((item) => <Link key={item.slug} href={`/search/article/${item.slug}`} className="editorial-card motion-reveal group overflow-hidden rounded-xl border border-[#e4dfd6] bg-white transition-colors hover:border-[#bd9860]"><ArticleImage slug={item.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 50vw" /><span className="block p-5"><span className="text-[11px] font-bold text-[#765a33]">Home Logic Guide</span><span className="mt-2 block text-lg font-bold leading-6 text-[#20374d] group-hover:text-[#8e6938]">{item.title}</span><span className="mt-4 block text-sm font-semibold text-[#315c80]">Read guide</span></span></Link>)}</div></section>}
           <section className="mt-10 border-t border-[#e5e0d7] py-7"><h2 className="text-lg font-bold">Editorial disclaimer</h2><p className="mt-3 text-sm leading-7 text-[#536170]">Home Logic provides general educational information. This article is not a substitute for individualized financial, insurance, legal, engineering, safety or contractor advice. Products, policies, rules and requirements vary by provider and jurisdiction and may change. Verify important decisions with qualified professionals and relevant authorities. <Link href="/disclaimer" className="font-semibold text-[#315c80] underline underline-offset-4">Read our full disclaimer</Link>.</p></section>
         </article>
       </div>

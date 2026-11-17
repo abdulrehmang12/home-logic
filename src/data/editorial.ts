@@ -42,6 +42,7 @@ export type EditorialEntry = {
   title: string;
   category: string;
   summary: string;
+  image?: { src: string; alt: string; creditName?: string; sourceName?: string; sourceUrl?: string };
   keywords: string[];
   status: "published" | "planned";
   publishedAt?: string;
@@ -145,6 +146,9 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["home-heating-guide", "Home Heating Guide for Canadian Homeowners", "heating-cooling", "An introduction to common Canadian home heating systems and efficiency considerations.", ["home heating Canada", "Canadian heating systems", "home heating efficiency"]],
   ["home-insulation-guide", "Home Insulation Guide for Canadian Homes", "heating-cooling", "Understand insulation, air sealing, ventilation and planning an energy retrofit.", ["home insulation Canada", "air sealing", "home energy efficiency"]],
   ["understanding-mortgages-canada", "Understanding Mortgages in Canada", "mortgages-home-loans", "Learn how mortgage terms, amortization, interest rates and lender qualification fit together in Canada.", ["mortgage Canada", "Canadian mortgage terms", "mortgage term vs amortization"]],
+  ["first-time-home-buyer-guide-canada", "First-Time Home Buyer Guide in Canada", "mortgages-home-loans", "Plan a first home purchase in Canada, from budgeting and financing through offers, closing and moving in.", ["first-time home buyer Canada", "steps to buy a first home in Canada", "first home costs and mortgage Canada", "mortgage pre-approval Canada", "closing costs home purchase Canada", "home inspection offer conditions Canada", "FHSA and Home Buyers' Plan Canada"]],
+  ["home-inspection-guide-canada", "Home Inspection Guide in Canada: What Buyers Need to Know", "property", "Prepare for a pre-purchase home inspection, understand its limits and organize practical next steps for a Canadian property.", ["home inspection Canada", "what does a home inspection include Canada", "how to choose a home inspector Canada", "home inspection checklist for buyers", "home inspection report next steps"]],
+  ["tenant-insurance-guide-canada", "Tenant Insurance in Canada: Coverage, Costs and What Renters Need to Know", "home-insurance", "Understand renters insurance, compare coverage and prepare questions before choosing a tenant policy in Canada.", ["tenant insurance Canada", "renters insurance Canada", "tenant insurance coverage and exclusions", "tenant insurance quote comparison", "tenant insurance moving checklist"]],
   ["personal-loans-canada", "Personal Loans in Canada: A Complete Guide", "personal-loans", "Compare common personal loan features, interest costs, fees, security and repayment before borrowing.", ["personal loan Canada", "loan interest and fees", "compare personal loan offers"]],
   ["home-insurance-canada", "Home Insurance in Canada: Complete Guide", "home-insurance", "Understand common home insurance protections, exclusions, deductibles and questions to ask your insurer.", ["home insurance Canada", "home insurance coverage", "home insurance exclusions"]],
   ["car-insurance-canada", "Car Insurance in Canada: Complete Guide", "auto-insurance", "A Canadian overview of mandatory auto coverage, optional protection and provincial differences.", ["car insurance Canada", "auto insurance coverage Canada", "mandatory auto insurance by province"]],
@@ -156,15 +160,57 @@ const publishedReadTimes: Record<string, string> = {
   "home-heating-guide": "8 min read",
   "home-insulation-guide": "8 min read",
   "understanding-mortgages-canada": "8 min read",
+  "first-time-home-buyer-guide-canada": "12 min read",
+  "home-inspection-guide-canada": "15 min read",
+  "tenant-insurance-guide-canada": "20 min read",
   "personal-loans-canada": "8 min read",
   "home-insurance-canada": "9 min read",
   "car-insurance-canada": "9 min read",
 };
 
+const publishedImages: Record<string, EditorialEntry["image"]> = {
+  "window-roof-replacement": { src: "/images/articles/window-roof-replacement-photo.webp", alt: "Sunlit gable roof on a residential home", creditName: "Valentin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/the-gable-roof-of-a-house-basks-in-sunlight-mzkx33pU2go" },
+  "smart-home-repair": { src: "/images/articles/smart-home-repair-photo.webp", alt: "Modern black thermostat mounted on an interior wall", creditName: "HUUM", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-modern-black-thermostat-mounted-on-a-wall-j5UKEK7w8DQ" },
+  "home-heating-guide": { src: "/images/articles/home-heating-guide-photo.webp", alt: "Outdoor heat pump units installed beside a building", creditName: "alpha innotec", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/three-gray-air-conditioning-units-mounted-on-a-white-wall-VsjNRXO_c2w" },
+  "home-insulation-guide": { src: "/images/articles/home-insulation-guide-photo.webp", alt: "Insulated attic interior with two skylights", creditName: "Brett Jordan", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/attic-insulation-with-two-skylights-1_l6uH9lcJ0" },
+  "understanding-mortgages-canada": { src: "/images/articles/understanding-mortgages-canada-photo.webp", alt: "Brick detached house with a front porch", creditName: "Erin Minuskin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-large-brick-house-with-a-large-front-porch-Hec8f6VU--Y" },
+  "first-time-home-buyer-guide-canada": { src: "/images/articles/first-time-home-buyer-guide-canada-photo.webp", alt: "Bright modern kitchen with an island and built-in appliances", creditName: "Lukáš Parničan", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/modern-white-kitchen-with-built-in-appliances-and-island-seating-lARQpTdFM-s" },
+  "home-inspection-guide-canada": { src: "/images/articles/home-inspection-guide-canada-photo.webp", alt: "Home inspector's hands holding a checklist and pen", creditName: "RDNE Stock project", sourceName: "Pexels", sourceUrl: "https://www.pexels.com/photo/person-in-yellow-reflective-safety-vest-holding-a-pen-and-checklist-of-house-inspection-8293680/" },
+  "personal-loans-canada": { src: "/images/articles/personal-loans-canada-photo.webp", alt: "Calculator and pen beside a blank sheet of paper", creditName: "Mediamodifier", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/black-calculator-beside-black-pen-on-white-printer-paper-I3HPUolh5hA" },
+  "home-insurance-canada": { src: "/images/articles/home-insurance-canada-photo.webp", alt: "White detached home with dark shutters", creditName: "Jerrick Castillo", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/sunlight-illuminates-a-classic-white-house-with-dark-shutters-shi3DFJwi38" },
+  "car-insurance-canada": { src: "/images/articles/car-insurance-canada-photo.webp", alt: "Car parked along a residential street with a row of homes", creditName: "Dickensian Street Urchin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-car-driving-down-a-street-next-to-a-row-of-houses-7zm90MjxnyM" },
+  "tenant-insurance-guide-canada": { src: "/images/articles/tenant-insurance-guide-canada-photo.webp", alt: "Bright, simply furnished rental living space", creditName: "Kari Shea", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/photo-of-white-painted-room-MfJ9g64-WxQ" },
+};
+
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  return { slug, title, category: categorySlug, summary, keywords, status: "published", publishedAt, updatedAt: "2026-11-13", readTime: publishedReadTimes[slug], brief: buildBrief(title, category, keywords[0], keywords.slice(1)) };
+  const publishedAt = ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
+  if (slug === "first-time-home-buyer-guide-canada") {
+    brief.seoTitle = "First-Time Home Buyer Guide in Canada";
+    brief.metaDescription = "Plan a first home purchase in Canada with steps for budgeting, down payments, mortgage pre-approval, offers, inspections, closing costs and moving in.";
+    brief.questions = ["What are the steps to buy a first home in Canada?", "How should I budget for a down payment and closing costs?", "What does mortgage pre-approval confirm?", "What should I review before making an offer?", "Which federal and provincial first-time buyer programs may apply?"];
+    brief.outline = ["Decide whether homeownership fits your plans", "Budget for monthly ownership and cash to close", "Plan the down payment and financing", "Review federal and provincial programs", "Evaluate a property and offer", "Complete due diligence, closing and move-in"];
+    brief.sources = ["https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying", "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html"];
+  }
+  if (slug === "home-inspection-guide-canada") {
+    brief.seoTitle = "Home Inspection Guide in Canada: What Buyers Need to Know";
+    brief.metaDescription = "Learn what a Canadian home inspection can cover, how to choose an inspector, understand a report and plan follow-up checks before buying.";
+    brief.questions = ["What does a home inspection include in Canada?", "What does a visual home inspection not cover?", "How do I choose a qualified home inspector?", "Should I attend a home inspection?", "What should I do after receiving the inspection report?"];
+    brief.outline = ["What a home inspection can and cannot tell you", "Choose an inspector and agree on scope", "Prepare for inspection day", "Understand common systems and warning signs", "Know when specialist assessments may help", "Review findings and plan next steps", "Condominiums, new homes and rural properties", "Buyer checklists and FAQs"];
+    brief.internalLinks = ["/search/article/first-time-home-buyer-guide-canada", "/search/article/window-roof-replacement", "/search/article/home-insulation-guide", "/search/article/home-heating-guide", "/search/article/smart-home-repair", "/category/property"];
+    brief.sources = ["https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-inspections", "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying", "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium/chapter-4-buying-a-condominium", "https://www.alberta.ca/hiring-home-inspector", "https://www.consumerprotectionbc.ca/get-keep-licence/home-inspections/", "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html", "https://www.canada.ca/en/health-canada/services/health-risks-safety/radiation/radon/testing-your-home.html"];
+  }
+  if (slug === "tenant-insurance-guide-canada") {
+    brief.seoTitle = "Tenant Insurance in Canada: Coverage and Costs";
+    brief.metaDescription = "Learn how tenant insurance works in Canada, compare belongings, liability and temporary-living coverage, and prepare questions for an insurer.";
+    brief.questions = ["What does tenant insurance cover in Canada?", "Does landlord insurance cover a tenant's belongings?", "How do renters compare coverage and deductibles?", "Can a landlord require tenant insurance?", "What should renters do after a loss?"];
+    brief.outline = ["Understand tenant insurance and landlord coverage", "Compare belongings, liability and additional living expense protection", "Review limits, exclusions, water coverage and deductibles", "Estimate belongings and compare quotes", "Understand leases, roommates, students and rental types", "Make a claim and update coverage when moving"];
+    brief.internalLinks = ["/search/article/home-insurance-canada", "/search/article/first-time-home-buyer-guide-canada", "/category/home-insurance", "/contact"];
+    brief.sources = ["https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html", "https://www.canada.ca/en/financial-consumer-agency/services/renting-first-apartment.html", "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/floods/flood-risk/be-a-flood-ready-renter.html", "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage", "https://www.ibc.ca/stay-protected/severe-weather-centre/severe-weather-insurance-faqs", "https://www.ontario.ca/page/guide-ontarios-standard-lease"];
+  }
+  return { slug, title, category: categorySlug, summary, image: publishedImages[slug], keywords, status: "published", publishedAt, updatedAt, readTime: publishedReadTimes[slug], brief };
 });
 
 export const roadmapEntries: EditorialEntry[] = topicRows.filter(([title]) => !publishedEntries.some((entry) => entry.title.toLocaleLowerCase() === title.toLocaleLowerCase())).map(([title, categorySlug, primary, related]) => {

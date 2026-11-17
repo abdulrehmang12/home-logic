@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { ArticleImage } from "@/components/article-image";
 import { categoryGuides } from "@/data/category-content";
 import { categories, getCategory, getPublishedInCategory } from "@/data/editorial";
 import { canonicalMetadata } from "@/lib/seo";
@@ -49,7 +50,7 @@ export default async function CategoryPage({ params }: Props) {
       </div>
 
       <header className="border-y border-[#e8e5df] bg-white">
-        <div className="mx-auto max-w-5xl px-5 py-12 md:px-8 md:py-16">
+        <div className="motion-enter mx-auto max-w-5xl px-5 py-12 md:px-8 md:py-16">
           <p className="text-sm font-semibold text-[#765a33]">Home Logic Topics</p>
           <h1 className="mt-3 text-4xl font-bold tracking-tight md:text-5xl">{category.name}</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-[#46515c]">{guide.introduction}</p>
@@ -77,15 +78,19 @@ export default async function CategoryPage({ params }: Props) {
             {articles.length ? (
               <ul className="mt-5 divide-y divide-[#e5e0d7] border-y border-[#e5e0d7] bg-white px-5">
                 {articles.map((article) => (
-                  <li key={article.slug} className="py-5">
+                  <li key={article.slug} className="editorial-card motion-reveal grid gap-4 py-5 sm:grid-cols-[176px_minmax(0,1fr)] sm:items-center">
+                    <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="overflow-hidden rounded-lg"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 176px" /></Link>
+                    <div>
                     <p className="text-sm text-[#536170]">{article.readTime}</p>
                     <h3 className="mt-1 text-lg font-bold"><Link href={`/search/article/${article.slug}`} className="text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">{article.title}</Link></h3>
                     <p className="mt-2 text-sm leading-6 text-[#46515c]">{article.summary}</p>
+                    </div>
                   </li>
                 ))}
               </ul>
             ) : (
               <div className="mt-5 border-y border-[#e5e0d7] bg-white px-5 py-5">
+                {relatedArticles[0] && <Link href={`/search/article/${relatedArticles[0].slug}`} aria-label={`Read ${relatedArticles[0].title}`} className="mb-5 block overflow-hidden rounded-lg"><ArticleImage slug={relatedArticles[0].slug} sizes="(max-width: 640px) 100vw, 720px" /></Link>}
                 <p className="leading-7 text-[#46515c]">There are no published guides in this category yet. This page provides a subject overview and links to useful Canadian resources while readers explore the topic.</p>
                 <Link href="/search" className="mt-3 inline-block font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4">Search published Home Logic guides</Link>
               </div>

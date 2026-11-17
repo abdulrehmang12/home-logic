@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Home heating systems</title><desc id="desc">Editorial illustration comparing a furnace, outdoor heat pump and indoor heat distribution in a Canadian home.</desc>
+  <rect width="1200" height="675" fill="#edf1ef"/><circle cx="949" cy="131" r="60" fill="#e6d2aa"/>
+  <path d="m126 324 350-213 350 213v254H126z" fill="#fffdf8" stroke="#172b46" stroke-width="12" stroke-linejoin="round"/><path d="m95 333 381-244 382 244" fill="none" stroke="#bd9860" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="221" y="371" width="184" height="167" rx="11" fill="#d7e6e8" stroke="#172b46" stroke-width="10"/><path d="M254 410h118M254 440h118M254 470h118" stroke="#315c80" stroke-width="9" stroke-linecap="round"/><circle cx="347" cy="504" r="10" fill="#bd9860"/>
+  <rect x="531" y="398" width="212" height="140" fill="#f0e7d6" stroke="#172b46" stroke-width="10"/><path d="M567 432h143m-143 32h143m-143 32h143" stroke="#8e6938" stroke-width="8" stroke-linecap="round"/>
+  <rect x="850" y="315" width="176" height="202" rx="18" fill="#dce7e6" stroke="#172b46" stroke-width="10"/><circle cx="938" cy="411" r="55" fill="#fffdf8" stroke="#315c80" stroke-width="9"/><path d="M938 367c16 14 21 28 12 43-7 12-20 18-35 15 2-21 7-40 23-58zm40 64c-18 12-34 12-45 0-9-10-11-25-3-38 20 8 36 18 48 38z" fill="#bd9860"/>
+  <path d="M752 302h79m-23-20 23 20-23 20" fill="none" stroke="#315c80" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
