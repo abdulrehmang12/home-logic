@@ -7,7 +7,11 @@ import { canonicalMetadata } from "@/lib/seo";
 export const metadata = {
   title: "Contact",
   description: "Contact Home Logic about our Canadian consumer, insurance, property and home guides.",
-  ...canonicalMetadata("/contact"),
+  ...canonicalMetadata(
+    "/contact",
+    "Contact",
+    "Contact Home Logic about our Canadian consumer, insurance, property and home guides.",
+  ),
 };
 
 export default function ContactPage() {
@@ -25,18 +29,22 @@ export default function ContactPage() {
         </h1>
 
         <p className="mb-12 max-w-2xl text-lg leading-8 text-gray-600">
-          Have a correction, question or suggestion about a published guide? This page explains how to reach Home Logic and what information is useful to include.
+          Have a question, suggestion, or feedback? We&apos;d love to hear from you.
         </p>
 
         <div className="grid gap-8 md:grid-cols-2">
           <section className="rounded-xl border border-gray-200 bg-white p-8">
-            <h2 className="mb-3 text-xl font-bold">Corrections and editorial feedback</h2>
+            <h2 className="mb-3 text-xl font-bold">General inquiries and feedback</h2>
             <p className="mb-5 leading-7 text-gray-600">
-              If you are reporting a possible factual error, identify the guide and section, describe the concern, and include a reliable source where available. For general questions, tell us which published topic you are researching.
+              For general inquiries, content feedback, corrections and suggestions, or business inquiries, please contact us at:
             </p>
-            <p className="border-l-2 border-[#bd9860] pl-4 text-sm leading-6 text-[#536170]">
-              A direct public contact channel has not been configured yet. Please do not send sensitive personal, financial or account information through this website.
+            <p className="border-l-2 border-[#bd9860] pl-4 leading-7 text-[#536170]">
+              <strong>Email:</strong>{" "}
+              <a href="mailto:contacthomelogic@gmail.com" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">
+                contacthomelogic@gmail.com
+              </a>
             </p>
+            <p className="mt-4 text-sm leading-6 text-[#536170]">We aim to respond to inquiries as soon as possible.</p>
           </section>
 
           <section className="rounded-xl border border-gray-200 bg-white p-8">
