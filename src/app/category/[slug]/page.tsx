@@ -17,7 +17,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const category = getCategory(slug);
   return category
-    ? { title: category.seoTitle, description: category.seoDescription, ...canonicalMetadata(`/category/${slug}`) }
+    ? {
+        title: category.seoTitle,
+        description: category.seoDescription,
+        ...canonicalMetadata(`/category/${slug}`, category.seoTitle, category.seoDescription),
+      }
     : { title: "Category not found" };
 }
 

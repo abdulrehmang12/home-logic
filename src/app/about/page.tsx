@@ -8,7 +8,11 @@ export const metadata = {
   title: "About Home Logic",
   description:
     "Learn about Home Logic, an independent informational publication focused on Canadian homes, property and homeownership.",
-  ...canonicalMetadata("/about"),
+  ...canonicalMetadata(
+    "/about",
+    "About Home Logic",
+    "Learn about Home Logic, an independent informational publication focused on Canadian homes, property and homeownership.",
+  ),
 };
 
 const audiences = [

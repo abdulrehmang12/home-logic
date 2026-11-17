@@ -8,7 +8,7 @@ Only published entries receive an `articleUrl`; roadmap entries expose a suggest
 
 ## Public site origin
 
-Set `NEXT_PUBLIC_SITE_URL` to the verified public origin (scheme and host, with no placeholder) before the production build. Canonical URLs and absolute sitemap URLs are emitted only when this setting exists. Until the domain or production origin is confirmed, the generated sitemap is intentionally empty rather than pointing crawlers at an invented domain. Configure the same origin in the Vercel production environment before launch.
+The canonical public origin is `https://www.homelogiccanada.com`. Set `NEXT_PUBLIC_SITE_URL=https://www.homelogiccanada.com` in the Vercel Production environment before each production build. The SEO helper defaults to this confirmed origin and normalizes the apex hostname to `www`; canonicals, Open Graph URLs, structured data, the sitemap and robots sitemap reference all use the www origin. Keep the Vercel production variable set to this exact value so the deployment configuration is explicit and consistent.
 
 ## Ahrefs status
 

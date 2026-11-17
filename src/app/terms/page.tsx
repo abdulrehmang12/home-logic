@@ -6,7 +6,11 @@ import { canonicalMetadata } from "@/lib/seo";
 export const metadata = {
   title: "Terms of Use",
   description: "Terms governing use of Home Logic's Canadian consumer, finance, insurance, property and home information.",
-  ...canonicalMetadata("/terms"),
+  ...canonicalMetadata(
+    "/terms",
+    "Terms of Use",
+    "Terms governing use of Home Logic's Canadian consumer, finance, insurance, property and home information.",
+  ),
 };
 
 export default function TermsPage() {

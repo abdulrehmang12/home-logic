@@ -5,7 +5,13 @@ import { categories, publishedEntries } from "@/data/editorial";
 import { canonicalMetadata } from "@/lib/seo";
 
 type Props = { searchParams: Promise<{ q?: string }> };
-export const metadata = { title: "Search", description: "Search Canadian home, property, insurance and consumer guides published by Home Logic.", robots: { index: false, follow: true }, ...canonicalMetadata("/search") };
+const searchDescription = "Search Canadian home, property, insurance and consumer guides published by Home Logic.";
+export const metadata = {
+  title: "Search",
+  description: searchDescription,
+  robots: { index: false, follow: true },
+  ...canonicalMetadata("/search", "Search", searchDescription),
+};
 
 export default async function SearchPage({ searchParams }: Props) {
   const { q = "" } = await searchParams;

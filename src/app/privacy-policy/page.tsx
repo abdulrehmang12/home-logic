@@ -7,7 +7,11 @@ import { canonicalMetadata } from "@/lib/seo";
 export const metadata = {
   title: "Privacy Policy",
   description: "Learn how Home Logic handles website information, cookies and privacy.",
-  ...canonicalMetadata("/privacy-policy"),
+  ...canonicalMetadata(
+    "/privacy-policy",
+    "Privacy Policy",
+    "Learn how Home Logic handles website information, cookies and privacy.",
+  ),
 };
 
 export default function PrivacyPolicyPage() {

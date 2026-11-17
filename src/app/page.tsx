@@ -7,7 +7,11 @@ import { SiteFooter } from "@/components/site-footer";
 export const metadata = {
   title: "Canadian Consumer & Home Guides",
   description: "Guides for Canadian readers on mortgages, insurance, vehicles, property, home repairs and renovations.",
-  ...canonicalMetadata("/"),
+  ...canonicalMetadata(
+    "/",
+    "Canadian Consumer & Home Guides",
+    "Guides for Canadian readers on mortgages, insurance, vehicles, property, home repairs and renovations.",
+  ),
 };
 
 // avoid-ai-design-ignore-file: L6

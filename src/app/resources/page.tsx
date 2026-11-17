@@ -8,7 +8,11 @@ import { resourceDirectory } from "@/data/resources";
 export const metadata: Metadata = {
   title: "Canadian Home, Property & Consumer Resources",
   description: "A curated directory of Canadian government, regulatory and established industry resources for mortgages, insurance, home repairs, energy, smart homes and property.",
-  ...canonicalMetadata("/resources"),
+  ...canonicalMetadata(
+    "/resources",
+    "Canadian Home, Property & Consumer Resources",
+    "A curated directory of Canadian government, regulatory and established industry resources for mortgages, insurance, home repairs, energy, smart homes and property.",
+  ),
 };
 
 export default function ResourcesPage() {
