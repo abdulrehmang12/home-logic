@@ -1480,8 +1480,8 @@ export default async function ArticlePage({ params }: Props) {
           {entry?.image && <ArticleImage slug={slug} className="mt-8 rounded-xl" sizes="(max-width: 768px) calc(100vw - 40px), 960px" preload showCredit />}
         </div>
       </section>
-      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 md:px-8 lg:grid-cols-[260px_minmax(0,760px)] lg:justify-center lg:gap-14 lg:py-14">
-        <aside className="h-fit lg:sticky lg:top-8">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 md:px-8 xl:grid-cols-[260px_minmax(0,760px)] xl:justify-center xl:gap-14 lg:py-14">
+        <aside className="h-fit xl:sticky xl:top-8">
           <nav aria-label="Table of contents" className="rounded-xl border border-[#e8e3da] bg-white p-5 shadow-[0_8px_28px_rgba(23,43,70,.04)]"><h2 className="text-sm font-bold ">In this guide</h2><ol className="mt-4 space-y-3 border-l border-[#e7ddcd] pl-4 text-sm leading-5 text-[#536170]"><li><a href="#introduction" className="hover:text-[#8e6938]">Introduction</a></li>{article.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index}`} className="hover:text-[#8e6938]">{section.heading}</a></li>)}<li><a href="#faqs" className="hover:text-[#8e6938]">Frequently asked questions</a></li><li><a href="#sources" className="hover:text-[#8e6938]">Sources and references</a></li></ol></nav>
           <div className="mt-4 rounded-xl bg-[#172b46] p-5 text-white"><p className="text-xs font-bold  text-[#dfbd8b]">Explore Home Logic</p><p className="mt-2 text-sm leading-6 text-slate-200">Browse more Canadian consumer and home guides.</p><Link href="/search" className="mt-4 inline-block text-sm font-semibold text-white underline decoration-[#bd9860] underline-offset-4">Find a guide</Link></div>
         </aside>

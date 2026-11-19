@@ -57,8 +57,8 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </header>
 
-      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 md:px-8 lg:grid-cols-[220px_minmax(0,760px)] lg:justify-center lg:gap-14 lg:py-14">
-        <aside className="h-fit lg:sticky lg:top-8">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 md:px-8 xl:grid-cols-[220px_minmax(0,760px)] xl:justify-center xl:gap-14 lg:py-14">
+        <aside className="h-fit xl:sticky xl:top-8">
           <nav aria-label={`${category.shortName} page contents`} className="border-l-2 border-[#bd9860] pl-4">
             <h2 className="text-sm font-bold">On this page</h2>
             <ol className="mt-3 space-y-3 text-sm leading-5 text-[#46515c]">
