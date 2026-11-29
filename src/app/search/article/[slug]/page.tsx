@@ -7,7 +7,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
 import { notFound } from "next/navigation";
 import { categories, publishedEntries } from "@/data/editorial";
-import { canonicalMetadata, siteBaseUrl } from "@/lib/seo";
+import { breadcrumbJsonLd, canonicalMetadata, canonicalUrl, faqPageJsonLd, serializeJsonLd, siteBaseUrl } from "@/lib/seo";
 
 type Article = {
   title: string;
@@ -1730,6 +1730,10 @@ const expansionArticles: Record<string, Article> = {
   },
 };
 
+export function generateStaticParams() {
+  return publishedEntries.map(({ slug }) => ({ slug }));
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = articles[slug] ?? expansionArticles[slug];
@@ -1771,6 +1775,14 @@ export default async function ArticlePage({ params }: Props) {
   const categoryLabel = category?.name ?? article.category;
   const relatedArticles = article.related.filter((item) => articles[item.slug] || expansionArticles[item.slug]);
   const articleUrl = siteBaseUrl ? new URL(`/search/article/${slug}`, siteBaseUrl).toString() : undefined;
+  const breadcrumbData = breadcrumbJsonLd([
+    { name: "Home", url: canonicalUrl("/") },
+    ...(category
+      ? [{ name: category.name, url: canonicalUrl(`/category/${category.slug}`) }]
+      : [{ name: "Home & Property Guides", url: canonicalUrl("/#categories") }]),
+    { name: article.title, url: canonicalUrl(`/search/article/${slug}`) },
+  ]);
+  const faqData = faqPageJsonLd(article.faqs);
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -1814,7 +1826,9 @@ export default async function ArticlePage({ params }: Props) {
         </article>
       </div>
       <SiteFooter />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbData) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(faqData) }} />
     </main>
   );
 }

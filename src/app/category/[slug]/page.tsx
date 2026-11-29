@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
 import { categoryGuides } from "@/data/category-content";
 import { categories, getCategory, getPublishedInCategory } from "@/data/editorial";
-import { canonicalMetadata } from "@/lib/seo";
+import { breadcrumbJsonLd, canonicalMetadata, canonicalUrl, faqPageJsonLd, serializeJsonLd } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -37,6 +37,11 @@ export default async function CategoryPage({ params }: Props) {
   const relatedArticles = relatedCategories.flatMap((relatedCategory) =>
     getPublishedInCategory(relatedCategory.slug).map((entry) => ({ ...entry, categoryName: relatedCategory.name })),
   );
+  const breadcrumbData = breadcrumbJsonLd([
+    { name: "Home", url: canonicalUrl("/") },
+    { name: category.name, url: canonicalUrl(`/category/${category.slug}`) },
+  ]);
+  const faqData = faqPageJsonLd(guide.faqs);
 
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
@@ -136,6 +141,8 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </div>
       <SiteFooter />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbData) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(faqData) }} />
     </main>
   );
 }

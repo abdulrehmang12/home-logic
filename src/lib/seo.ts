@@ -19,20 +19,56 @@ if (parsedSiteUrl.origin !== canonicalOrigin) {
 
 export const siteBaseUrl = new URL(canonicalOrigin);
 
+export function canonicalUrl(pathname: string): string {
+  return new URL(pathname, siteBaseUrl).toString();
+}
+
+export function breadcrumbJsonLd(items: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.name,
+      item: item.url,
+    })),
+  };
+}
+
+export function faqPageJsonLd(faqs: { question: string; answer: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+}
+
+export function serializeJsonLd(data: unknown): string {
+  return (JSON.stringify(data) ?? "").replace(/</g, "\\u003c");
+}
+
 export function canonicalMetadata(
   pathname: string,
   title?: string,
   description?: string,
 ): Pick<Metadata, "alternates" | "openGraph"> {
-  const canonicalUrl = new URL(pathname, siteBaseUrl).toString();
+  const pageUrl = canonicalUrl(pathname);
 
   return {
-    alternates: { canonical: canonicalUrl },
+    alternates: { canonical: pageUrl },
     ...(title && description
       ? {
           openGraph: {
             type: "website" as const,
-            url: canonicalUrl,
+            url: pageUrl,
             siteName: "Home Logic",
             locale: "en_CA",
             title,
