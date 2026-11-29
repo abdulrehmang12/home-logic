@@ -37,11 +37,13 @@ export default function AboutPage() {
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-[#46515c]">
             Home Logic is an independent informational publication focused on Canadian homes,
-            property, mortgages, insurance, renovations and homeownership. It is personally
-            managed and operated by an individual publisher. Home Logic is not a financial
-            institution, lender, insurer, brokerage or licensed professional service. Its purpose
-            is to make practical information easier to understand so readers can research their
-            options, compare considerations and make more informed decisions.
+            property, mortgages, insurance, renovations and homeownership. Home Logic is the
+            publisher named on its guides and is responsible for the editorial process described
+            below. The site does not currently publish individual author bylines or claim review
+            by a licensed professional. Home Logic is not a financial institution, lender, insurer,
+            brokerage or licensed professional service. Its purpose is to make practical
+            information easier to understand so readers can research their options, compare
+            considerations and make more informed decisions.
           </p>
         </div>
       </header>
@@ -89,10 +91,10 @@ export default function AboutPage() {
               <h3 className="text-lg font-bold">Research and source selection</h3>
               <p className="mt-2 leading-7 text-[#46515c]">
                 Guides use clear language to explain relevant terms and practical considerations.
-                Where useful, they link to Canadian government and regulatory information, along
-                with established industry sources for additional context. A link is provided for
-                readers to consult the original material; it is not an endorsement of a provider
-                or product.
+                For rules, eligibility, public programs and technical guidance, Home Logic prefers
+                the responsible Canadian government, regulator or other primary source. Established
+                industry sources may add context where useful. Links let readers consult the
+                original material and do not endorse a provider or product.
               </p>
             </div>
             <div>
@@ -107,7 +109,19 @@ export default function AboutPage() {
             <div>
               <h3 className="text-lg font-bold">Corrections and content updates</h3>
               <p className="mt-2 leading-7 text-[#46515c]">
-                Readers can report a possible error or suggest an update through the <Link href="/contact" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">Contact page</Link>. Please include the guide and section, explain what should be checked, and share a supporting source when available. Home Logic reviews submitted corrections and updates content when a correction is confirmed or relevant information changes. There is no promised review schedule.
+                Readers can report a possible error or suggest an update through the <Link href="/contact" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">Contact page</Link>. Include the guide and section, explain what should be checked, and share a supporting source when available. The publisher assesses reported claims against relevant sources. If a material error or change is confirmed, the affected guide and its update date are revised. Not every suggestion changes a page, and no response or review schedule is promised.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-bold">Advertising</h3>
+              <p className="mt-2 leading-7 text-[#46515c]">
+                The current site code includes Google AdSense, but that code does not confirm that
+                ads are being served or which settings are active. No sponsored guide or manual ad
+                placement was found in the site source reviewed. Ad placement does not determine
+                a guide&apos;s conclusions or source choices; those remain the publisher&apos;s editorial
+                responsibility. An advertisement is not an endorsement. If sponsored material or
+                another paid relationship is introduced, it should be clearly identified near the
+                related content and kept distinct from editorial conclusions.
               </p>
             </div>
             <div>

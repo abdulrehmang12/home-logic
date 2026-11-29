@@ -26,6 +26,7 @@ const structuredData = {
 // The shared shell aligns reader navigation and text; full-width bands set the page's sectional rhythm.
 export default function Home() {
   const featured = [publishedEntries[0], publishedEntries[2], publishedEntries[3]];
+  const latest = [...publishedEntries].sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
 
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
@@ -124,9 +125,9 @@ export default function Home() {
           <h2 className="mt-2 text-3xl font-bold">Latest guides</h2>
         </div>
         <div className="divide-y divide-[#e5e0d7] border-y border-[#e5e0d7] bg-white px-5">
-          {publishedEntries.map((article) => (
+          {latest.map((article) => (
             <article key={article.slug} className="editorial-card motion-reveal flex flex-wrap items-center gap-4 py-5 sm:flex-nowrap">
-              <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 160px" /></Link>
+              {article.image && <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 160px" /></Link>}
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-[#765a33]">{categories.find((item) => item.slug === article.category)?.shortName}</p>
                 <h3 className="mt-1 font-bold"><Link href={`/search/article/${article.slug}`} className="hover:text-[#765a33]">{article.title}</Link></h3>

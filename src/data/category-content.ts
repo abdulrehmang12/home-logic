@@ -48,6 +48,10 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     sources: [
       { label: "Financial Consumer Agency of Canada — Personal loans", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" },
       { label: "Financial Consumer Agency of Canada — Lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" },
+      { label: "Financial Consumer Agency of Canada — Debt consolidation", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" },
+      { label: "Financial Consumer Agency of Canada — Getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
+      { label: "Office of the Superintendent of Bankruptcy — Compare debt solutions", url: "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions" },
+      { label: "Office of the Superintendent of Bankruptcy — Your debts are getting out of control", url: "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control" },
       { label: "Financial Consumer Agency of Canada — Credit reports and scores", url: "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html" },
       { label: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" },
     ],
@@ -155,6 +159,8 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     ],
     sources: [
       { label: "Innovation, Science and Economic Development Canada — Home renovations", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" },
+      { label: "Health Canada — Guide to addressing moisture and mould indoors", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" },
+      { label: "Canada Mortgage and Housing Corporation — Renovating for accessibility: bathrooms", url: "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc" },
       { label: "Government of Canada — Renovating for energy efficiency", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/renovating-energy-efficiency.html" },
       { label: "Natural Resources Canada — Keeping the Heat In", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
     ],
@@ -197,6 +203,8 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     sources: [
       { label: "Canada Mortgage and Housing Corporation — Buying a home", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying" },
       { label: "Innovation, Science and Economic Development Canada — Home renovations", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" },
+      { label: "Health Canada — Guide to addressing moisture and mould indoors", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" },
+      { label: "Natural Resources Canada — Guide to maintaining your home heating and cooling system", url: "https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system" },
       { label: "Natural Resources Canada — Keeping the Heat In", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
     ],
   },

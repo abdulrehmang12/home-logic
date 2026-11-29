@@ -29,7 +29,7 @@ export default function PrivacyPolicyPage() {
         </h1>
 
         <p className="mb-10 text-sm text-gray-500">
-          Last updated: November 17, 2026
+          Last updated: November 27, 2026
         </p>
 
         <div className="space-y-10 text-gray-600 leading-8">
@@ -55,9 +55,28 @@ export default function PrivacyPolicyPage() {
               source and other technical usage information.
             </p>
             <p className="mt-3">
-              If you contact us, we may collect the information you
-              voluntarily provide, such as your name, email address
-              and message.
+              The Contact page does not have a message form. Its email link
+              opens your email application. If you choose to send a message
+              to contacthomelogic@gmail.com, Home Logic receives the
+              information you include, such as your email address and
+              message. Do not send passwords, payment details, policy numbers
+              or other sensitive information.
+            </p>
+            <p className="mt-3">
+              The current production website is delivered through Vercel.
+              Vercel may process request, device and usage information as part
+              of providing its services. See the{" "}
+              <a
+                href="https://vercel.com/legal/privacy-notice"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-[#315c80] underline"
+              >
+                Vercel Privacy Notice
+              </a>{" "}
+              for its practices. The specific project settings and any
+              additional infrastructure providers have not been independently
+              verified for this policy.
             </p>
           </section>
 
@@ -67,11 +86,9 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p>Information may be used to:</p>
             <ul className="mt-3 list-disc space-y-2 pl-6">
-              <li>Operate and maintain our website.</li>
-              <li>Respond to questions and enquiries.</li>
-              <li>Understand website usage and improve our content.</li>
-              <li>Protect the website against spam, fraud and misuse.</li>
-              <li>Maintain, protect and improve the website and its information.</li>
+              <li>Deliver and maintain the website.</li>
+              <li>Respond to messages and assess content correction reports.</li>
+              <li>Protect the website and its services.</li>
             </ul>
           </section>
 
@@ -94,12 +111,6 @@ export default function PrivacyPolicyPage() {
               the AdSense code does not confirm that ads are currently being
               served. We do not add a separate analytics product in the site
               code reviewed for this policy.
-            </p>
-            <p className="mt-3">
-              Hosting and infrastructure providers may also process technical
-              information needed to deliver and secure the website. Their
-              processing and retention details depend on the services and
-              deployment settings in use.
             </p>
             <p className="mt-3">
               Browser settings can be used to manage or clear cookies. The
@@ -161,12 +172,13 @@ export default function PrivacyPolicyPage() {
               7. Data Security and Retention
             </h2>
             <p>
-              We take reasonable measures to protect information
-              handled through our website. However, no method of
-              transmission or electronic storage is completely secure.
-              Information is retained only for as long as reasonably
-              necessary for the purposes described in this policy
-              or as required by applicable law.
+              No method of transmission or electronic storage is completely
+              secure. The website code does not set a fixed retention period
+              for technical logs, and the Vercel project logging settings have
+              not been verified for this policy. Messages sent by email may
+              remain in the receiving mailbox or provider backups according to
+              the account settings and provider practices; Home Logic has not
+              published a fixed deletion schedule for those messages.
             </p>
           </section>
 

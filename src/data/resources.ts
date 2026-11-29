@@ -21,6 +21,13 @@ const resourceDescriptions: Record<string, string> = {
   "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/heat-pumps/find-facts-about-electric-heat-pumps.html": "Answers common questions about electric heat pumps; equipment fit and performance depend on the home, climate and installation.",
   "https://ised-isde.canada.ca/site/office-consumer-affairs/en/connected-consumer/internet-things-iot-checklist-consumers": "A consumer checklist for connected devices, including privacy, security, expected lifespan and offline operation.",
   "https://www.cyber.gc.ca/en/guidance/routers-cyber-security-best-practices-itsap80019": "The Canadian Centre for Cyber Security's router guidance covers practical steps for securing a home network.",
+  "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html": "Explains Canadian debt consolidation options, how to prepare, product risks and questions to ask before accepting an offer.",
+  "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html": "Describes credit counselling, debt management plans, fees, covered debts and other ways to seek help with debt.",
+  "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control": "Outlines Canadian debt-help options and cautions about unlicensed debt advisors and unrealistic promises.",
+  "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions": "Compares debt management plans, consumer proposals and bankruptcy, including who can administer formal options.",
+  "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html": "Health Canada's homeowner guidance covers moisture prevention, bathroom ventilation, mould and when to seek professional help.",
+  "https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system": "Natural Resources Canada explains how to maintain home heating and cooling equipment and follow its service instructions.",
+  "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc": "CMHC's accessible bathroom guidance discusses safety, access and design considerations for renovation planning.",
 };
 
 export const resourceDirectory = categories.map((category) => ({

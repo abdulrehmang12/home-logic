@@ -53,14 +53,14 @@ export type EditorialEntry = {
 
 const sourceSets: Record<string, string[]> = {
   "mortgages-home-loans": ["https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html", "https://www.cmhc-schl.gc.ca/consumers/home-buying"],
-  "personal-loans": ["https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html", "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html"],
+  "personal-loans": ["https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html", "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html", "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html", "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html", "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control", "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions"],
   "home-insurance": ["https://www.ibc.ca/insurance-basics/home", "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water"],
   "auto-insurance": ["https://www.ibc.ca/insurance-basics/auto", "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements"],
   "roofing-windows": ["https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/canadian-construction-materials-centre"],
   "heating-cooling": ["https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump", "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/make-your-home-more-energy-efficient.html"],
-  "home-renovation": ["https://www.canada.ca/en/services/business/permits/federally-regulated-business-activities/provincial-municipal-licences.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/canadian-construction-materials-centre"],
+  "home-renovation": ["https://www.canada.ca/en/services/business/permits/federally-regulated-business-activities/provincial-municipal-licences.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/canadian-construction-materials-centre", "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html"],
   "smart-home": ["https://www.cyber.gc.ca/en/guidance/internet-things-iot-security-itsap00012", "https://www.cyber.gc.ca/en/guidance/routers-cyber-security-best-practices-itsap80019"],
-  property: ["https://www.cmhc-schl.gc.ca/consumers/home-buying", "https://www.canada.ca/en/services/finance/manage.html"],
+  property: ["https://www.cmhc-schl.gc.ca/consumers/home-buying", "https://www.canada.ca/en/services/finance/manage.html", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html", "https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system"],
 };
 
 const outlineByCategory: Record<string, string[]> = {
@@ -84,7 +84,7 @@ const topicRows: [string, string, string, string[]][] = [
   ["Home Equity Loans and HELOCs Explained", "mortgages-home-loans", "HELOC Canada", ["home equity loan vs HELOC Canada", "HELOC risks and repayment Canada"]],
   ["Personal Loans in Canada: A Complete Guide", "personal-loans", "personal loans Canada", ["how personal loans work Canada", "questions to ask before taking a personal loan"]],
   ["Understanding Loan Interest and Repayment", "personal-loans", "loan interest and repayment Canada", ["how loan interest is calculated Canada", "loan payment schedule and total cost"]],
-  ["Debt Consolidation Loans Explained", "personal-loans", "debt consolidation loan Canada", ["debt consolidation loan costs Canada", "questions to ask about consolidating debt"]],
+  ["Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "debt consolidation Canada", ["debt consolidation options Canada", "compare debt consolidation costs Canada"]],
   ["How Credit Scores Affect Borrowing", "personal-loans", "credit score borrowing Canada", ["how lenders use credit scores Canada", "check your credit report Canada"]],
   ["Secured vs Unsecured Loans", "personal-loans", "secured vs unsecured loan Canada", ["difference between secured and unsecured loans", "risks of secured borrowing Canada"]],
   ["Home Insurance in Canada: Complete Guide", "home-insurance", "home insurance Canada", ["how home insurance works in Canada", "compare Canadian home insurance policies"]],
@@ -110,7 +110,8 @@ const topicRows: [string, string, string, string[]][] = [
   ["Canadian Home Winter Preparation", "property", "prepare home for winter Canada", ["Canadian home winter maintenance checklist", "protect pipes and exterior before winter"]],
   ["Basement Renovation Planning", "home-renovation", "basement renovation Canada", ["plan basement renovation permits Canada", "basement moisture checks before renovation"]],
   ["Kitchen Renovation Planning", "home-renovation", "kitchen renovation Canada", ["plan kitchen renovation contractor Canada", "kitchen renovation permits and electrical Canada"]],
-  ["Home Maintenance Checklist", "property", "home maintenance checklist Canada", ["seasonal home maintenance checklist Canada", "annual home maintenance tasks Canada"]],
+  ["Home Maintenance Checklist for Canadian Homeowners", "property", "home maintenance checklist Canada", ["seasonal home maintenance checklist Canada", "annual home maintenance tasks Canada"]],
+  ["Bathroom Renovation Planning in Canada", "home-renovation", "bathroom renovation planning Canada", ["bathroom renovation contractor questions Canada", "bathroom ventilation renovation Canada"]],
   ["Understanding Home Renovation Permits", "home-renovation", "home renovation permits Canada", ["when do I need a renovation permit Canada", "check municipal building permit requirements"]],
   ["Smart Home Technology Guide", "smart-home", "smart home technology Canada", ["plan a smart home system", "smart home privacy and security basics"]],
   ["Smart Thermostats", "smart-home", "smart thermostat Canada", ["smart thermostat compatibility furnace Canada", "smart thermostat setup and privacy"]],
@@ -152,20 +153,26 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["personal-loans-canada", "Personal Loans in Canada: A Complete Guide", "personal-loans", "Compare common personal loan features, interest costs, fees, security and repayment before borrowing.", ["personal loan Canada", "loan interest and fees", "compare personal loan offers"]],
   ["home-insurance-canada", "Home Insurance in Canada: Complete Guide", "home-insurance", "Understand common home insurance protections, exclusions, deductibles and questions to ask your insurer.", ["home insurance Canada", "home insurance coverage", "home insurance exclusions"]],
   ["car-insurance-canada", "Car Insurance in Canada: Complete Guide", "auto-insurance", "A Canadian overview of mandatory auto coverage, optional protection and provincial differences.", ["car insurance Canada", "auto insurance coverage Canada", "mandatory auto insurance by province"]],
+  ["home-maintenance-checklist-canada", "Home Maintenance Checklist for Canadian Homeowners", "property", "Build a property-specific maintenance plan, spot changes early and organize safe next steps for a Canadian home.", ["home maintenance Canada", "home maintenance checklist", "Canadian home maintenance plan"]],
+  ["bathroom-renovation-planning-canada", "Bathroom Renovation Planning in Canada", "home-renovation", "Plan a Canadian bathroom renovation around moisture control, project scope, local requirements and comparable contractor quotes.", ["bathroom renovation Canada", "bathroom renovation planning", "bathroom renovation contractor questions"]],
+  ["debt-consolidation-canada", "Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "Compare Canadian debt consolidation options, total costs, secured borrowing risks and next steps if a new loan is not suitable.", ["debt consolidation Canada", "debt consolidation options", "debt consolidation costs and risks"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
-  "window-roof-replacement": "7 min read",
-  "smart-home-repair": "7 min read",
+  "window-roof-replacement": "10 min read",
+  "smart-home-repair": "9 min read",
   "home-heating-guide": "8 min read",
   "home-insulation-guide": "8 min read",
-  "understanding-mortgages-canada": "8 min read",
-  "first-time-home-buyer-guide-canada": "12 min read",
-  "home-inspection-guide-canada": "15 min read",
-  "tenant-insurance-guide-canada": "20 min read",
-  "personal-loans-canada": "8 min read",
-  "home-insurance-canada": "9 min read",
-  "car-insurance-canada": "9 min read",
+  "understanding-mortgages-canada": "9 min read",
+  "first-time-home-buyer-guide-canada": "14 min read",
+  "home-inspection-guide-canada": "17 min read",
+  "tenant-insurance-guide-canada": "17 min read",
+  "personal-loans-canada": "9 min read",
+  "home-insurance-canada": "10 min read",
+  "car-insurance-canada": "10 min read",
+  "home-maintenance-checklist-canada": "6 min read",
+  "bathroom-renovation-planning-canada": "6 min read",
+  "debt-consolidation-canada": "6 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -184,15 +191,15 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "first-time-home-buyer-guide-canada") {
     brief.seoTitle = "First-Time Home Buyer Guide in Canada";
     brief.metaDescription = "Plan a first home purchase in Canada with steps for budgeting, down payments, mortgage pre-approval, offers, inspections, closing costs and moving in.";
     brief.questions = ["What are the steps to buy a first home in Canada?", "How should I budget for a down payment and closing costs?", "What does mortgage pre-approval confirm?", "What should I review before making an offer?", "Which federal and provincial first-time buyer programs may apply?"];
     brief.outline = ["Decide whether homeownership fits your plans", "Budget for monthly ownership and cash to close", "Plan the down payment and financing", "Review federal and provincial programs", "Evaluate a property and offer", "Complete due diligence, closing and move-in"];
-    brief.sources = ["https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying", "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html"];
+    brief.sources = ["https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying", "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/who-can-apply.html"];
   }
   if (slug === "home-inspection-guide-canada") {
     brief.seoTitle = "Home Inspection Guide in Canada: What Buyers Need to Know";
@@ -209,6 +216,30 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.outline = ["Understand tenant insurance and landlord coverage", "Compare belongings, liability and additional living expense protection", "Review limits, exclusions, water coverage and deductibles", "Estimate belongings and compare quotes", "Understand leases, roommates, students and rental types", "Make a claim and update coverage when moving"];
     brief.internalLinks = ["/search/article/home-insurance-canada", "/search/article/first-time-home-buyer-guide-canada", "/category/home-insurance", "/contact"];
     brief.sources = ["https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html", "https://www.canada.ca/en/financial-consumer-agency/services/renting-first-apartment.html", "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/floods/flood-risk/be-a-flood-ready-renter.html", "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage", "https://www.ibc.ca/stay-protected/severe-weather-centre/severe-weather-insurance-faqs", "https://www.ontario.ca/page/guide-ontarios-standard-lease"];
+  }
+  if (slug === "home-maintenance-checklist-canada") {
+    brief.seoTitle = "Home Maintenance Checklist for Canadian Homeowners";
+    brief.metaDescription = "Create a home-specific maintenance plan for a Canadian property, with practical checks for moisture, exterior water, equipment records and repair priorities.";
+    brief.questions = ["How do I create a home maintenance plan in Canada?", "Which home maintenance issues should I address first?", "How should Canadian homeowners plan seasonal checks?", "When should I call a qualified home repair professional?"];
+    brief.outline = ["Build a property-specific maintenance record", "Prioritize safety, water and damage risks", "Walk through the main home systems", "Adapt checks to local seasons and equipment", "Compare repair scopes and keep records"];
+    brief.internalLinks = ["/search/article/home-inspection-guide-canada", "/search/article/window-roof-replacement", "/search/article/home-heating-guide", "/category/property"];
+    brief.sources = ["https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html", "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations"];
+  }
+  if (slug === "bathroom-renovation-planning-canada") {
+    brief.seoTitle = "Bathroom Renovation Planning in Canada";
+    brief.metaDescription = "Plan a Canadian bathroom renovation with a clear scope, moisture and ventilation questions, accessibility choices and a comparable written contractor quote.";
+    brief.questions = ["How should I plan a bathroom renovation in Canada?", "What should I ask about bathroom ventilation and moisture?", "How do I compare bathroom renovation quotes?", "Do bathroom renovations need local permits or inspections?"];
+    brief.outline = ["Define the problem and renovation scope", "Check moisture, ventilation and existing conditions", "Plan layout, materials and future access", "Confirm local permits, trades and contract terms", "Document changes and close out the work"];
+    brief.internalLinks = ["/search/article/home-maintenance-checklist-canada", "/search/article/home-heating-guide", "/search/article/home-insulation-guide", "/category/home-renovation"];
+    brief.sources = ["https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html", "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc"];
+  }
+  if (slug === "debt-consolidation-canada") {
+    brief.seoTitle = "Debt Consolidation in Canada: Options, Costs and Risks";
+    brief.metaDescription = "Compare Canadian debt consolidation loans, lines of credit, balance transfers and credit counselling by total cost, repayment terms and risk.";
+    brief.questions = ["How does debt consolidation work in Canada?", "How do I compare the total cost of debt consolidation?", "Can I consolidate debt with poor credit?", "What can I do if I do not qualify for a consolidation loan?"];
+    brief.outline = ["List debts and define the problem to solve", "Compare consolidation products and a debt management plan", "Calculate total repayment and understand security", "Consider options when credit is poor", "Seek qualified help when payments are not manageable"];
+    brief.internalLinks = ["/search/article/personal-loans-canada", "/search/article/understanding-mortgages-canada", "/category/personal-loans"];
+    brief.sources = ["https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html", "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html", "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html", "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control", "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions"];
   }
   return { slug, title, category: categorySlug, summary, image: publishedImages[slug], keywords, status: "published", publishedAt, updatedAt, readTime: publishedReadTimes[slug], brief };
 });

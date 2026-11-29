@@ -37,7 +37,7 @@ const articles: Record<string, Article> = {
     description:
       "A detailed guide to window replacement, roofing materials and home improvement considerations for Canadian homeowners.",
     published: "November 12, 2026",
-    readTime: "7 min read",
+    readTime: "10 min read",
     introduction:
       "Windows and roofing are important parts of a home's exterior. They help protect against weather, support indoor comfort and contribute to energy efficiency. Canadian homeowners considering upgrades should understand available materials, warning signs, maintenance requirements and local building regulations.",
     sections: [
@@ -116,6 +116,17 @@ const articles: Record<string, Article> = {
         ],
       },
       {
+        heading: "What affects roof and window replacement quotes in Canada?",
+        body: [
+          "A general online range cannot tell you what a specific Canadian home will cost to upgrade. Roof proposals can differ with the measured area and shape, access, removal and disposal of existing layers, selected material system, flashing and ventilation work, repairs found after tear-off, cleanup and local permit or inspection requirements. Window proposals can differ with the number and size of openings, product specifications, removal and disposal, installation and flashing details, repairs to surrounding trim or water damage, and finishing work. These are scope items to compare, not a national price list.",
+          "Ask each contractor to quote the same written scope and list labour, materials, taxes, extra charges, permit responsibility, allowances for concealed damage and warranty terms. The federal Office of Consumer Affairs recommends comparing estimates based on the same specifications and checking for labour, extra charges, taxes and a cost breakdown; CMHC also notes that material type, quality and brand can affect project cost. If the scope changes after work begins, ask for the condition, price and schedule effect in writing before approving the additional work, except for an urgent safety response."
+        ],
+        sourceLinks: [
+          { label: "Government of Canada: Home renovations and comparing contractor estimates", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" },
+          { label: "CMHC: Hiring a contractor and requesting detailed estimates", url: "https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/senior-housing/hiring-a-contractor" },
+        ],
+      },
+      {
         heading: "Repair or replace the whole assembly?",
         body: [
           "A localized window fault, such as worn weatherstripping or a hardware problem, may be repairable without replacing the frame. By contrast, repeated water entry, extensive rot or a failed sealed glass unit may call for a broader assessment. Ask the contractor to separate the repair needed now from optional efficiency upgrades so you can understand the trade-off. A new high-performance window will not correct water entering through defective flashing or a nearby wall joint unless those details are also addressed.",
@@ -185,6 +196,10 @@ const articles: Record<string, Article> = {
         name: "CMHC Housing Design Catalogue — Materials Guide (developed by Ha/f Climate Design)",
         url: "https://assets.cmhc-schl.gc.ca/sites/housing%20catalog/resources/housing-hesign-catalogue-materials-guide-en.pdf?rev=aafca114-08f0-4e87-af22-d8bfc18932c4",
       },
+      {
+        name: "Canada Mortgage and Housing Corporation — Hiring a contractor",
+        url: "https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/senior-housing/hiring-a-contractor",
+      },
     ],
     related: [
       { title: "Home Insulation Guide", slug: "home-insulation-guide" },
@@ -199,7 +214,7 @@ const articles: Record<string, Article> = {
     description:
       "Understand common smart home problems, device maintenance and practical troubleshooting steps.",
     published: "November 12, 2026",
-    readTime: "7 min read",
+    readTime: "9 min read",
     introduction:
       "Connected devices can make everyday household tasks more convenient. However, smart thermostats, lighting systems, cameras and other connected products sometimes experience connection or configuration problems. Understanding basic maintenance can help homeowners keep their systems working reliably.",
     sections: [
@@ -509,7 +524,7 @@ const articles: Record<string, Article> = {
     description:
       "Understand insulation materials, air sealing and important considerations for improving home comfort.",
     published: "November 12, 2026",
-    readTime: "7 min read",
+    readTime: "8 min read",
     introduction:
       "Insulation helps slow the transfer of heat between indoor and outdoor spaces. The right approach depends on the home's construction, climate, existing insulation and ventilation requirements.",
     sections: [
@@ -621,7 +636,7 @@ const expansionArticles: Record<string, Article> = {
     category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
     description: "A practical, step-by-step guide to planning a first home purchase in Canada, from setting a budget and arranging financing to reviewing an offer, closing and moving in.",
     published: "November 17, 2026",
-    readTime: "12 min read",
+    readTime: "14 min read",
     introduction: "Buying a first home is a sequence of decisions, not just a mortgage application. You will need to decide what fits your household, plan for the down payment and other cash costs, arrange financing, evaluate a specific property, understand the purchase agreement and prepare for closing. The legal process, taxes, forms and available programs differ by province or territory. This guide is a starting point for organizing those decisions; confirm current rules and contract terms with the authorities and professionals responsible for your transaction.",
     sections: [
       {
@@ -684,13 +699,16 @@ const expansionArticles: Record<string, Article> = {
         heading: "Check federal programs and provincial or territorial differences",
         body: [
           "Federal savings programs have eligibility, contribution, withdrawal and reporting rules. The First Home Savings Account (FHSA) is a registered plan: eligible contributions are generally deductible and qualifying withdrawals for a qualifying first home are tax-free, subject to CRA rules and participation limits. The CRA currently lists first-year participation room of $8,000 and a lifetime limit of $40,000; room depends on when an account is opened and what has already been contributed or transferred. Check your CRA account and current CRA guidance before contributing or withdrawing.",
-          "The Home Buyers' Plan (HBP) allows an eligible participant to withdraw from an RRSP for a qualifying home. As checked on November 17, 2026, the CRA lists a withdrawal limit of $60,000 and temporary repayment relief for first withdrawals made from January 1, 2026, through December 31, 2028. HBP withdrawals are not a grant: amounts generally have to be repaid under the program rules, and amounts not repaid as required may have tax consequences. FHSA and HBP eligibility use their own definitions and conditions; CRA says both may be used for the same home only when the requirements for each are met.",
+          "The Home Buyers' Plan (HBP) allows an eligible participant to withdraw from an RRSP for a qualifying home. As checked on November 29, 2026, the CRA lists a withdrawal limit of $60,000 and temporary repayment relief for first withdrawals made from January 1, 2026, through December 31, 2028. HBP withdrawals are not a grant: amounts generally have to be repaid under the program rules, and amounts not repaid as required may have tax consequences. FHSA and HBP eligibility use their own definitions and conditions; CRA says both may be used for the same home only when the requirements for each are met.",
+          "The CRA also offers a first-time home buyers' GST/HST rebate for eligible newly built or substantially renovated homes bought or built for use as a primary residence. As checked on November 29, 2026, the federal rebate can cover up to the GST or federal part of the HST paid, to a maximum of $50,000, for an eligible home valued at $1 million or less. It is reduced for homes valued above $1 million and below $1.5 million, and is unavailable at $1.5 million or more. Eligibility depends on the buyer, home, agreement and construction dates, and application route. The CRA also describes a separate Ontario provincial HST rebate with its own conditions. Do not assume a resale home qualifies or that a rebate will be credited at closing; confirm the current rules and purchase-specific application process with the CRA and builder before including it in a cash-to-close estimate.",
           "Provinces and territories may have their own first-buyer tax relief or other programs, each with separate definitions, property conditions, deadlines and application steps. Land or property transfer taxes and registration charges also differ by jurisdiction, and some municipalities have additional charges. A program described as ‘first-time buyer’ may not use the same definition as the federal FHSA or HBP. Verify the current program with the relevant provincial, territorial or municipal government before including it in your budget."
         ],
         sourceLinks: [
           { label: "CRA: First Home Savings Account", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html" },
           { label: "CRA: FHSA contribution and participation limits", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html" },
           { label: "CRA: Home Buyers' Plan", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html" },
+          { label: "CRA: First-time home buyers' GST/HST rebate", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html" },
+          { label: "CRA: GST/HST rebate eligibility", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/who-can-apply.html" },
           { label: "FCAC: Federal and provincial or territorial home-buying programs", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }
         ]
       },
@@ -819,6 +837,8 @@ const expansionArticles: Record<string, Article> = {
       { name: "Canada Revenue Agency — First Home Savings Account", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html" },
       { name: "Canada Revenue Agency — FHSA participation room", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html" },
       { name: "Canada Revenue Agency — Home Buyers' Plan", url: "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html" },
+      { name: "Canada Revenue Agency — First-time home buyers' GST/HST rebate", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html" },
+      { name: "Canada Revenue Agency — GST/HST rebate eligibility", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/who-can-apply.html" },
       { name: "Canada Mortgage and Housing Corporation — Condominium buyer's guide", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium" }
     ],
     related: [
@@ -830,7 +850,7 @@ const expansionArticles: Record<string, Article> = {
     ]
   },
   "understanding-mortgages-canada": {
-    title: "Understanding Mortgages in Canada", category: "MORTGAGES & HOME LOANS", description: "A plain-language introduction to Canadian mortgage terms, rates, qualification and the questions to ask before signing.", published: "November 13, 2026", readTime: "7 min read",
+    title: "Understanding Mortgages in Canada", category: "MORTGAGES & HOME LOANS", description: "A plain-language introduction to Canadian mortgage terms, rates, qualification and the questions to ask before signing.", published: "November 13, 2026", readTime: "9 min read",
     introduction: "A mortgage is a loan secured against a property. To compare offers well, separate the contract term from the amortization period, understand how the rate can change, and look at the cost of changing or ending the contract early. A pre-approval is an early estimate based on information available at the time; it is not a promise that a lender will finance a particular home. This guide gives you a practical way to organize questions and documents before speaking with lenders or a mortgage professional.",
     sections: [
       { heading: "Mortgage term, amortization and payment", body: ["The term is the period the current mortgage contract is in effect. The amortization period is the projected time to repay the full balance if the scheduled payments and assumptions continue. Many borrowers have several terms during one amortization period, so renewal is a decision point rather than the end of the original repayment plan.", "A longer amortization generally spreads repayment over more time and can lower scheduled payments, while increasing the time interest accrues. Your actual payment also depends on the balance, rate, payment frequency and contract terms. Ask the lender to show how much of a sample payment goes to principal and interest and how the balance changes under the offered schedule.", "Hypothetical payment illustration (not a current market quote): assume a $400,000 mortgage principal, a fixed nominal annual rate of 5.00% compounded semi-annually, a 25-year amortization and monthly payments. Using the Canadian semi-annual compounding convention converted to a monthly rate, the estimated principal-and-interest payment is about $2,326.42 per month. If that same rate and payment continued for all 25 years with no prepayments, total payments would be about $697,925.98, including about $297,925.98 in interest. This excludes property tax, utilities, home insurance, mortgage loan insurance, lender or legal fees and any renewal-rate changes; a lender's calculation and contract may differ. Use the FCAC calculator with your own assumptions before relying on a payment estimate."], sourceLinks: [{ label: "FCAC mortgage calculator", url: "https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MC-CH-eng.aspx" }] },
@@ -859,7 +879,7 @@ const expansionArticles: Record<string, Article> = {
     category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
     description: "Prepare for a Canadian home inspection, choose an inspector, understand what a visual report can and cannot tell you, and plan sensible follow-up steps.",
     published: "November 17, 2026",
-    readTime: "15 min read",
+    readTime: "17 min read",
     introduction: "A pre-purchase home inspection is one way to learn more about a property's visible condition before you commit to buying it. It can help you identify questions, maintenance needs and areas that may warrant specialist attention. It is not an exhaustive investigation, a code-compliance certificate or a guarantee that hidden defects will be found. Inspection scope, professional requirements and real-estate procedures differ across Canada, so agree on the work in writing and confirm local rules before relying on a report or making an offer.",
     sections: [
       {
@@ -1082,7 +1102,7 @@ const expansionArticles: Record<string, Article> = {
     ]
   },
   "personal-loans-canada": {
-    title: "Personal Loans in Canada: A Complete Guide", category: "PERSONAL LOANS & FINANCING", description: "How personal loans work, which costs to compare and what to ask before accepting a borrowing offer in Canada.", published: "November 13, 2026", readTime: "7 min read",
+    title: "Personal Loans in Canada: A Complete Guide", category: "PERSONAL LOANS & FINANCING", description: "How personal loans work, which costs to compare and what to ask before accepting a borrowing offer in Canada.", published: "November 13, 2026", readTime: "9 min read",
     introduction: "Personal borrowing can take several forms, and the product name alone does not tell you the full cost or risk. Compare the amount you receive, the total amount you must repay, fees, payment schedule, rate-change terms and whether an asset secures the debt. This Canadian guide provides a practical offer-review worksheet and explains where protections may differ between federally regulated banks and provincially or territorially regulated lenders. It is general education, not a recommendation to borrow.",
     sections: [
       { heading: "Choose the product type you are actually comparing", body: ["An instalment loan usually provides a set amount that is repaid on a schedule. A line of credit is reusable up to an approved limit; interest is generally charged on the amount borrowed, and the rate is commonly variable. Credit cards, retail financing, overdraft protection and payday loans have different pricing and legal rules. Compare like with like and read the agreement for the specific product rather than assuming that every form of credit works as a personal instalment loan.", "Secured credit is backed by an asset, such as a vehicle or home; unsecured credit is not secured by a specific asset. Security can affect the lender's remedies and the borrower's risk if payments stop. It does not guarantee a lower cost, and pledging a home or vehicle can put that property at risk."] },
@@ -1132,7 +1152,7 @@ const expansionArticles: Record<string, Article> = {
     related: [{ title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
   "home-insurance-canada": {
-    title: "Home Insurance in Canada: Complete Guide", category: "HOME INSURANCE", description: "Learn the purpose of home insurance, common coverage terms and how to review limits, exclusions and deductibles.", published: "November 13, 2026", readTime: "8 min read",
+    title: "Home Insurance in Canada: Complete Guide", category: "HOME INSURANCE", description: "Learn the purpose of home insurance, common coverage terms and how to review limits, exclusions and deductibles.", published: "November 13, 2026", readTime: "10 min read",
     introduction: "Home insurance is a contract, and the policy wording determines what is insured, against which losses, for which people and up to what limits. A policy summary or a general article cannot confirm that a particular claim will be paid. This guide helps Canadian homeowners, condo owners and tenants prepare a useful policy review: identify the type of protection, check high-impact exclusions and limits, and ask the insurer or licensed representative about the risks specific to the property and province.",
     sections: [
         { heading: "Start with the policy type and insured people", body: ["Home insurance is not one standard package. Owner-occupied houses, condominium units, rented homes, tenant contents and seasonal properties can involve different forms of coverage. A condo corporation's insurance and an individual unit owner's policy serve different purposes; tenants generally insure belongings and liability rather than the building itself. Landlords and people who rent out a home should tell the insurer about the use of the property because an unreported change can affect coverage.", "On the declarations page, confirm the insured address, named insureds, occupancy, policy period and limits. Then check whether detached structures, improvements, storage areas or belongings temporarily away from home are included and subject to separate limits. The insurer's current policy wording and endorsements take priority over any general summary."], sourceLinks: [{ label: "FCAC home, condominium and tenant insurance overview", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }],
@@ -1161,13 +1181,14 @@ const expansionArticles: Record<string, Article> = {
     related: [{ title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" }, { title: "Car Insurance in Canada", slug: "car-insurance-canada" }],
   },
   "car-insurance-canada": {
-    title: "Car Insurance in Canada: Complete Guide", category: "AUTO & CAR INSURANCE", description: "A Canadian overview of auto insurance, mandatory provincial coverage, optional protection and questions to ask when comparing policies.", published: "November 13, 2026", readTime: "8 min read",
+    title: "Car Insurance in Canada: Complete Guide", category: "AUTO & CAR INSURANCE", description: "A Canadian overview of auto insurance, mandatory provincial coverage, optional protection and questions to ask when comparing policies.", published: "November 13, 2026", readTime: "10 min read",
     introduction: "Canadian auto insurance is shaped by provincial and territorial law, the policy contract, and the insurer or public plan that provides coverage. The same coverage label can have different details across jurisdictions, while requirements and claim systems can change. This guide explains the main concepts and gives you a quote-comparison worksheet. Use it as a starting point, then confirm the current rules and policy wording with the regulator and insurer for the vehicle's registration location.",
     sections: [
         { heading: "Mandatory coverage and provincial insurance systems", body: ["Every province and territory sets its own mandatory auto-insurance requirements, but where drivers buy coverage and how the system is organized differ. The Insurance Bureau of Canada groups Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut as primarily private-market jurisdictions for mandatory coverage. British Columbia, Manitoba and Saskatchewan require drivers to obtain basic mandatory coverage through a government insurer; optional coverage arrangements can differ, including availability through private insurers. Québec has a distinct split: the SAAQ public plan compensates for bodily injury, while vehicle owners must obtain private civil-liability insurance for property damage. These are system-level summaries, not a complete description of each jurisdiction's policy.", "Before buying, renewing or moving, verify the applicable provincial or territorial minimum coverages, limits, terminology, claim process and registration requirements with the responsible government, regulator or public insurer. Requirements can change, and a coverage name or rule in one province may not carry over to another."], sourceLinks: [{ label: "IBC mandatory auto coverage by province and territory", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { label: "SAAQ: Québec's public automobile insurance plan", url: "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief" }, { label: "FCAC directory of provincial and territorial insurance regulators", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
           table: { caption: "Broad differences in where mandatory auto coverage is obtained", headers: ["System overview", "Jurisdictions", "What to verify"], rows: [["Primarily private-market mandatory coverage", "Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut.", "The current mandatory coverages and limits, available insurers and claim procedures for your jurisdiction."], ["Government insurer provides basic mandatory coverage", "British Columbia, Manitoba and Saskatchewan.", "What the public basic plan includes and how optional coverage can be obtained; the public/private arrangement differs by province."], ["Public injury compensation with private property-damage liability", "Québec: the SAAQ public plan addresses bodily-injury compensation, while private insurance covers required civil liability for property damage.", "Which matters go to SAAQ and which require contacting the private insurer, along with current policy requirements."]] } },
         { heading: "What the common coverage terms mean", body: ["Third-party liability can respond to covered claims that an insured driver is legally responsible for, up to the policy limit. Accident benefits or injury coverage can provide specified medical, rehabilitation, income-replacement or other benefits, subject to local law, eligibility and policy terms. Uninsured automobile coverage may respond to specified losses involving an uninsured or unidentified driver; whether it is mandatory, included in another coverage or separately described depends on the jurisdiction. Direct compensation property damage systems may let an insured claim certain vehicle damage through their own insurer when local conditions are met. None of these labels means every loss or injury is automatically paid.", "Collision or upset coverage generally concerns damage to the insured vehicle from a collision or overturning. Comprehensive coverage generally addresses specified non-collision losses, such as certain theft, weather or vandalism losses, with covered perils and exclusions defined by the contract. Collision and comprehensive are optional in many situations, though a lease or financing agreement may require physical-damage coverage. Public plans may package vehicle-damage protection differently. Check the declarations page, wording, deductibles and endorsements rather than relying on a shorthand description."], sourceLinks: [{ label: "IBC: Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { label: "FSRA Ontario: optional and extra coverage", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }],
           table: { caption: "Main auto coverages to compare", headers: ["Coverage", "What it generally covers", "How it may vary", "Question to ask"], rows: [["Third-party liability", "Covered amounts the insured is legally responsible to pay for injury to others or damage to their property.", "Minimum limits and wording are set by each jurisdiction; the selected policy limit can be higher than the local minimum.", "What limit applies, who is insured, and what exclusions or situations affect it?"], ["Accident benefits or injury coverage", "Specified benefits for eligible people injured in a collision, which may include medical or rehabilitation support and other benefits.", "Names, benefit types, limits, eligibility and mandatory or optional status vary by jurisdiction and policy.", "Which benefits are included, which can be changed, and who qualifies under my policy?"], ["Collision", "Damage to the insured vehicle from a collision with another object or vehicle or from an upset, as the policy defines it.", "Often optional; a lender or lease contract may require it. A deductible and exclusions apply.", "What collision events are covered, what deductible applies, and how is a total loss settled?"], ["Comprehensive", "Specified non-collision losses, commonly including some theft, fire, weather or vandalism events, subject to the policy.", "Often optional; covered perils, exclusions and deductibles depend on the policy and local product structure.", "Which non-collision perils are covered or excluded, and what deductible applies?"], ["Uninsured automobile", "Specified losses involving an uninsured or unidentified motorist, as defined by the policy and local law.", "May be mandatory or included within a broader coverage in some jurisdictions; terminology, limits and eligible claims vary.", "Is it included, what events and people are covered, and what limit, deductible or claim conditions apply?"], ["Direct compensation property damage (where applicable)", "May cover certain damage to your vehicle through your own insurer when another driver is responsible and statutory conditions are met.", "Not used identically across jurisdictions; eligibility, options and deductibles depend on local rules and policy.", "Does this apply where my vehicle is insured, and what conditions or deductible govern a claim?"]] } },
+        { heading: "First-time drivers and factors that affect a premium", body: ["A driver who is new to buying insurance should expect the quote to depend on more than the vehicle and the coverage selected. Insurers may consider factors such as the driver's age and licensing experience, driving and claims history, where the vehicle is kept, how far and for what purpose it is driven, the vehicle itself, other listed drivers, coverage limits and deductibles. The factors used and how they are weighted vary by insurer and jurisdiction, so ask what information was used and check that it is accurate. A newer driver should disclose every regular driver and the vehicle's real use; do not describe a principal driver as occasional just to seek a lower price.", "Ask whether a recognized driver-training course, student status, low annual distance, or another discount may apply, what proof is required and how long the discount lasts. Availability and rules are insurer- and province-specific. For example, Ontario's regulator describes driver-training and graduated-licence discounts for qualifying drivers; those Ontario examples should not be assumed to apply in another province or territory. Compare the written coverage and conditions across quotes, not an insurer ranking or an advertised discount alone."], sourceLinks: [{ label: "IBC: How auto insurance rates are set in Canada", url: "https://www.ibc.ca/insurance-basics/auto/how-auto-insurance-rates-are-set" }, { label: "FSRA Ontario: How to save on auto insurance, including young-driver discounts", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/how-save-auto-insurance" }] },
         { heading: "Build a comparable quote request", body: ["Insurance quotes only compare fairly when the information and selected coverage are similar. Provide accurate details about every regular driver, the vehicle identification and use, annual distance if requested, address, claims and convictions when asked. Do not omit a driver or describe personal use when the vehicle is used for delivery, rideshare or other business activity. Ask the insurer how each detail is used and how to correct an error.", "Hypothetical Ontario comparison only: imagine the same fictional driver and vehicle receives Quote A for $1,900 per year with a $2 million third-party liability limit, collision coverage with a $500 deductible, and comprehensive coverage with a $500 deductible. Quote B is $1,550 per year with a $1 million liability limit, no collision coverage, and comprehensive coverage with a $1,000 deductible. These invented figures are for comparison practice only; they are not market prices, a recommendation, or a statement of Ontario's required minimums. The offers do not provide equivalent protection: Quote B has a lower liability limit, leaves collision damage outside the selected coverage, and requires the driver to absorb a larger deductible for a covered comprehensive loss. Check that every quote meets local legal and any lease or finance requirements, then compare the full policy wording and the amount of loss you could afford to retain.", "Compare the written coverage, not just the premium. Record the limits, deductibles, optional benefits, exclusions, endorsements, payment fees, cancellation terms and claims contact. If a quote is much cheaper, ask which coverage or assumption differs before choosing. Premiums depend on the individual, vehicle, location, insurer and chosen coverages; this guide does not estimate or predict a reader's price."], sourceLinks: [{ label: "FSRA Ontario: optional vehicle coverage and deductibles", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }],
           table: { caption: "Auto-insurance quote worksheet", headers: ["Comparison item", "Quote A", "Quote B"], rows: [["Insurer or public plan and policy term", "", ""], ["Mandatory limits and benefits", "", ""], ["Collision/comprehensive or included damage protection", "", ""], ["Deductibles and exclusions", "", ""], ["Endorsements and optional benefits", "", ""], ["Premium, payment fees and cancellation terms", "", ""], ["Claims reporting and roadside/repair arrangements", "", ""]] },
           checklist: { heading: "Questions before choosing a policy", items: ["What liability limit is included, and what higher limits are available?", "What deductible applies to collision and comprehensive claims?", "Does the policy cover a rental vehicle or replacement transportation after a covered loss, and for how long or up to what limit?", "Which optional endorsements are available, and do they address a need I actually have?", "How are occasional drivers and other household drivers treated, and who must be listed or disclosed?", "What coverage applies if the vehicle is used for business, rideshare or delivery work?", "Which answers are set by local rules and which depend on my insurer's policy wording?"] } },
@@ -1182,7 +1203,7 @@ const expansionArticles: Record<string, Article> = {
       { question: "Can I use the same coverage choices after moving provinces?", answer: "Do not assume so. Requirements and policy terms vary. Contact your insurer and the regulator in the new jurisdiction before relying on an existing policy." },
       { question: "Does comprehensive cover every non-collision loss?", answer: "No. It covers only the perils and circumstances described in the policy, subject to exclusions, limits and deductibles." },
     ],
-    sources: [{ name: "Insurance Bureau of Canada — Mandatory auto insurance requirements", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { name: "Insurance Bureau of Canada — Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { name: "Financial Services Regulatory Authority of Ontario — Optional and extra coverage (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }, { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
+    sources: [{ name: "Insurance Bureau of Canada — Mandatory auto insurance requirements", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { name: "Insurance Bureau of Canada — Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { name: "Insurance Bureau of Canada — How auto insurance rates are set", url: "https://www.ibc.ca/insurance-basics/auto/how-auto-insurance-rates-are-set" }, { name: "Financial Services Regulatory Authority of Ontario — Optional and extra coverage (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }, { name: "Financial Services Regulatory Authority of Ontario — How to save on auto insurance (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/how-save-auto-insurance" }, { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
     related: [{ title: "Personal Loans in Canada", slug: "personal-loans-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
   "tenant-insurance-guide-canada": {
@@ -1190,7 +1211,7 @@ const expansionArticles: Record<string, Article> = {
     category: "HOME INSURANCE",
     description: "A practical guide to renters insurance in Canada, including belongings, liability, additional living expenses, policy limits, exclusions, quotes and claims.",
     published: "November 17, 2026",
-    readTime: "15 min read",
+    readTime: "17 min read",
     introduction: "Renting a home does not remove every financial risk of a fire, theft, water incident or accidental injury. Tenant insurance—also called renters insurance—may protect a renter's belongings and provide other coverage described in the policy. The landlord's building policy is generally intended for the owner's insured property and liability; do not assume it protects a tenant's possessions or personal liability. Coverage, lease terms and legal responsibilities vary by province or territory, insurer and contract. This guide helps renters organize questions and compare written policies; it cannot determine what a particular policy will pay.",
     sections: [
       {
@@ -1410,6 +1431,277 @@ const expansionArticles: Record<string, Article> = {
       { title: "Home Inspection Guide in Canada", slug: "home-inspection-guide-canada" }
     ]
   },
+  "home-maintenance-checklist-canada": {
+    title: "Home Maintenance Checklist for Canadian Homeowners",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "Build a maintenance plan around the condition, systems, climate and responsibilities of your own home. Use this practical checklist to notice changes, set repair priorities and decide when to call a qualified professional.",
+    published: "November 27, 2026",
+    readTime: "6 min read",
+    introduction: "A useful home maintenance plan is specific to the property. A condominium, detached house, rural home and older building do not share the same equipment, exterior exposure or maintenance responsibilities. Start with the manuals and service records for your home, then use regular visual checks to notice changes. The aim is to identify questions early and plan safe next steps, not to diagnose hidden defects or follow a national calendar that may not fit your location.",
+    sections: [
+      {
+        heading: "Create a home-specific maintenance record",
+        body: [
+          "Keep one place for the home's system and appliance models, manuals, warranty terms, service dates, contractor contacts, shut-off locations and repair receipts. Add a simple log with the date, location, observation, action taken and any follow-up. Photos can help you compare a stain, crack or equipment condition over time; avoid storing sensitive household or security information in a shared folder.",
+          "Separate tasks you are responsible for from those managed by a condominium corporation, landlord, utility or service provider. Review the governing documents and ask who maintains shared equipment, exterior walls, roofs, balconies and common plumbing. For a detached or rural property, list systems that may not be present in a city home, such as a private well or septic system, and confirm their care with the relevant local authority or qualified provider."
+        ],
+        checklist: {
+          heading: "Start a maintenance file",
+          items: ["Record the home type, approximate age and any known renovation or inspection history.", "List heating, cooling, hot-water, ventilation and major appliance models with manual links.", "Record locations of accessible water and fuel shut-offs and the appropriate emergency contacts.", "Keep service reports, warranties, permits and contractor agreements together.", "Mark which tasks belong to you and which belong to a building manager, landlord or utility."]
+        },
+        internalLinks: [{ label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" }]
+      },
+      {
+        heading: "Prioritize a repair by risk and evidence",
+        body: "When several jobs compete for attention, write down what you observed and sort the next step by the possible consequence of delay. This is a planning aid, not a technical inspection. If people, utilities or the building may be in immediate danger, leave the affected area and contact the appropriate emergency service or qualified professional.",
+        table: {
+          caption: "A practical way to organize maintenance findings",
+          headers: ["Priority", "Examples of observations", "Useful next step"],
+          rows: [
+            ["Act promptly", "Active water entry, a strong fuel or burning smell, a failed essential system during severe weather, or a condition that may affect immediate safety.", "Protect people first. Contact the relevant utility, emergency service, insurer or qualified trade; do not attempt work beyond your training."],
+            ["Assess and plan", "A recurring leak, damp or musty area, changing crack, persistent equipment noise, damaged exterior seal or repeated control problem.", "Document when and where it occurs, prevent further damage only if safe, and ask an appropriate professional to identify the cause and scope."],
+            ["Monitor or schedule", "Routine cleaning, a filter or consumable identified in the manual, a minor finish issue or a maintenance task due under the product instructions.", "Add a reminder based on the equipment manual, service advice, property documents and local conditions. Record completion and any change."],
+          ]
+        },
+        sourceLinks: [{ label: "Health Canada: moisture and mould prevention and when to hire a professional", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }]
+      },
+      {
+        heading: "Walk through the home and note changes",
+        body: [
+          "From safe, accessible areas, look for changes rather than trying to certify that a system is sound. Outside, note missing or damaged materials, blocked or disconnected downspouts, water that appears to collect against the building, and new staining around roof or window areas. Inside, note water marks, peeling finishes, condensation, musty odours, slow changes in a crack or unusual movement. A visual check cannot show every hidden condition; recurring or unexplained signs deserve follow-up.",
+          "For plumbing and moisture, check accessible areas around sinks, toilets, laundry connections and water heaters for drips, dampness or corrosion. Health Canada recommends controlling moisture and repairing leaks; its home guide also explains bathroom and kitchen exhaust fan checks. If a leak affects electrical equipment, ceilings, walls or a large area, avoid disturbing it and seek qualified help. The source of moisture needs to be addressed or the problem can return.",
+          "For heating, cooling and ventilation, follow the equipment manual for user maintenance such as filter inspection or replacement. Record error messages, unusual sounds, odours or changes in performance. Natural Resources Canada advises checking manufacturer instructions and using a contractor for system maintenance; the right schedule depends on the equipment and the home's conditions. Do not remove covers or handle wiring, fuel connections or refrigerant unless qualified to do so."
+        ],
+        sourceLinks: [
+          { label: "Health Canada: Guide to addressing moisture and mould indoors", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" },
+          { label: "Natural Resources Canada: Guide to maintaining your heating and cooling system", url: "https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system" }
+        ],
+        internalLinks: [{ label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" }, { label: "Home Heating Guide for Canadian Homeowners", href: "/search/article/home-heating-guide" }]
+      },
+      {
+        heading: "Adapt checks to your home and the Canadian seasons",
+        body: [
+          "A seasonal list is a prompt to review the property, not a universal schedule. Local freeze-thaw cycles, coastal rain, wind, wildfire smoke, snow load, tree cover and municipal drainage can create different priorities. Before a major weather change, consider what the property manual, inspection report, insurer and local authority say to check. After a storm, look for new water entry or visible damage from safe locations and contact the appropriate professional if something has changed.",
+          "For example, a homeowner in a cold inland community may put exposed plumbing, weatherstripping and heating readiness on a pre-winter review, while a home with a history of basement seepage may prioritize drainage and moisture observations before heavy rain or snowmelt. Those are examples of planning prompts, not a substitute for local advice or a guarantee against damage. Never climb onto a roof or enter a confined or flooded space to complete a checklist."
+        ],
+        table: {
+          caption: "Build a checklist around triggers that fit your property",
+          headers: ["Trigger", "What to review", "Where to confirm details"],
+          rows: [
+            ["Before a cold or heating season", "Heating service records, accessible filters, exposed plumbing concerns and the location of relevant shut-offs.", "Equipment manuals, prior service notes and a qualified HVAC or plumbing professional."],
+            ["After heavy rain, thaw or a storm", "New dampness, water marks, drainage changes and exterior damage visible from the ground.", "Municipal flood and drainage guidance, insurer instructions and a qualified building professional."],
+            ["When equipment or household use changes", "Capacity, maintenance instructions, ventilation, warranties and whether the insurer or building manager needs notice.", "Manufacturer documentation, the insurer, building documents and local authorities where applicable."],
+          ]
+        }
+      },
+      {
+        heading: "Get repair quotes and keep the decision trail",
+        body: [
+          "For work beyond routine tasks, describe the observed problem, the result you need and any known constraints. Ask contractors to identify the proposed work, materials, exclusions, disposal, permits, inspection responsibility, schedule, payment stages and warranty in writing. Comparable quotes need to be based on the same scope; a low total is not comparable if it leaves out investigation, preparation or finishing work.",
+          "If a contractor finds a concealed condition, ask for photos or other documentation and a written change describing its cost and schedule effect before approving added work, except when urgent action is needed to protect safety or prevent further damage. Check with the municipality about permits and inspections for the specific project, and verify trade qualifications or insurance where relevant. Keep the signed agreement and completion records with the maintenance log."
+        ],
+        sourceLinks: [{ label: "Innovation, Science and Economic Development Canada: Home renovations and contractor contracts", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" }],
+        internalLinks: [{ label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" }, { label: "Home Renovation category", href: "/category/home-renovation" }]
+      },
+    ],
+    faqs: [
+      { question: "Is there one home maintenance schedule for all Canadian homes?", answer: "No. Property type, equipment, climate, manuals, warranties, building documents and local conditions affect what should be checked and when. Build a schedule around those sources." },
+      { question: "What should I address first?", answer: "Prioritize immediate safety concerns and active water entry, then investigate recurring or changing problems. If the right response is unclear or the work involves a safety-critical system, contact a qualified professional." },
+      { question: "Can I do all routine maintenance myself?", answer: "No. Your ability, the task, equipment instructions and local rules matter. Stay within your skills and use qualified trades for work that involves regulated systems, heights, structural conditions or other hazards." },
+      { question: "How should I plan for maintenance costs?", answer: "Use current service quotes, the property's inspection and repair history, manuals and known upcoming work. Costs vary by property and location, so a general national estimate is not a substitute for your own plan." },
+    ],
+    sources: [
+      { name: "Natural Resources Canada — Guide to maintaining your home heating and cooling system", url: "https://natural-resources.canada.ca/stories/spotlight-energy-efficiency/guide-maintaining-your-home-heating-cooling-system" },
+      { name: "Health Canada — Guide to addressing moisture and mould indoors", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" },
+      { name: "Innovation, Science and Economic Development Canada — Home renovations", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" },
+    ],
+    related: [
+      { title: "Home Inspection Guide in Canada", slug: "home-inspection-guide-canada" },
+      { title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" },
+      { title: "Home Heating Guide for Canadian Homeowners", slug: "home-heating-guide" },
+    ]
+  },
+  "bathroom-renovation-planning-canada": {
+    title: "Bathroom Renovation Planning in Canada",
+    category: "HOME IMPROVEMENT & RENOVATIONS",
+    description: "Plan a bathroom project around the problem to solve, moisture control, future access, local requirements and a written scope that makes contractor quotes comparable.",
+    published: "November 27, 2026",
+    readTime: "6 min read",
+    introduction: "A bathroom renovation combines water, ventilation, electrical and finish decisions in a small area. Before choosing tile or fixtures, define what is not working and what the project must accomplish. A cosmetic refresh, a leak repair and a layout change have different risks and may require different trades or local approvals. This guide helps Canadian homeowners organize the questions; permit, inspection and trade requirements must be confirmed for the address and scope.",
+    sections: [
+      {
+        heading: "Define the need, scope and limits",
+        body: [
+          "Write a short project brief before requesting prices. Identify the problem (for example, damaged finishes, poor storage, difficult access, an outdated fixture or unresolved moisture), the outcome you need, what must remain, and what you are willing to change. Separate essential repairs from optional finishes. Decide whether the layout, plumbing locations, electrical work, ventilation, flooring or wall assembly may change; these details can materially change the quote and local permit questions.",
+          "A small room can still affect adjacent spaces. Note where plumbing is shared, whether the bathroom is in a condominium, how the household will manage without it, how materials can reach the room, and what surfaces need protection. For a condominium or strata property, review its alteration process and approvals before scheduling contractors. Keep the project description consistent when asking for estimates so you can compare the same work."
+        ],
+        checklist: {
+          heading: "Write a one-page project brief",
+          items: ["Describe the current problem and the result the renovation should deliver.", "List required work separately from optional upgrades and finish preferences.", "Note any known leak, dampness, odour, damaged grout or ventilation concern.", "Record who uses the room and any access or mobility needs for now and later.", "Identify shared-building rules, access limits and questions for the municipality."]
+        }
+      },
+      {
+        heading: "Resolve moisture and ventilation questions first",
+        body: [
+          "A new surface finish cannot correct an unresolved leak or moisture source. Before closing walls or replacing finishes, ask the contractor how the source of visible dampness, staining, damaged grout or persistent musty odour will be investigated and documented. If a leak or mould issue is suspected, use Health Canada's guidance and ask a qualified professional about assessment and safe remediation rather than covering the area with new materials.",
+          "Health Canada recommends using and maintaining bathroom exhaust fans, confirming that they move air and vent outdoors rather than into an attic, and running the fan for at least 30 minutes after a bath or shower. Its guide also recommends repairing plumbing leaks and damaged tile, grout or caulking. Ask the contractor to identify the existing fan route, how ventilation performance will be addressed, and who will complete or verify any duct or electrical changes. Local construction requirements and the product instructions still apply."
+        ],
+        sourceLinks: [
+          { label: "Health Canada: bathroom moisture prevention checklist", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" },
+          { label: "Health Canada: when to hire a mould and moisture professional", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }
+        ]
+      },
+      {
+        heading: "Choose layout, fixtures and finishes for actual use",
+        body: [
+          "Compare fixtures by fit, maintenance access, water use information, cleaning needs, replacement-part availability and compatibility with existing plumbing. For flooring and shower surfaces, consider how the material behaves when wet and whether it is practical for the people who use the room. Product appearance alone does not show whether the substrate, slope, waterproofing and installation system are suitable; ask the contractor to explain the full assembly and the manufacturer's instructions.",
+          "Consider future access while there is still a chance to plan the layout. CMHC's accessible-adaptable bathroom guidance discusses features such as grab bars, non-slip surfaces, lighting and adjustable shower arrangements. The appropriate details depend on the people, room and building; do not assume that a feature can be safely attached to an arbitrary wall or that one design fits every user. Ask a qualified designer or contractor how the structure, clearances and applicable requirements affect the option."
+        ],
+        table: {
+          caption: "Compare bathroom choices by the job they need to do",
+          headers: ["Decision", "Questions to compare", "What to record"],
+          rows: [
+            ["Layout and access", "Will the work change fixture locations, clearances or access for future needs?", "A dimensioned plan, items retained, access constraints and any approvals to check."],
+            ["Shower, tub and wet-area surfaces", "How will water be directed and contained? What substrate, waterproofing and finish system is specified?", "Product names, installation details, cleaning instructions and warranty terms."],
+            ["Ventilation and lighting", "Where does the exhaust discharge? What electrical work or controls are in scope?", "Fan and lighting models, duct route, trade responsibility and local inspection questions."],
+            ["Fixtures and storage", "Can the selected fixtures connect to the existing services? Are parts and access panels available?", "Model numbers, dimensions, service access and who supplies each item."],
+          ]
+        },
+        sourceLinks: [{ label: "CMHC: Renovating for accessibility — bathrooms", url: "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc" }]
+      },
+      {
+        heading: "Confirm local requirements, trades and the written quote",
+        body: [
+          "Ask the municipal building department which permits and inspections apply to the exact work. Changes involving plumbing, wiring, ventilation, structure, fire separations or a condominium may trigger different requirements. Rules are local; an online checklist cannot confirm what applies to a particular room. Ask the contractor to state in writing who will apply for permits, arrange inspections and provide required close-out documents.",
+          "Request detailed estimates based on the same scope and product assumptions. ISED's consumer renovation guidance recommends comparing quotes and reviewing a written contract. For a bathroom, ask for demolition and disposal, preparation, specified materials, labour, taxes, protection of adjacent spaces, exclusions, allowances, schedule, payment milestones, change-order process, cleanup and warranty responsibilities. Confirm who supplies fixtures and whether delivery or storage could affect timing.",
+          "Ask who performs the plumbing and electrical work and what qualifications, insurance or local credentials apply. If the contractor discovers hidden water damage or a different condition, request photographs and a written change explaining the new work, cost and timing before approving it. Do not accept a verbal change as a substitute for an updated agreement, except where immediate action is needed to protect people or prevent further damage."
+        ],
+        sourceLinks: [{ label: "Innovation, Science and Economic Development Canada: planning, permits and renovation contracts", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" }],
+        internalLinks: [{ label: "Home Improvement & Renovations category", href: "/category/home-renovation" }, { label: "Home Maintenance Checklist for Canadian Homeowners", href: "/search/article/home-maintenance-checklist-canada" }]
+      },
+      {
+        heading: "Close out the work and keep useful records",
+        body: [
+          "Before final payment, use the written scope to review the completed work and list any incomplete items. Ask for manuals, model numbers, warranty documents, permit or inspection records where applicable, and instructions for cleaning or maintaining the installed products. Keep before-and-after photographs and signed change orders with the home maintenance file.",
+          "After the room is back in use, pay attention to changes such as persistent condensation, water marks, damaged seals or fan noise. Follow the product instructions and address leaks promptly. If moisture or mould returns, investigate the source instead of covering the surface again."
+        ],
+        sourceLinks: [{ label: "Health Canada: moisture and mould prevention", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }],
+        internalLinks: [{ label: "Home Heating Guide for Canadian Homeowners", href: "/search/article/home-heating-guide" }, { label: "Home Insulation Guide for Canadian Homes", href: "/search/article/home-insulation-guide" }]
+      },
+    ],
+    faqs: [
+      { question: "Does every bathroom renovation need a permit?", answer: "There is no single national answer. Requirements depend on the work and local authority. Ask the municipality or building department about the exact scope before work begins." },
+      { question: "Should I choose finishes before asking for contractor quotes?", answer: "You should define the scope and product assumptions well enough that estimates can be compared. Record what is selected, supplied by the homeowner, included as an allowance or still undecided." },
+      { question: "How long should a bathroom exhaust fan run after a shower?", answer: "Health Canada recommends at least 30 minutes after a shower or bath and says to check that the fan moves air and vents outside. Follow current official guidance and the installed equipment instructions." },
+      { question: "What if a contractor finds hidden water damage?", answer: "Ask for the condition to be documented and for a written change describing the repair, cost and schedule effect. If the condition poses an immediate safety risk or active damage, prioritize protection and qualified help." },
+    ],
+    sources: [
+      { name: "Innovation, Science and Economic Development Canada — Home renovations", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" },
+      { name: "Health Canada — Guide to addressing moisture and mould indoors", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" },
+      { name: "Canada Mortgage and Housing Corporation — Renovating for accessibility: bathrooms", url: "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc" },
+    ],
+    related: [
+      { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" },
+      { title: "Home Heating Guide for Canadian Homeowners", slug: "home-heating-guide" },
+      { title: "Home Insulation Guide for Canadian Homes", slug: "home-insulation-guide" },
+    ]
+  },
+  "debt-consolidation-canada": {
+    title: "Debt Consolidation in Canada: Options, Costs and Risks",
+    category: "PERSONAL LOANS & FINANCING",
+    description: "Compare Canadian consolidation loans, lines of credit, balance transfers and credit counselling by total repayment, fees, security and what happens if the plan does not work.",
+    published: "November 27, 2026",
+    readTime: "6 min read",
+    introduction: "Debt consolidation combines multiple debts into one account or payment. It can make payments easier to manage, and a lower-cost product may reduce interest, but the change does not erase what you owe. A longer repayment period, fees, a higher rate or new borrowing can increase the total cost. This educational guide explains common Canadian options and comparison questions; it cannot determine whether a product is right for your finances.",
+    sections: [
+      {
+        heading: "List the debts and define what needs to change",
+        body: [
+          "Before speaking with a lender or debt-service company, make a list of each balance, interest rate, minimum payment, due date, arrears status, fees and whether the debt is secured by an asset. Check which accounts are current and which need immediate attention. Review your budget to see what payment amount is actually manageable after essential expenses; a new payment that does not fit the budget is unlikely to solve the underlying problem.",
+          "Decide what you want consolidation to do. You may be trying to reduce the number of due dates, lower interest, set a fixed payoff period or respond to missed payments. Those are different goals. Ask which debts the proposed product will pay off, whether you will need to close or stop using the old accounts, when payments begin and what happens to any debt excluded from the offer."
+        ],
+        checklist: {
+          heading: "Prepare for a comparison",
+          items: ["List every creditor, balance, rate, payment, due date and security interest.", "Identify any missed or late payments and contact creditors if you need to discuss them.", "Set a realistic monthly amount after essential household expenses.", "Get your credit reports and check for errors before applying.", "Write down the goal: fewer payments, lower total cost, a set payoff plan or help with arrears."]
+        },
+        sourceLinks: [{ label: "FCAC: prepare and compare debt consolidation options", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" }]
+      },
+      {
+        heading: "Compare the structure, not just the monthly payment",
+        body: "A single payment can be easier to track, but each option transfers risk and repayment responsibility in a different way. Confirm eligibility, terms and fees with the provider; availability depends on the borrower and product.",
+        table: {
+          caption: "Common Canadian debt consolidation routes to compare",
+          headers: ["Option", "How it may work", "Questions and risks to check"],
+          rows: [
+            ["Consolidation or personal loan", "A lender advances a set amount that may be used to repay selected debts, with scheduled repayments under the loan agreement.", "Compare the rate type, fees, term, total scheduled repayment, early-payment terms and whether every intended debt can be paid off."],
+            ["Line of credit or home equity borrowing", "Borrowing is available up to a limit. A home equity loan or line of credit uses home equity as security.", "Ask whether payments cover principal or only interest, whether the rate can change, what fees apply and what could happen to the home if payments are not made."],
+            ["Credit-card balance transfer", "A balance may move to another card under a promotional offer for a specified period.", "Check the transfer fee, promotion end date, rate after the offer, payment rules, eligibility and what happens if a payment is missed."],
+            ["Debt management plan (DMP)", "A credit counsellor may propose one payment to creditors; it is an informal plan and creditors may not all agree.", "Confirm the debts included, agency fees, interest treatment, repayment expectations, credit-report effects and what happens if a creditor declines."],
+          ]
+        },
+        sourceLinks: [
+          { label: "FCAC: debt consolidation products and provider considerations", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" },
+          { label: "FCAC: debt management plan terms and questions", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" }
+        ],
+        internalLinks: [{ label: "Personal Loans in Canada: A Complete Guide", href: "/search/article/personal-loans-canada" }]
+      },
+      {
+        heading: "Calculate the full cost and understand secured debt",
+        body: [
+          "Compare offers using actual written disclosures. Record the amount used to repay old balances, all upfront and ongoing fees, payment amount and frequency, number of payments, rate changes, total scheduled repayment, missed-payment charges and early payout conditions. A lower monthly payment may result from a longer term; compare what you would pay over the full schedule, not just what leaves your account this month.",
+          "For an illustrative comparison, multiply each quoted payment by its number of scheduled payments and add fees that are not already included, then check the result against the lender's disclosed total cost. Use the actual offer terms; there is no universal rate or fee that can be assumed for a Canadian borrower. Ask whether the quote is conditional and what details could change before the agreement is finalized.",
+          "Secured borrowing deserves extra care. A home equity loan or HELOC may use a home as collateral. If you cannot meet the agreement, the consequences can extend beyond a higher balance or late fee. Consider whether moving unsecured debt onto a home-secured product is acceptable to you and ask a qualified professional to explain the contract, rate changes and default terms."
+        ],
+        checklist: {
+          heading: "Compare each written offer line by line",
+          items: ["Which debts will be paid and which will remain outside the plan?", "What is the total repayment if every scheduled payment is made?", "Are the rate and payment fixed or can they change?", "What fees, insurance or optional services are included?", "Is collateral required, and what are the consequences of a missed payment?", "Can you repay early, and what happens if you do?", "Does the payment fit your budget without relying on new borrowing?"]
+        },
+        sourceLinks: [{ label: "FCAC: debt consolidation risks, credit history and product terms", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" }]
+      },
+      {
+        heading: "If your credit is poor or you do not qualify",
+        body: [
+          "A poor credit history may mean a higher offered rate or no approval. FCAC cautions that if the consolidation product costs more than the debts being replaced, consolidation may increase the debt. Do not treat approval as proof that an offer is affordable. Review your credit reports, correct inaccurate information through the reporting agency and ask providers what their written terms require before accepting an offer.",
+          "Avoid submitting many applications without understanding their effect. FCAC notes that applying to several lenders in a short period may lower a credit score. Ask about the application and credit-check process, compare the available terms carefully and do not accept a high-cost product under pressure. If the offer does not improve the problem you set out to solve, pause and compare other next steps."
+        ],
+        sourceLinks: [
+          { label: "FCAC: debt consolidation and poor credit history", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" },
+          { label: "FCAC: obtain and review your credit reports", url: "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html" }
+        ]
+      },
+      {
+        heading: "Consider credit counselling or formal debt help",
+        body: [
+          "If minimum payments are no longer manageable, contact creditors to discuss your situation and ask for any arrangement in writing. A credit counsellor can review a budget and explain services such as a debt management plan. Before enrolling, research the agency, ask about all fees, confirm which creditors and debts are covered, and get the agreement and responsibilities in writing. A DMP is not the same as a new consolidation loan, and creditors may not accept the proposal.",
+          "For serious debt difficulties, a Licensed Insolvency Trustee can assess options that may include non-insolvency steps, a consumer proposal or bankruptcy. The Office of the Superintendent of Bankruptcy says LITs are the professionals authorized to administer consumer proposals and bankruptcies. Be cautious of high-pressure promises to erase debt or quickly repair a credit score; verify who is licensed to provide the service and what it costs before paying."
+        ],
+        sourceLinks: [
+          { label: "FCAC: getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
+          { label: "Office of the Superintendent of Bankruptcy: compare debt solutions", url: "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions" },
+          { label: "Office of the Superintendent of Bankruptcy: when debts are getting out of control", url: "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control" }
+        ],
+        internalLinks: [{ label: "Personal Loans in Canada: A Complete Guide", href: "/search/article/personal-loans-canada" }, { label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" }]
+      },
+    ],
+    faqs: [
+      { question: "Does debt consolidation reduce the amount I owe?", answer: "Not by itself. Consolidation combines payments or replaces debts with another product. The balance, fees, interest and repayment terms determine what you ultimately pay." },
+      { question: "Can I consolidate debt with bad credit in Canada?", answer: "Possibly, but a poor credit history may lead to a higher rate or no approval. Compare written terms carefully; a more expensive product can increase the debt." },
+      { question: "Is a debt management plan the same as a consolidation loan?", answer: "No. A DMP is an informal proposal made by a credit counsellor to creditors. It is not a new loan, creditors may not all accept it, and fees and covered debts should be confirmed." },
+      { question: "Should I use home equity to pay unsecured debt?", answer: "That depends on the contract and your circumstances. Home equity borrowing uses the property as security, so understand rate, payment and default terms and the consequence of putting the home at risk." },
+      { question: "Who can explain consumer proposals or bankruptcy in Canada?", answer: "A Licensed Insolvency Trustee can assess options and administer a consumer proposal or bankruptcy. Confirm credentials through the Office of the Superintendent of Bankruptcy." },
+    ],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Debt consolidation", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" },
+      { name: "Financial Consumer Agency of Canada — Getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
+      { name: "Financial Consumer Agency of Canada — Credit reports and scores", url: "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html" },
+      { name: "Office of the Superintendent of Bankruptcy — Compare debt solutions", url: "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions" },
+      { name: "Office of the Superintendent of Bankruptcy — Your debts are getting out of control", url: "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control" },
+    ],
+    related: [
+      { title: "Personal Loans in Canada: A Complete Guide", slug: "personal-loans-canada" },
+      { title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" },
+    ]
+  },
 };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -1420,24 +1712,25 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = article ? (entry?.brief.metaDescription ?? article.description) : "";
   const image = entry?.image;
   const imageUrl = image && siteBaseUrl ? new URL(image.src, siteBaseUrl).toString() : undefined;
+  const canonical = canonicalMetadata(`/search/article/${slug}`, title, description);
 
   return {
     title,
     description: article ? description : undefined,
-    ...canonicalMetadata(`/search/article/${slug}`, title, description),
-    ...(imageUrl && image
+    ...canonical,
+    ...(article && canonical.openGraph
       ? {
           openGraph: {
+            ...canonical.openGraph,
             type: "article" as const,
-            url: new URL(`/search/article/${slug}`, siteBaseUrl).toString(),
-            siteName: "Home Logic",
-            locale: "en_CA",
-            title,
-            description,
-            images: [{ url: imageUrl, width: 1200, height: 675, alt: image.alt }],
+            ...(imageUrl && image
+              ? { images: [{ url: imageUrl, width: 1200, height: 675, alt: image.alt }] }
+              : {}),
           },
-          twitter: { card: "summary_large_image" as const, title, description, images: [imageUrl] },
         }
+      : {}),
+    ...(imageUrl && image
+      ? { twitter: { card: "summary_large_image" as const, title, description, images: [imageUrl] } }
       : {}),
   };
 }
