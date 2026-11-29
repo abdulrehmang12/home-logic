@@ -522,11 +522,11 @@ const articles: Record<string, Article> = {
     title: "Home Insulation Guide for Canadian Homes",
     category: "ENERGY EFFICIENCY",
     description:
-      "Understand insulation materials, air sealing and important considerations for improving home comfort.",
+      "Compare insulation materials and R-values, plan attic, wall or foundation upgrades, and consider climate, moisture and ventilation in a Canadian home.",
     published: "November 12, 2026",
-    readTime: "8 min read",
+    readTime: "9 min read",
     introduction:
-      "Insulation helps slow the transfer of heat between indoor and outdoor spaces. The right approach depends on the home's construction, climate, existing insulation and ventilation requirements.",
+      "House insulation slows heat loss in winter and heat gain in summer through the attic, exterior walls and foundation. In a Canadian home, where and how to add insulation depends on the climate, existing construction, air leakage, moisture control and ventilation. This guide compares common materials and explains what to check before planning an upgrade.",
     sections: [
       {
         heading: "Common Types of Insulation",
@@ -547,7 +547,7 @@ const articles: Record<string, Article> = {
       {
         heading: "Compare common insulation materials",
         body: ["The table is a starting point for questions, not a product ranking. The right material depends on the location, assembly, product specifications, moisture conditions and installation details. Follow the manufacturer's instructions and confirm local requirements before work begins."],
-        table: { caption: "Practical comparison of common home insulation materials", headers: ["Material", "Typical home uses", "Potential strengths", "Limitations and installation considerations"], rows: [["Fibreglass", "Batts in accessible wall or ceiling cavities; loose-fill products in suitable attic spaces.", "Available in batt and loose-fill forms; batts can be cut to fit accessible cavities.", "Gaps and compression reduce the intended resistance. Loose-fill must be installed evenly and to the manufacturer's specified depth or density; follow handling and protective-equipment guidance."], ["Mineral wool", "Batts or loose-fill in suitable wall, attic, roof or floor cavities; some products are made as rigid boards.", "Product forms can suit different cavity or board applications; some products are classified as non-combustible.", "Properties differ by product and form. Fit it without gaps or compression, check the exact product specifications, and confirm local requirements for locations such as near chimneys."], ["Cellulose", "Usually loose-fill, including blown attic applications and appropriately designed dense-pack wall retrofits.", "Small fibres can fill around some cavity obstructions such as wiring and nails when installed for the application.", "Installation density and technique matter; poorly installed loose-fill may settle and leave voids. Blown installation can create dust, so use appropriate containment and follow product safety instructions."], ["Rigid foam", "Board layers in selected wall, roof or foundation assemblies, often where a continuous layer or limited space is part of the design.", "Can provide substantial resistance for its thickness and, when designed as a continuous layer, can reduce framing-related thermal bridging.", "Boards need careful fitting and joint treatment. Products differ in moisture and vapour behaviour. Plastic-based rigid-board insulation installed on interior surfaces must be covered with a fire-resistant material, such as gypsum board (drywall), where required by applicable building-code provisions. Confirm the product instructions and local code requirements before installation."]] },
+        table: { caption: "Practical comparison of common home insulation materials", headers: ["Material", "Typical home uses", "Potential strengths", "Limitations and installation considerations"], rows: [["Fibreglass", "Batts in accessible wall or ceiling cavities; loose-fill products in suitable attic spaces.", "Available in batt and loose-fill forms; batts can be cut to fit accessible cavities.", "Gaps and compression reduce the intended resistance. Loose-fill must be installed evenly and to the manufacturer's specified depth or density; follow handling and protective-equipment guidance."], ["Mineral wool", "Batts or loose-fill in suitable wall, attic, roof or floor cavities; some products are made as rigid boards.", "Product forms can suit different cavity or board applications; some products are classified as non-combustible.", "Properties differ by product and form. Fit it without gaps or compression, check the exact product specifications, and confirm local requirements for locations such as near chimneys."], ["Cellulose", "Usually loose-fill, including blown attic applications and appropriately designed dense-pack wall retrofits.", "Small fibres can fill around some cavity obstructions such as wiring and nails when installed for the application.", "Installation density and technique matter; poorly installed loose-fill may settle and leave voids. Blown installation can create dust, so use appropriate containment and follow product safety instructions."], ["Rigid foam", "Board layers in selected wall, roof or foundation assemblies, often where a continuous layer or limited space is part of the design.", "Can provide substantial resistance for its thickness and, when designed as a continuous layer, can reduce framing-related thermal bridging.", "Boards need careful fitting and joint treatment. Products differ in moisture and vapour behaviour. NRCan's retrofit guidance says interior plastic-based rigid-board insulation should be covered with a fire-resistant material. Confirm the approved assembly, applicable code requirements, product instructions and local authority guidance before installation."]] },
         sourceLinks: [{ label: "Natural Resources Canada: insulation materials, R-values and installation considerations", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" }],
       },
       {
@@ -564,6 +564,19 @@ const articles: Record<string, Article> = {
           "For a contractor proposal, record the exact area to be upgraded, proposed products and thickness, preparation and air-sealing scope, moisture and ventilation details, cleanup, permits and how concealed conditions will be handled. Check local rules with the municipality; requirements vary by jurisdiction and project."
         ],
         checklist: { heading: "Insulation project planning checklist", items: ["Identify the specific comfort, moisture or energy problem you want to address.", "Photograph existing conditions and gather renovation or energy-assessment records.", "Ask how the proposed work handles air, water, vapour and ventilation control.", "For an older home, ask whether material testing or specialist review is needed before opening assemblies.", "Compare written scopes, product specifications, cleanup and warranty terms.", "Confirm permits and inspection requirements with the local building department."] },
+      },
+      {
+        heading: "Climate, Codes and Home Energy Programs in Canada",
+        body: [
+          "NRCan's retrofit guide groups recommended insulation levels by heating degree-day zones and notes that minimum levels are set by local building codes. Treat those values as planning guidance rather than one target for every Canadian home: the climate, existing construction and practical limits of the assembly all matter.",
+          "National Model Construction Codes take effect only when adopted or adapted by the responsible jurisdiction, and provincial or territorial rules may differ. Before changing a wall, roof or foundation assembly—especially where foam plastic, fire protection, moisture control or ventilation is involved—ask the local building department whether a permit or inspection is needed and confirm the proposed system with the product manufacturer or a qualified contractor.",
+          "If you are looking for financial support, use the Government of Canada's home energy programs directory to check what is currently available in your area. Eligibility, assessment steps, deadlines and requirements to apply before work starts can vary; confirm them with the program administrator before signing a contract or relying on support."
+        ],
+        sourceLinks: [
+          { label: "NRCan: Climate-based insulation guidance and local requirements", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
+          { label: "NRC: How model construction codes are adopted", url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system" },
+          { label: "Government of Canada: Energy efficiency programs for homes", url: "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html" }
+        ]
       },
       {
         heading: "Prioritize areas without losing sight of the whole home",
@@ -607,6 +620,11 @@ const articles: Record<string, Article> = {
         answer:
           "Some simple projects may not require a full assessment, but professional advice can help identify moisture, ventilation and building-envelope issues.",
       },
+      {
+        question: "Are insulation requirements the same across Canada?",
+        answer:
+          "No. NRCan provides climate-based retrofit recommendations, while building-code requirements depend on the province or territory and local authority. Confirm the current rules and permit needs for the specific property and project.",
+      },
     ],
     sources: [
       {
@@ -617,11 +635,19 @@ const articles: Record<string, Article> = {
         name: "Government of Canada — Renovating for energy efficiency",
         url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/renovating-energy-efficiency.html",
       },
+      {
+        name: "National Research Council Canada — How the NRC supports the codes development system",
+        url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system",
+      },
+      {
+        name: "Government of Canada — Energy efficiency for homes and program directory",
+        url: "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html",
+      },
     ],
     related: [
       { title: "Home Heating Guide", slug: "home-heating-guide" },
       { title: "Window and Roof Replacement", slug: "window-roof-replacement" },
-      { title: "Smart Home Repair Guide", slug: "smart-home-repair" },
+      { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" },
     ],
   },
 };

@@ -162,7 +162,7 @@ const publishedReadTimes: Record<string, string> = {
   "window-roof-replacement": "10 min read",
   "smart-home-repair": "9 min read",
   "home-heating-guide": "8 min read",
-  "home-insulation-guide": "8 min read",
+  "home-insulation-guide": "9 min read",
   "understanding-mortgages-canada": "9 min read",
   "first-time-home-buyer-guide-canada": "14 min read",
   "home-inspection-guide-canada": "17 min read",
@@ -192,8 +192,13 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
   const publishedAt = ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const updatedAt = slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
+  if (slug === "home-insulation-guide") {
+    brief.metaDescription = "Compare insulation materials and R-values, understand attic, wall and basement considerations, and plan an upgrade suited to a Canadian home's climate and construction.";
+    brief.internalLinks = ["/search/article/home-heating-guide", "/search/article/window-roof-replacement", "/search/article/home-maintenance-checklist-canada", "/search/article/home-inspection-guide-canada", "/category/heating-cooling"];
+    brief.sources = ["https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system", "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html", "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html", "https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html"];
+  }
   if (slug === "first-time-home-buyer-guide-canada") {
     brief.seoTitle = "First-Time Home Buyer Guide in Canada";
     brief.metaDescription = "Plan a first home purchase in Canada with steps for budgeting, down payments, mortgage pre-approval, offers, inspections, closing costs and moving in.";
