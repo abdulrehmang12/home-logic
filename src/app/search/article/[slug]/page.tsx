@@ -2139,6 +2139,190 @@ const expansionArticles: Record<string, Article> = {
       { title: "Debt Consolidation in Canada: Options, Costs and Risks", slug: "debt-consolidation-canada" },
     ]
   },
+  "heloc-canada": {
+    title: "Home Equity Line of Credit in Canada: A Complete Guide for Homeowners",
+    category: "MORTGAGES & HOME LOANS",
+    description: "Understand how a home equity line of credit works in Canada, including eligibility, borrowing limits, interest costs, repayment choices and risks before borrowing against home equity.",
+    published: "December 1, 2026",
+    readTime: "13 min read",
+    introduction: "A home equity line of credit, often called a HELOC, can make a portion of a home's equity available as revolving credit. That flexibility can help with a planned expense or a temporary cash-flow need, but it also places the home behind the debt as security. Before applying, Canadian homeowners should understand how the limit is set, how variable interest changes the cost, and why unused HELOC room is not the same as savings or guaranteed emergency funding.",
+    sections: [
+      {
+        heading: "What Is a Home Equity Line of Credit?",
+        body: [
+          "A HELOC is a revolving line of credit secured by a home. Once approved, a borrower may withdraw money up to the credit limit, repay it and borrow again, subject to the credit agreement. Unlike a conventional mortgage advance or a home equity loan, it does not normally provide the whole approved amount as one lump sum.",
+          "The home is collateral. That can make a HELOC less expensive than some unsecured borrowing, but it also raises the stakes if payments are missed or the agreement is not met. FCAC notes that a lender may take possession of the home if the borrower cannot repay the debt, and a HELOC generally has to be repaid when the home is sold. It is credit, not income, and it should be considered alongside a repayment plan rather than only the amount available."
+        ],
+        internalLinks: [{ label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" }],
+        sourceLinks: [{ label: "FCAC: home equity lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" }],
+      },
+      {
+        heading: "How Does a HELOC Work in Canada?",
+        body: [
+          "A lender sets a maximum limit after reviewing the property, the amount already secured against it and the application. Interest is charged on the money actually borrowed, not on the unused portion of the limit. Most HELOCs use a variable rate, often expressed as the lender's prime rate plus or minus a stated amount. If the lender's prime rate changes, the HELOC rate and interest cost can change too.",
+          "A HELOC may be a standalone product or part of a combined mortgage-and-HELOC product. With a combined product from the same mortgage lender, the available HELOC room can increase as scheduled mortgage principal is repaid; this is often called a readvanceable mortgage. A standalone HELOC does not automatically grow as the mortgage balance falls. Product names and mechanics vary, so the agreement—not a marketing label—should explain how credit becomes available and how it can be used."
+        ],
+        sourceLinks: [
+          { label: "FCAC: how standalone and combined HELOCs differ", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
+          { label: "FCAC: borrowing against home equity", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html" },
+        ],
+      },
+      {
+        heading: "HELOC Eligibility Requirements",
+        body: [
+          "Eligibility is more than a home-value calculation. FCAC says a standalone HELOC generally requires more than 35% equity in the home, while a HELOC combined with a mortgage generally requires at least 20% equity. The lender may also review income, debts, credit history, mortgage details and the property's value. It may require an appraisal, proof of ownership, lawyer or notary work, and registration of the security interest.",
+          "Applicants for a HELOC at a bank must pass the mortgage stress test, according to FCAC. For federally regulated lenders, OSFI's current minimum qualifying rate for most newly underwritten uninsured residential mortgages is the greater of the contract rate plus 2 percentage points or 5.25%. That federal benchmark is not a promise of approval and is not the same as the straight-switch exception at mortgage renewal. The lender's policy, the product structure and the applicant's circumstances can lead to stricter requirements."
+        ],
+        sourceLinks: [
+          { label: "FCAC: HELOC equity and stress-test requirements", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
+          { label: "OSFI: minimum qualifying rate for uninsured mortgages", url: "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages" },
+        ],
+      },
+      {
+        heading: "Understanding the 65% and 80% Borrowing Limits",
+        body: [
+          "Two limits are often confused. Under FCAC's consumer guidance, the revolving HELOC portion may be up to 65% of the home's value. That does not mean every homeowner can borrow 65%, because an existing mortgage, other secured loans, the appraisal and the lender's underwriting all affect the available room.",
+          "FCAC also says that homeowners may usually borrow up to 80% of the home's value in total when borrowing against home equity. The amount above the 65% revolving component is not simply extra HELOC room: it must follow the applicable amortizing mortgage structure and lender requirements. A lender can offer less than either regulatory maximum. Treat both percentages as ceilings within a product and approval framework, not as a personal entitlement."
+        ],
+        table: {
+          caption: "How the two home-equity limits differ",
+          headers: ["Limit", "What it describes", "Important qualification"],
+          rows: [
+            ["Up to 65%", "Potential revolving HELOC portion of the home's value.", "Existing secured debt, appraisal and lender approval can reduce available room."],
+            ["Up to 80%", "Potential total borrowing secured against the home.", "Any amount beyond the revolving component must meet amortizing mortgage and lender requirements."],
+          ],
+        },
+        sourceLinks: [{ label: "FCAC: HELOC limit and total home-equity borrowing", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html" }],
+      },
+      {
+        heading: "How Much Could You Borrow? A Practical Canadian Example",
+        body: [
+          "Consider a hypothetical home appraised at $600,000 with a $300,000 existing mortgage and no other borrowing secured against the property. Sixty-five per cent of the home's value is $390,000. Subtracting the $300,000 mortgage balance leaves $90,000 of potential room at the 65% threshold.",
+          "That $90,000 is an illustration of the arithmetic, not an approval or an offer. A lender could use a different appraised value, identify other registered debt, apply a lower limit or decline the application after reviewing income, credit and the property. Eighty per cent of this home's value is $480,000, but the $90,000 example does not mean a borrower can automatically take a further $90,000 as revolving HELOC credit. The 80% total ceiling and the 65% revolving ceiling serve different purposes."
+        ],
+        checklist: { heading: "Information to gather before asking for an estimate", items: ["A current estimate or appraisal of the home's value.", "The current mortgage balance and registration details.", "Any other loans or lines of credit secured by the home.", "Income, debt and credit information the lender may require.", "A clear purpose and realistic repayment plan for the amount to be borrowed."] },
+        sourceLinks: [{ label: "FCAC: calculating equity and home-equity borrowing", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html" }],
+      },
+      {
+        heading: "HELOC Interest Rates and Monthly Interest Costs",
+        body: [
+          "Because most HELOC rates are variable, the cost can rise when the lender changes its prime rate. A quoted rate is usually expressed as prime plus or minus a margin; compare the full formula, not only a headline rate. Interest is generally calculated on the outstanding balance, so reducing the balance reduces future interest. A rate change can also increase the minimum payment required by the agreement.",
+          "The table below uses simple annual-rate divided by 12 math for a $50,000 balance. It is not a current-rate quote, does not include fees or principal repayment, and may not match a lender's daily-interest calculation exactly. It illustrates why a small rate change matters when a balance stays outstanding."
+        ],
+        table: {
+          caption: "Illustrative interest-only monthly cost on a $50,000 HELOC balance",
+          headers: ["Annual interest rate", "Approximate monthly interest"],
+          rows: [["6%", "$250.00"], ["7%", "$291.67"], ["8%", "$333.33"]],
+        },
+        sourceLinks: [{ label: "FCAC: variable HELOC rates and payments", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" }],
+      },
+      {
+        heading: "How HELOC Repayments Work",
+        body: [
+          "Some HELOC agreements require only the interest each month, while others require payments of principal and interest. Paying only interest can keep the required payment lower in the short term, but it leaves the borrowed principal unchanged. A borrower who continues to draw from the line without a repayment schedule can carry the debt for much longer than expected.",
+          "Read the agreement for the payment calculation, due date, rate-change treatment and consequences of a missed payment. Before drawing funds, decide what principal payment can fit the budget and how quickly the balance should return to zero. FCAC recommends setting a repayment schedule and paying more than the minimum when possible to reduce interest and repay sooner."
+        ],
+        sourceLinks: [{ label: "FCAC: planning to repay a HELOC", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" }],
+      },
+      {
+        heading: "HELOC Fees and Setup Costs",
+        body: [
+          "There is no universal HELOC fee schedule. Depending on the lender and province, costs can include an appraisal, lawyer or notary services, title searches, registration, administration or monthly account fees. If the account is closed, transferred or discharged, there may also be legal, administration or discharge costs.",
+          "Ask for a written estimate of every upfront and ongoing charge, and ask which items are refundable if the application is not completed. Compare these costs with the expected benefit of the credit arrangement. If the HELOC will be used for a single, planned expense, a product with predictable instalments may be easier to compare than open-ended revolving credit."
+        ],
+        internalLinks: [{ label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" }],
+        sourceLinks: [{ label: "FCAC: HELOC fees and costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" }],
+      },
+      {
+        heading: "Advantages of a HELOC",
+        body: [
+          "A HELOC can offer flexible access to credit when a homeowner has substantial equity and a clear, temporary borrowing need. Interest is normally charged only on the amount used, rather than the entire approved limit. That can be helpful when the timing or final size of an expense is uncertain.",
+          "It can also let a borrower repay and reuse funds within the agreement's limit. Those features are useful only if the balance and payment plan remain manageable. Flexibility is not automatically a financial advantage when it turns a one-time expense into ongoing debt secured by the home."
+        ],
+      },
+      {
+        heading: "Disadvantages and Risks of a HELOC",
+        body: [
+          "The most important risk is that the home secures the debt. Default can have serious consequences, including foreclosure. Variable interest adds uncertainty: a balance that seemed manageable at one rate may become more expensive if the lender's prime rate rises. Interest-only payments can allow the principal to persist, and easy access to revolving credit can encourage borrowing without a clear end date.",
+          "Do not assume an unused limit is guaranteed emergency money. The credit agreement can set conditions for changing availability, closing the account or requiring repayment. Selling the home or refinancing may also require the HELOC to be paid or discharged. Review those terms before relying on the line for a renovation, an investment or debt consolidation."
+        ],
+        internalLinks: [{ label: "Debt Consolidation in Canada", href: "/search/article/debt-consolidation-canada" }],
+        sourceLinks: [
+          { label: "FCAC: risks of a HELOC", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
+          { label: "FCAC research: HELOC consumer issues", url: "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-trends-issues.html" },
+        ],
+      },
+      {
+        heading: "HELOC vs Home Equity Loan vs Second Mortgage vs Refinancing",
+        body: "These products can all use home equity, but they do not work the same way. A choice should reflect the purpose of the money, whether an ongoing credit limit is truly needed, the repayment plan and the cost of changing existing financing. A lender or broker can explain its products, but compare the contract and total borrowing consequences rather than relying on the product name.",
+        table: {
+          caption: "Common ways to borrow against home equity",
+          headers: ["Option", "How funds are generally advanced", "Repayment and key consideration"],
+          rows: [
+            ["HELOC", "Revolving credit up to an approved limit.", "Often variable-rate; interest is charged on the amount used, and some plans permit interest-only payments."],
+            ["Home equity loan", "A one-time lump sum.", "Usually a set payment schedule for principal and interest; FCAC says it may be available up to 80% of the home's value."],
+            ["Second mortgage", "A separate loan registered behind the first mortgage.", "May have a higher interest rate because it is second in line if the property is sold after default."],
+            ["Refinancing", "A replacement or amendment of existing mortgage financing.", "Can change the balance, amortization or purpose of borrowing and may involve qualification, costs or an early-break penalty."],
+          ],
+        },
+        internalLinks: [{ label: "Mortgage Renewal in Canada", href: "/search/article/mortgage-renewal-canada" }],
+        sourceLinks: [{ label: "FCAC: comparing ways to borrow against home equity", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html" }],
+      },
+      {
+        heading: "Common Reasons Homeowners Use HELOCs",
+        body: [
+          "Homeowners may consider a HELOC for a repair, renovation, education cost, temporary cash-flow need or a planned investment. The reason for borrowing does not make it affordable or appropriate. A renovation can add value or prevent damage, but it can also cost more than planned. Debt consolidation can simplify payments, but it can turn unsecured debt into debt secured by the home and extend the time taken to repay it.",
+          "Before using a HELOC, write down the amount needed, what would change if the rate rose, the target repayment date and the alternative options. For a smaller or short-term need, compare the total cost and risk with other forms of borrowing. Do not use a HELOC simply because the approved limit is available."
+        ],
+        internalLinks: [{ label: "Personal Loans in Canada", href: "/search/article/personal-loans-canada" }],
+        sourceLinks: [{ label: "FCAC: debt consolidation choices and risks", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" }],
+      },
+      {
+        heading: "Is HELOC Interest Tax Deductible in Canada?",
+        body: [
+          "HELOC interest is not automatically tax deductible. CRA's guidance focuses on the actual use and purpose of borrowed money, as well as other requirements. Borrowing for personal spending—including ordinary improvements to a principal residence—does not by itself establish an income-earning purpose. Borrowing used to earn income from a business or property may qualify, subject to the Income Tax Act and the facts of the arrangement.",
+          "Record-keeping matters. CRA's folio explains that when borrowed money is used for both eligible and ineligible purposes, the portions must be traced; repaying a mixed account can reduce each portion proportionally. Keep statements, invoices and a clear trail from the draw to its use. Tax treatment can be complex, so seek qualified tax advice before claiming an interest deduction."
+        ],
+        sourceLinks: [{ label: "CRA: interest deductibility and tracing borrowed funds", url: "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html" }],
+      },
+      {
+        heading: "Questions to Ask Before Applying",
+        body: "A HELOC offer should be evaluated as a credit contract, not just a rate quote. Ask the lender how it values the property, whether the account is standalone or combined with the mortgage, what part of the approved facility is revolving, and what conditions could change access to the credit. Request the rate formula, the minimum-payment calculation, all setup and discharge charges, and the consequences of a missed payment in writing.",
+        checklist: { heading: "Questions for the lender", items: ["What property value and existing secured debts were used to set the limit?", "Is the HELOC standalone or combined with my mortgage, and does available credit increase as I repay principal?", "What is the rate formula, and how will a prime-rate change affect interest and the minimum payment?", "Do I have to pay principal each month, and what repayment schedule would the lender recommend?", "Which appraisal, legal, title, registration, administration, transfer or discharge fees apply?", "When can the lender change the available limit, close the account or require repayment under this agreement?", "What happens to the HELOC if I sell, refinance or switch mortgage lenders?"] },
+      },
+      {
+        heading: "HELOC Checklist for Canadian Homeowners",
+        body: "Use this checklist before applying or accepting a HELOC. It is a planning tool, not a substitute for reviewing the lender's agreement or obtaining personal legal, financial or tax advice.",
+        checklist: { heading: "Before you borrow", items: ["Confirm the home's estimated value and every debt already secured against it.", "Check that the requested amount fits the 65% revolving and 80% total-borrowing framework for the product.", "Review income, other debts and whether the lender's stress-test assessment is manageable.", "Compare the rate formula, payment rules, fees and credit-limit conditions from more than one suitable lender if possible.", "Calculate a repayment plan that includes principal, not only the interest minimum.", "Test the budget at a higher interest rate and avoid treating unused credit as savings.", "Document the purpose of each draw and keep records if tax deductibility may be relevant.", "Read the sale, refinance, default, cancellation and discharge terms before signing."] },
+      },
+      {
+        heading: "Conclusion",
+        body: "A HELOC can be a flexible borrowing tool, but it is secured by a home and exposed to variable interest costs. Start with the reason for borrowing and a plan to repay principal, then compare the full agreement—not only the maximum limit or advertised rate. Understanding the distinction between revolving HELOC room and total secured borrowing helps homeowners use home equity cautiously and on terms they can manage."
+      }
+    ],
+    faqs: [
+      { question: "How much equity do I need to qualify for a HELOC in Canada?", answer: "FCAC says a standalone HELOC generally requires more than 35% equity, while a HELOC combined with a mortgage generally requires at least 20% equity. Lenders also assess income, debts, credit, the property value and their own approval rules, so meeting an equity threshold does not guarantee approval." },
+      { question: "Can I get a HELOC with an existing mortgage?", answer: "Often, yes. A HELOC can be combined with a mortgage from the same lender or arranged as a standalone product, subject to equity, qualification and the lender's requirements. Existing mortgage and other secured debt reduce the room that may be available." },
+      { question: "What is the maximum HELOC limit in Canada?", answer: "The revolving HELOC component may be up to 65% of the home's value under FCAC guidance. Total borrowing secured against the home may usually reach up to 80% of its value, but the amount above the revolving component must follow applicable mortgage structure and lender requirements. A lender may approve less." },
+      { question: "Do I pay interest on the entire HELOC limit?", answer: "No. Interest is generally charged on the amount borrowed, not on the unused credit limit. Because most HELOC rates are variable, the interest cost on an outstanding balance can change when the lender's prime rate changes." },
+      { question: "Can a lender reduce or cancel my HELOC?", answer: "The credit agreement sets the conditions under which a lender can change available credit, close the account or require repayment. Read those terms before relying on unused HELOC room as emergency funding. Selling or refinancing a home may also require the HELOC to be repaid or discharged." },
+      { question: "Is HELOC interest tax deductible in Canada?", answer: "Not automatically. CRA considers the actual use and purpose of borrowed money and other requirements. Interest used to earn income from a business or property may qualify, while personal use does not automatically qualify. Keep clear records and obtain qualified tax advice for your situation." },
+    ],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Home equity lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
+      { name: "Financial Consumer Agency of Canada — Borrowing against home equity", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html" },
+      { name: "Office of the Superintendent of Financial Institutions — Minimum qualifying rate for uninsured mortgages", url: "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages" },
+      { name: "Canada Revenue Agency — Income Tax Folio S3-F6-C1: Interest deductibility", url: "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html" },
+      { name: "Financial Consumer Agency of Canada — HELOC consumer knowledge and behaviour", url: "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-consumer-knowledge-behaviour.html" },
+      { name: "Financial Consumer Agency of Canada — HELOC market trends and consumer issues", url: "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-trends-issues.html" },
+    ],
+    related: [
+      { title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" },
+      { title: "Mortgage Renewal in Canada: A Complete Guide for Homeowners", slug: "mortgage-renewal-canada" },
+      { title: "Personal Loans in Canada: A Complete Guide", slug: "personal-loans-canada" },
+      { title: "Debt Consolidation in Canada: Options, Costs and Risks", slug: "debt-consolidation-canada" },
+    ]
+  },
 };
 
 export function generateStaticParams() {

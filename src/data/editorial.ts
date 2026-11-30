@@ -158,6 +158,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["debt-consolidation-canada", "Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "Compare Canadian debt consolidation options, total costs, secured borrowing risks and next steps if a new loan is not suitable.", ["debt consolidation Canada", "debt consolidation options", "debt consolidation costs and risks"]],
   ["closing-costs-buying-house-canada", "Closing Costs When Buying a House in Canada: A Complete Guide", "property", "Estimate the cash needed to complete a Canadian home purchase, including regional transfer taxes, legal costs, adjustments and new-home tax rebates.", ["closing costs when buying a house in Canada", "closing costs Canada", "first-time home buyer closing costs Canada", "land transfer tax Canada", "closing costs Ontario"]],
   ["mortgage-renewal-canada", "Mortgage Renewal in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Prepare for mortgage renewal in Canada by comparing offers, negotiating terms, understanding switches and reviewing costs before maturity.", ["mortgage renewal Canada", "when to renew mortgage in Canada", "mortgage renewal process Canada", "switch mortgage lenders at renewal Canada", "mortgage renewal vs refinancing"]],
+  ["heloc-canada", "Home Equity Line of Credit in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Understand how a Canadian HELOC works, including eligibility, borrowing limits, costs, repayment choices and risks before borrowing against home equity.", ["HELOC Canada", "home equity line of credit Canada", "how does a HELOC work", "HELOC eligibility Canada", "HELOC borrowing limit", "HELOC interest rates", "HELOC repayment", "HELOC risks"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -177,6 +178,7 @@ const publishedReadTimes: Record<string, string> = {
   "debt-consolidation-canada": "6 min read",
   "closing-costs-buying-house-canada": "12 min read",
   "mortgage-renewal-canada": "13 min read",
+  "heloc-canada": "13 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -195,8 +197,8 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = slug === "mortgage-renewal-canada" ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = slug === "mortgage-renewal-canada" ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
@@ -249,6 +251,21 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://www.osfi-bsif.gc.ca/en/news/backgrounder-minimum-qualifying-rate-mqr",
       "https://www.canada.ca/en/department-finance/news/2024/12/straight-switches-and-portfolio-insurance.html",
       "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html"
+    ];
+  }
+  if (slug === "heloc-canada") {
+    brief.seoTitle = "Home Equity Line of Credit (HELOC) in Canada: Eligibility, Costs, Risks and How It Works";
+    brief.metaDescription = "Learn how a HELOC works in Canada, including eligibility, the 65% and 80% borrowing limits, interest costs, repayment choices, tax rules and risks.";
+    brief.questions = ["How does a HELOC work in Canada?", "How much equity do I need for a HELOC?", "What is the 65% HELOC limit?", "Do I pay interest on unused HELOC room?", "Is HELOC interest tax deductible?"];
+    brief.outline = ["Understand revolving borrowing secured by home equity", "Check eligibility, equity and stress-test requirements", "Separate the 65% revolving limit from 80% total secured borrowing", "Compare variable interest, payments, fees and risks", "Assess alternatives such as a home equity loan, second mortgage or refinance", "Use tax records and a borrower checklist before applying"];
+    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/mortgage-renewal-canada", "/search/article/personal-loans-canada", "/search/article/debt-consolidation-canada", "/search/article/closing-costs-buying-house-canada"];
+    brief.sources = [
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",
+      "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages",
+      "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+      "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-consumer-knowledge-behaviour.html",
+      "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-trends-issues.html"
     ];
   }
   if (slug === "home-insulation-guide") {
