@@ -1965,6 +1965,180 @@ const expansionArticles: Record<string, Article> = {
       { title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" },
     ]
   },
+  "mortgage-renewal-canada": {
+    title: "Mortgage Renewal in Canada: A Complete Guide for Homeowners",
+    category: "MORTGAGES & HOME LOANS",
+    description: "Learn how mortgage renewal works in Canada, when to prepare, how to compare and negotiate offers, and when switching or refinancing may be worth considering.",
+    published: "December 1, 2026",
+    readTime: "13 min read",
+    introduction: "A mortgage renewal is a decision point, not just a form to sign. When a mortgage term ends, the rate, payment, flexibility and lender you choose can affect the next several years of homeownership. Preparing before maturity gives you time to understand the offer, test your budget and compare alternatives without turning a time-sensitive contract into a rushed choice.",
+    sections: [
+      {
+        heading: "What Is Mortgage Renewal in Canada?",
+        body: [
+          "Mortgage renewal happens when a mortgage term ends and there is still a balance owing. The borrower can pay that balance in full or enter a new term. Many Canadian mortgages have terms of a few months to five years or longer, while the amortization period—the planned time to repay the loan in full—is much longer. That is why a borrower will usually renew several times before the mortgage is paid off.",
+          "The remaining principal does not disappear at maturity. A renewal sets the next term's interest rate, term length, payment arrangement and contract features for the balance that remains. It is different from paying the mortgage in full, and it does not necessarily require borrowing more money. Review the maturity date and the current contract rather than assuming the lender's first offer is the only available option."
+        ],
+        internalLinks: [{ label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" }],
+        sourceLinks: [{ label: "FCAC: renewing your mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }],
+      },
+      {
+        heading: "When Should You Start Preparing for Mortgage Renewal?",
+        body: [
+          "There is no universal personal deadline for starting research. FCAC suggests shopping around a few months before the end of the term, rather than waiting for the renewal letter. Starting early gives you time to obtain competing quotes, ask about a different term or payment frequency, and understand whether a switch is practical. Your own lender may also have an early-renewal option, but read the proposed term carefully before accepting it.",
+          "The legal notice rule is different from a preparation timeline. If the mortgage is with a federally regulated financial institution, such as a bank, the lender must provide a renewal statement at least 21 days before the existing term ends. It must also give 21 days' notice if it will not renew. Provincial lenders and other mortgage providers may have different processes, so use the contract and the lender's written information as the primary record."
+        ],
+        sourceLinks: [
+          { label: "FCAC: renewal statement and shopping around", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" },
+          { label: "FCAC: mortgage disclosure rights with federally regulated institutions", url: "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/applying-for-mortgage.html" },
+        ],
+      },
+      {
+        heading: "How the Mortgage Renewal Process Works",
+        body: [
+          "Start by confirming the maturity date, outstanding balance, remaining amortization, current rate, payment frequency and prepayment privileges in the existing agreement. Then read the renewal statement or offer line by line. For a federally regulated lender, the statement identifies the balance at renewal, interest rate, payment frequency, term and applicable charges or fees; the offered rate cannot increase before the renewal date.",
+          "Next, compare the offer with alternatives that have the same balance, amortization, payment frequency and term where possible. Ask the current lender whether it can change the quoted rate or contract features. If you are considering another lender, apply early enough for that lender to review the file, order any required appraisal and arrange documents. Before accepting any option, confirm the final rate, payment, maturity date, prepayment rules, portability, registration type and every fee in writing. Exact steps vary by lender and product."
+        ],
+        checklist: { heading: "A practical renewal sequence", items: ["Check the mortgage maturity date and current balance.", "Read the current contract and renewal statement.", "Compare like-for-like terms and payments from more than one source.", "Ask the existing lender whether it can improve the offer or contract features.", "If switching, allow time for the new lender's approval and closing requirements.", "Review the final agreement before confirming the new term."] },
+        sourceLinks: [{ label: "FCAC: what a renewal statement includes", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }],
+      },
+      {
+        heading: "How to Negotiate Your Mortgage Renewal Rate",
+        body: [
+          "A posted rate, a renewal-letter rate and a negotiated rate can differ. Ask your lender whether the offer is its best rate for the selected term and product, and keep written competing offers available if you have them. A mortgage broker may be able to present options from participating lenders, but the borrower should still compare the proposed contract, approval conditions and total cost.",
+          "Rate is only one part of the decision. Compare fixed and variable choices, payment frequency, prepayment privileges, portability, the ability to transfer the mortgage if you move, and whether the mortgage is registered as a standard or collateral charge. Ask about lender, discharge, assignment, registration, appraisal and legal costs if you may switch. A lower rate can be outweighed by restrictive terms or transaction costs for a homeowner whose plans change.",
+          "Negotiation does not guarantee a lower rate or an approval. The lender can consider the term, mortgage type, credit history, income circumstances and the features requested. Use the discussion to understand the offer, not to rely on an informal promise."
+        ],
+        sourceLinks: [
+          { label: "FCAC: negotiating a renewal rate", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" },
+          { label: "FCAC: mortgage rates, terms and flexibility", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+        ],
+      },
+      {
+        heading: "Should You Renew With Your Existing Lender or Switch?",
+        body: "Renewing with the same lender, switching to another lender with the same debt, and refinancing are related but different choices. A switch can offer a different rate or contract, but the new lender must approve the application and may use different criteria. Refinancing normally changes the financing itself, such as increasing the loan or changing the amortization, and deserves a separate affordability and cost review.",
+        table: {
+          caption: "Renewal options to compare",
+          headers: ["Option", "What it generally means", "Questions to ask"],
+          rows: [
+            ["Renew with the current lender", "Enter a new term for the remaining balance with the existing lender.", "Is the rate negotiable? Which term, payment, prepayment and portability features apply?"],
+            ["Switch lenders at maturity", "Move a mortgage of the same amount to a new lender at renewal.", "Will the lender approve the application? Are there appraisal, legal, discharge, registration or other costs?"],
+            ["Refinance", "Replace or amend financing, often to change the balance, amortization or purpose of borrowing.", "How does the new debt, qualification process, total interest and any penalty compare with keeping the existing mortgage?"],
+          ],
+        },
+        sourceLinks: [{ label: "FCAC: switching mortgage lenders", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }],
+      },
+      {
+        heading: "Stress-Test and Qualification Considerations When Switching",
+        body: [
+          "Do not assume that a switch is automatic or that every borrower must be assessed in exactly the same way. Since November 21, 2024, OSFI has not required a prescribed minimum qualifying rate for an uninsured straight switch at renewal between federally regulated lenders when neither the loan amount nor amortization increases. Lenders must still use sound underwriting and can apply their own criteria and qualifying approach.",
+          "Federal mortgage-insurance rules also changed for eligible low-ratio straight switches, subject to conditions including the existing amortization schedule and limits on increasing the balance for transaction costs. A refinance, an equity takeout, a longer amortization, a different lender type or another change may fall outside these straight-switch conditions. Ask the proposed lender what qualification, income, credit and property review it requires for your specific transaction before relying on a switch."
+        ],
+        sourceLinks: [
+          { label: "OSFI: minimum qualifying rate for uninsured straight switches", url: "https://www.osfi-bsif.gc.ca/en/news/backgrounder-minimum-qualifying-rate-mqr" },
+          { label: "Department of Finance: straight switches and portfolio insurance", url: "https://www.canada.ca/en/department-finance/news/2024/12/straight-switches-and-portfolio-insurance.html" },
+        ],
+      },
+      {
+        heading: "Fixed-Rate vs Variable-Rate Mortgage at Renewal",
+        body: [
+          "With a fixed-rate mortgage, the interest rate stays the same for the term, which generally keeps scheduled payments stable for that term. With a variable-rate mortgage, the rate may rise or fall. Some variable mortgages have fixed payments, where the payment may not change immediately even though the portion going to interest does; others have adjustable payments that change when the rate changes.",
+          "A fixed term can make budgeting more predictable, while a variable term can expose the borrower to rate changes. Neither is automatically right for every homeowner. Compare the contract's rate mechanism, payment behaviour, conversion options, prepayment rules and your ability to absorb a payment or amortization change. This guide does not predict Bank of Canada decisions or future mortgage rates."
+        ],
+        sourceLinks: [{ label: "FCAC: fixed and variable mortgage interest", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" }],
+      },
+      {
+        heading: "Mortgage Renewal vs Refinancing",
+        body: [
+          "A straightforward renewal continues the remaining balance at the end of a term. Refinancing is a broader change to the financing arrangement and may be used to borrow additional funds, alter the amortization or consolidate debt. It can change the payment today, the total interest over time and the homeowner's equity position.",
+          "Extending an amortization can reduce the scheduled payment, but it usually increases total interest because the balance is repaid over a longer period. Consolidating higher-interest debt into a mortgage may change the interest rate and payment structure, but it also secures more debt against the home and can lengthen repayment. Compare the complete repayment plan and costs before using mortgage refinancing for another purpose."
+        ],
+        internalLinks: [
+          { label: "Personal Loans in Canada", href: "/search/article/personal-loans-canada" },
+          { label: "Debt Consolidation in Canada", href: "/search/article/debt-consolidation-canada" },
+        ],
+        sourceLinks: [
+          { label: "FCAC: mortgage terms and amortization", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+          { label: "FCAC: debt consolidation options and risks", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" },
+        ],
+      },
+      {
+        heading: "What Happens If You Do Not Renew Your Mortgage?",
+        body: [
+          "Contact the lender before maturity if you have not decided what to do. At the end of the term, the balance must be paid or the mortgage must be renewed under an agreement. Some lenders may describe automatic renewal in their renewal statement, but borrowers should never assume that an unreturned notice has no effect or that every lender will renew into the same product or rate.",
+          "A federally regulated lender must give at least 21 days' notice if it does not intend to renew. If affordability is becoming difficult, speak with the lender early and review the contract. Missing regular payments or otherwise failing to meet mortgage terms can create a separate default issue; a renewal decision is not a reason to ignore an existing payment obligation."
+        ],
+        sourceLinks: [
+          { label: "FCAC: renewal notices and automatic renewal", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" },
+          { label: "FCAC: mortgage payment difficulties", url: "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html" },
+        ],
+      },
+      {
+        heading: "Mortgage Renewal Costs and Potential Penalties",
+        body: [
+          "Reaching maturity is not the same as breaking a mortgage early. A borrower who waits until the term ends may avoid an early-break penalty, although switching can still involve setup, discharge, registration, transfer or assignment, appraisal, legal, title-related or administration costs. The property, lender, province and how the mortgage is registered can affect which costs apply.",
+          "Breaking a closed mortgage before maturity normally involves a prepayment penalty and can also involve other charges. FCAC notes that a penalty can cost thousands of dollars. Ask the lender to calculate the amount under the existing contract and compare it with the full benefit of any alternative; do not rely on a rate difference alone. A collateral-charge mortgage can add steps and fees when moving to another lender."
+        ],
+        internalLinks: [{ label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" }],
+        sourceLinks: [
+          { label: "FCAC: costs of breaking a mortgage contract", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html" },
+          { label: "FCAC: switching costs and collateral charges", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" },
+        ],
+      },
+      {
+        heading: "Example — Comparing Two Mortgage Renewal Offers",
+        body: [
+          "This is an illustration, not a live rate quote or a recommendation. Assume a $350,000 remaining balance, 20 years left on the amortization, monthly payments and two five-year fixed-rate offers. Offer A has a 4.50% nominal annual rate and Offer B has a 4.25% nominal annual rate. The calculation converts each nominal fixed rate using semi-annual compounding, then calculates 240 monthly payments. Actual lender calculations, payment timing and contract terms may differ.",
+          "Under those assumptions, Offer A's monthly payment is about $2,206.42 and Offer B's is about $2,160.39, a difference of about $46.03 per month. Across 60 scheduled monthly payments, the payment difference is about $2,761.80, but that is not a complete comparison of five-year interest or total cost. A lender's fees, prepayment terms, portability, payment features and the balance remaining at the end of the term can change the better choice."
+        ],
+        table: {
+          caption: "Illustrative monthly-payment comparison only",
+          headers: ["Assumption or result", "Offer A", "Offer B"],
+          rows: [
+            ["Remaining balance", "$350,000", "$350,000"],
+            ["Remaining amortization", "20 years (240 months)", "20 years (240 months)"],
+            ["Illustrative five-year fixed rate", "4.50%", "4.25%"],
+            ["Approximate monthly payment", "$2,206.42", "$2,160.39"],
+            ["Approximate monthly difference", "$46.03 higher", "Reference offer"],
+          ],
+        },
+        sourceLinks: [{ label: "FCAC mortgage calculator and renewal guidance", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }],
+      },
+      {
+        heading: "Mortgage Renewal Checklist for Canadian Homeowners",
+        body: "Use this list to prepare for a conversation with a lender or mortgage professional. It supports a comparison; it does not replace the mortgage contract or personalized legal or financial advice.",
+        checklist: { heading: "Before you accept a renewal", items: ["Confirm the mortgage maturity date and outstanding balance.", "Record the remaining amortization, current rate, payment and payment frequency.", "Read the renewal offer, including the term, rate, charges and prepayment privileges.", "Compare alternative offers on equivalent balances, terms and amortization where possible.", "Consider fixed and variable options alongside payment stability and rate-change risk.", "Test the proposed payment against your household budget and future plans.", "Ask about portability, standard versus collateral registration and early-break terms.", "Identify appraisal, legal, discharge, registration, transfer, assignment and administration costs if switching.", "Confirm whether the proposed transaction is a renewal, straight switch or refinance and what qualification is required.", "Review the final agreement before confirming the new term."] },
+      },
+      {
+        heading: "Conclusion",
+        body: "Mortgage renewal is a chance to revisit the rate, contract and repayment plan for the balance that remains. Start early enough to compare equivalent offers, understand switching costs and check the final agreement. A clear view of payment affordability, flexibility and total borrowing costs makes it easier to choose a term that fits your circumstances without assuming approval, savings or future rate movements."
+      }
+    ],
+    faqs: [
+      { question: "How early should I renew my mortgage in Canada?", answer: "FCAC suggests shopping around a few months before the end of the term. That is a planning recommendation, not a universal legal deadline. A federally regulated lender must provide a renewal statement at least 21 days before the existing term ends, but starting earlier gives you more time to compare options." },
+      { question: "Can I negotiate my mortgage renewal rate?", answer: "You can ask your current lender whether it can improve the renewal offer and compare written offers from other lenders or a mortgage broker. A discounted or negotiated rate may be available, but it is not guaranteed. Compare the whole contract, including term, prepayment privileges, portability and fees." },
+      { question: "Can I switch lenders when my mortgage is up for renewal?", answer: "Often, yes. A new lender must approve the application and may use different criteria from the current lender. Ask about appraisal, legal, discharge, registration, transfer or administration costs, and allow enough time to complete the new lender's process before maturity." },
+      { question: "Do I need to pass the mortgage stress test when switching lenders?", answer: "It depends on the transaction and lender. OSFI no longer requires a prescribed minimum qualifying rate for an uninsured straight switch at renewal between federally regulated lenders when the loan amount and amortization do not increase. Lenders still apply their own underwriting, and a refinance or other change may require a different qualification assessment." },
+      { question: "What happens if I do not renew my mortgage on time?", answer: "Contact the lender before maturity. At the end of the term, you need to pay the remaining balance or renew under an agreement. Some lenders may describe automatic renewal in the renewal statement, but do not assume this applies to your mortgage or that the terms are suitable. A federally regulated lender must give notice if it does not intend to renew." },
+      { question: "Is mortgage renewal the same as refinancing?", answer: "No. A renewal usually starts a new term for the remaining balance at maturity. Refinancing changes the financing arrangement, such as increasing the loan, changing the amortization or consolidating debt. Refinancing can involve different qualification requirements, costs and long-term borrowing consequences." },
+    ],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Renewing your mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" },
+      { name: "Financial Consumer Agency of Canada — Choosing a mortgage that is right for you", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+      { name: "Financial Consumer Agency of Canada — Breaking your mortgage contract", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html" },
+      { name: "Financial Consumer Agency of Canada — Getting a mortgage: know your rights", url: "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/applying-for-mortgage.html" },
+      { name: "Financial Consumer Agency of Canada — Paying your mortgage when experiencing financial difficulties", url: "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html" },
+      { name: "Office of the Superintendent of Financial Institutions — Minimum Qualifying Rate backgrounder", url: "https://www.osfi-bsif.gc.ca/en/news/backgrounder-minimum-qualifying-rate-mqr" },
+      { name: "Department of Finance Canada — Straight switches and portfolio insurance", url: "https://www.canada.ca/en/department-finance/news/2024/12/straight-switches-and-portfolio-insurance.html" },
+      { name: "Financial Consumer Agency of Canada — Debt consolidation", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html" },
+    ],
+    related: [
+      { title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" },
+      { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" },
+      { title: "Closing Costs When Buying a House in Canada: A Complete Guide", slug: "closing-costs-buying-house-canada" },
+      { title: "Debt Consolidation in Canada: Options, Costs and Risks", slug: "debt-consolidation-canada" },
+    ]
+  },
 };
 
 export function generateStaticParams() {

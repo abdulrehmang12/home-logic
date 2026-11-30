@@ -157,6 +157,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["bathroom-renovation-planning-canada", "Bathroom Renovation Planning in Canada", "home-renovation", "Plan a Canadian bathroom renovation around moisture control, project scope, local requirements and comparable contractor quotes.", ["bathroom renovation Canada", "bathroom renovation planning", "bathroom renovation contractor questions"]],
   ["debt-consolidation-canada", "Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "Compare Canadian debt consolidation options, total costs, secured borrowing risks and next steps if a new loan is not suitable.", ["debt consolidation Canada", "debt consolidation options", "debt consolidation costs and risks"]],
   ["closing-costs-buying-house-canada", "Closing Costs When Buying a House in Canada: A Complete Guide", "property", "Estimate the cash needed to complete a Canadian home purchase, including regional transfer taxes, legal costs, adjustments and new-home tax rebates.", ["closing costs when buying a house in Canada", "closing costs Canada", "first-time home buyer closing costs Canada", "land transfer tax Canada", "closing costs Ontario"]],
+  ["mortgage-renewal-canada", "Mortgage Renewal in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Prepare for mortgage renewal in Canada by comparing offers, negotiating terms, understanding switches and reviewing costs before maturity.", ["mortgage renewal Canada", "when to renew mortgage in Canada", "mortgage renewal process Canada", "switch mortgage lenders at renewal Canada", "mortgage renewal vs refinancing"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -175,6 +176,7 @@ const publishedReadTimes: Record<string, string> = {
   "bathroom-renovation-planning-canada": "6 min read",
   "debt-consolidation-canada": "6 min read",
   "closing-costs-buying-house-canada": "12 min read",
+  "mortgage-renewal-canada": "13 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -193,8 +195,8 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = slug === "mortgage-renewal-canada" ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = slug === "mortgage-renewal-canada" ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
@@ -230,6 +232,23 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/how-apply/home-purchased-from-builder.html",
       "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html",
       "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html"
+    ];
+  }
+  if (slug === "mortgage-renewal-canada") {
+    brief.seoTitle = "Mortgage Renewal in Canada: When to Start, How to Negotiate and What Homeowners Should Know";
+    brief.metaDescription = "Learn when to renew your mortgage in Canada, how to negotiate your rate, compare lenders, understand renewal costs and choose mortgage terms.";
+    brief.questions = ["When should I start preparing for mortgage renewal?", "What must a federally regulated lender disclose before renewal?", "How do I compare a renewal with a lender switch?", "When might a switch need new qualification?", "How is renewal different from refinancing?"];
+    brief.outline = ["Understand mortgage term, amortization and maturity", "Start comparing before the renewal statement arrives", "Review, negotiate and confirm a renewal offer", "Compare a renewal, lender switch and refinance", "Assess fixed and variable options, costs and qualification", "Use a practical renewal checklist before signing"];
+    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/closing-costs-buying-house-canada", "/search/article/personal-loans-canada", "/search/article/debt-consolidation-canada", "/search/article/first-time-home-buyer-guide-canada"];
+    brief.sources = [
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/applying-for-mortgage.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html",
+      "https://www.osfi-bsif.gc.ca/en/news/backgrounder-minimum-qualifying-rate-mqr",
+      "https://www.canada.ca/en/department-finance/news/2024/12/straight-switches-and-portfolio-insurance.html",
+      "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html"
     ];
   }
   if (slug === "home-insulation-guide") {
