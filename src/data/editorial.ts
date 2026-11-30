@@ -156,6 +156,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["home-maintenance-checklist-canada", "Home Maintenance Checklist for Canadian Homeowners", "property", "Build a property-specific maintenance plan, spot changes early and organize safe next steps for a Canadian home.", ["home maintenance Canada", "home maintenance checklist", "Canadian home maintenance plan"]],
   ["bathroom-renovation-planning-canada", "Bathroom Renovation Planning in Canada", "home-renovation", "Plan a Canadian bathroom renovation around moisture control, project scope, local requirements and comparable contractor quotes.", ["bathroom renovation Canada", "bathroom renovation planning", "bathroom renovation contractor questions"]],
   ["debt-consolidation-canada", "Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "Compare Canadian debt consolidation options, total costs, secured borrowing risks and next steps if a new loan is not suitable.", ["debt consolidation Canada", "debt consolidation options", "debt consolidation costs and risks"]],
+  ["closing-costs-buying-house-canada", "Closing Costs When Buying a House in Canada: A Complete Guide", "property", "Estimate the cash needed to complete a Canadian home purchase, including regional transfer taxes, legal costs, adjustments and new-home tax rebates.", ["closing costs when buying a house in Canada", "closing costs Canada", "first-time home buyer closing costs Canada", "land transfer tax Canada", "closing costs Ontario"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -173,6 +174,7 @@ const publishedReadTimes: Record<string, string> = {
   "home-maintenance-checklist-canada": "6 min read",
   "bathroom-renovation-planning-canada": "6 min read",
   "debt-consolidation-canada": "6 min read",
+  "closing-costs-buying-house-canada": "12 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -191,9 +193,45 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
+  if (slug === "closing-costs-buying-house-canada") {
+    brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
+    brief.metaDescription = "Plan Canadian home-buying closing costs, from provincial transfer taxes and legal fees to tax adjustments, new-home GST/HST and buyer rebates.";
+    brief.questions = ["How much money do I need for closing costs in Canada?", "Are closing costs included in a down payment?", "Which transfer taxes apply in each province?", "Can first-time homebuyer rebates reduce closing costs?", "When must a buyer provide closing funds?"];
+    brief.outline = ["Define cash-to-close and budget with a property-specific estimate", "Compare provincial and municipal transfer taxes", "Plan legal, inspection, appraisal and title costs", "Understand tax adjustments and new-home GST/HST", "Check first-time buyer rebates and funding programs", "Prepare for closing day with a buyer checklist"];
+    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/home-inspection-guide-canada", "/search/article/first-time-home-buyer-guide-canada", "/search/article/home-insurance-canada"];
+    brief.sources = [
+      "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html",
+      "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying",
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost",
+      "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
+      "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+      "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
+      "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01",
+      "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers",
+      "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/newly-built-home-exemption",
+      "https://www.bcbudget.gov.bc.ca/2026/pdf/2026_Budget_and_Fiscal_Plan.pdf",
+      "https://www.alberta.ca/register-land-title-document-plan",
+      "https://www.gov.mb.ca/finance/other/landtransfertax.html",
+      "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres",
+      "https://www.saskregistries.ca/Fees/LandTitlesFees",
+      "https://www.novascotia.ca/municipal-deed-transfer-and-property-tax",
+      "https://laws.gnb.ca/en/document/cs/r-2.1",
+      "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction",
+      "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption",
+      "https://www.gov.nl.ca/dgsnl/files/forms-files-fees-deed.pdf",
+      "https://yukon.ca/en/find-out-land-titles-fees",
+      "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf",
+      "https://www.nunavutlegislation.ca/in/file-download/download/public/376",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-10/first-time-home-buyers-gst-hst-rebate.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/how-apply/home-purchased-from-builder.html",
+      "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html"
+    ];
+  }
   if (slug === "home-insulation-guide") {
     brief.metaDescription = "Compare insulation materials and R-values, understand attic, wall and basement considerations, and plan an upgrade suited to a Canadian home's climate and construction.";
     brief.internalLinks = ["/search/article/home-heating-guide", "/search/article/window-roof-replacement", "/search/article/home-maintenance-checklist-canada", "/search/article/home-inspection-guide-canada", "/category/heating-cooling"];

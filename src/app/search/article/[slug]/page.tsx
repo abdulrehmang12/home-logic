@@ -1728,6 +1728,243 @@ const expansionArticles: Record<string, Article> = {
       { title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" },
     ]
   },
+  "closing-costs-buying-house-canada": {
+    title: "Closing Costs When Buying a House in Canada: A Complete Guide",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "Plan for the money a Canadian home purchase needs beyond the down payment, including regional transfer taxes, legal work, adjustments and new-home GST/HST rules.",
+    published: "November 30, 2026",
+    readTime: "12 min read",
+    introduction: "The purchase price and down payment are only part of the cash a buyer may need. Before completion, buyers may also pay legal and registration charges, transfer taxes, inspections, lender costs and adjustments for expenses already paid by the seller. The Financial Consumer Agency of Canada suggests budgeting about 1.5% to 4% of the purchase price for upfront costs. Treat that as an early planning range, not a fixed fee: actual costs depend on location, property, financing, contract terms and rebate eligibility.",
+    sections: [
+      {
+        heading: "What Are Closing Costs When Buying a House in Canada?",
+        body: [
+          "Closing costs are one-time expenses of transferring and financing a property. They may include transfer tax, legal work, registration, inspection, appraisal, title insurance, tax adjustments and GST/HST on some new homes. Which costs apply depends on the deal and lender.",
+          "Keep the down payment (part of the purchase price), deposit (usually credited toward that price), closing costs and move-in expenses separate. Moving, utility setup, furniture and early maintenance are additional costs. Your agreement and closing statement govern the amounts due."
+        ],
+        sourceLinks: [{ label: "FCAC: upfront home-buying costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }],
+      },
+      {
+        heading: "How Much Should You Budget for Closing Costs in Canada?",
+        body: [
+          "Use FCAC's 1.5%–4% range as an early reserve, not a guaranteed total. Transfer-tax locations, new-home GST/HST, condominium documents, rural title searches and lender requirements can change the bill.",
+          "For a property-specific estimate, ask your lawyer or notary for an itemized closing statement, your lender about appraisal and registration charges, and service providers for written quotes. Confirm transfer tax with the relevant authority and update adjustments near closing."
+        ],
+        internalLinks: [
+          { label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" },
+        ],
+      },
+      {
+        heading: "Land Transfer Taxes and Property Transfer Taxes Across Canada",
+        body: [
+          "There is no single Canadian transfer-tax rate. Provinces use different taxes and registration systems, and some municipalities add another tax. Treat this table as a map, not a tax quote; confirm the current amount and eligibility with the authority for the property's location.",
+          "Ontario's brackets are marginal: each rate applies only to the portion within its band. On a $600,000 purchase outside Toronto, provincial LTT is $8,475 before any eligible refund."
+        ],
+        table: {
+          caption: "How property transfer charges differ by jurisdiction",
+          headers: ["Jurisdiction", "What a buyer should check"],
+          rows: [
+            ["Ontario", "Marginal LTT: 0.5% on the first $55,000; 1% to $250,000; 1.5% to $400,000; 2% to $2 million; and 2.5% above $2 million for certain one- or two-residence properties. Eligible first-time buyers may receive up to $4,000 back, subject to conditions."],
+            ["Toronto, Ontario", "Toronto MLTT is additional to Ontario LTT. From April 1, 2026, for properties with one or two single-family residences, marginal rates are 0.5% to $55,000, 1% to $250,000, 1.5% to $400,000, 2% to $2 million, 2.5% to $3 million, then 4.40% ($3–4 million), 5.45% ($4–5 million), 6.50% ($5–10 million), 7.55% ($10–20 million) and 8.60% above $20 million. Other property types retain a 2% rate above $400,000. Check the City schedule for the exact property classification and any rebate."],
+            ["British Columbia", "General PTT: 1% on the first $200,000, 2% on the portion from $200,000 to $2 million and 3% above $2 million, plus 2% on residential value above $3 million. Qualifying first-time buyers may exempt the first $500,000 on homes up to $835,000, phasing out by $860,000. A qualifying newly built principal residence may be exempt up to $1.1 million, with partial relief to $1.15 million; a one-year occupancy condition applies."],
+            ["Alberta", "A Land Titles Registration Levy, not a conventional provincial transfer tax: $5 per $5,000 of property value on transfers and mortgage value on mortgage registrations, plus document fees."],
+            ["Manitoba", "Land transfer tax is based on fair market value, plus title registration. Marginal rates start at 0% on the first $30,000 and reach 2% above $200,000."],
+            ["Quebec", "Municipal transfer duties (welcome tax) use the highest of consideration, deed price or assessed market value. Brackets are indexed; municipalities can set higher rates above $500,000 and Montréal has separate authority."],
+            ["Saskatchewan", "Title-transfer registration is value-based (the 2026 schedule lists 0.4% above minimum-value bands); mortgage and other registration fees are separate."],
+            ["Nova Scotia", "A Municipal Deed Transfer Tax may apply at a municipality-set rate on sale price when the deed is registered."],
+            ["New Brunswick", "Real Property Transfer Tax is 1% of the greater of consideration or assessed value, plus registration."],
+            ["Prince Edward Island", "Real Property Transfer Tax is 1% of the greater of purchase price or assessment; eligible first-time buyers may qualify for an exemption."],
+            ["Newfoundland and Labrador", "The Registry of Deeds charges conveyance and mortgage registration fees based on value; check its current schedule."],
+            ["Yukon, Northwest Territories and Nunavut", "Land-title registration fees follow separate territorial schedules; check the current fee for the transaction."],
+          ],
+        },
+        sourceLinks: [
+          { label: "Ontario: calculate Land Transfer Tax", url: "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax" },
+          { label: "Ontario: first-time homebuyer refund conditions", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" },
+          { label: "City of Toronto: 2026 MLTT rates and fees", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/" },
+          { label: "British Columbia: current Property Transfer Tax Act rates", url: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01" },
+          { label: "British Columbia: first-time buyer exemption", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers" },
+          { label: "British Columbia: newly built home exemption", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/newly-built-home-exemption" },
+          { label: "British Columbia Budget 2026: current exemption thresholds", url: "https://www.bcbudget.gov.bc.ca/2026/pdf/2026_Budget_and_Fiscal_Plan.pdf" },
+          { label: "Alberta: Land Titles Registration Levy and fees", url: "https://www.alberta.ca/register-land-title-document-plan" },
+          { label: "Manitoba: Land Transfer Tax", url: "https://www.gov.mb.ca/finance/other/landtransfertax.html" },
+          { label: "Québec: municipal property transfer duties", url: "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres" },
+          { label: "Saskatchewan: current Land Titles fees", url: "https://www.saskregistries.ca/Fees/LandTitlesFees" },
+          { label: "Nova Scotia: municipal deed transfer tax", url: "https://www.novascotia.ca/municipal-deed-transfer-and-property-tax" },
+          { label: "New Brunswick: Real Property Transfer Tax Act", url: "https://laws.gnb.ca/en/document/cs/r-2.1" },
+          { label: "Prince Edward Island: Real Property Transfer Tax", url: "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction" },
+          { label: "Prince Edward Island: first-time buyer exemption", url: "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption" },
+          { label: "Newfoundland and Labrador: Registry of Deeds prescribed fee schedule", url: "https://www.gov.nl.ca/dgsnl/files/forms-files-fees-deed.pdf" },
+          { label: "Yukon: Land Titles fees", url: "https://yukon.ca/en/find-out-land-titles-fees" },
+          { label: "Northwest Territories: Land Titles fee schedule", url: "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf" },
+          { label: "Nunavut: Land Titles Tariff of Fees Regulations", url: "https://www.nunavutlegislation.ca/in/file-download/download/public/376" },
+        ],
+      },
+      {
+        heading: "Legal Fees and Disbursements",
+        body: [
+          "A lawyer or, in Quebec, a notary commonly handles title searches, transfer documents, mortgage registration, trust funds and the closing statement. The professional coordinates the legal transfer and lender requirements; exact roles vary by jurisdiction.",
+          "A quote may separate the professional fee from disbursements paid to others for searches, registrations and certificates. Ask what is included, whether it covers purchase and mortgage work, and which amounts can change. There is no universal legal fee."
+        ],
+        sourceLinks: [{ label: "CMHC: homebuying team and closing process", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" }],
+      },
+      {
+        heading: "Home Inspection, Appraisal and Title Insurance",
+        body: [
+          "CMHC recommends a professional inspection, which can identify visible concerns and needed follow-up but cannot guarantee against hidden defects or future repairs. Not every transaction has the same inspection requirement; check offer and lender terms. Confirm the inspector's scope and exclusions, and ask whether findings need specialist review. A lender may also request an appraisal and require the buyer to pay.",
+          "Title insurance may protect a lender, an owner, or both against specified title-related losses. Policies differ and have exclusions and limits; it is not a substitute for an inspection, survey or legal advice."
+        ],
+        internalLinks: [{ label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" }],
+        sourceLinks: [
+          { label: "CMHC: inspection and appraisal in the homebuying process", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
+          { label: "FCAC: title insurance and mortgage costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+        ],
+      },
+      {
+        heading: "Property Tax and Utility Adjustments",
+        body: [
+          "The statement of adjustments allocates shared expenses by closing date. If the seller prepaid property tax for a period after closing, the buyer may reimburse that share; other adjustments can include utilities, fuel or condo fees. The lawyer calculates them from records, local practice and the agreement.",
+          "Illustration only: if the seller prepaid an annual $3,650 tax bill and 100 days remain at an assumed $10 per day, the buyer's adjustment would be $1,000. This is arithmetic, not a tax estimate; review the actual statement with your closing professional."
+        ],
+        sourceLinks: [{ label: "FCAC: examples of upfront costs and tax adjustments", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }],
+      },
+      {
+        heading: "GST/HST When Buying a New Home in Canada",
+        body: [
+          "GST/HST may apply to a new or substantially renovated home. A typical resale sold by an individual who is not a builder is generally exempt if the seller has not claimed input tax credits on building or renovation costs, though exceptions exist. Check the agreement: builder pricing may include tax and may treat a rebate as a credit or later claim.",
+          "The federal First-Time Home Buyers' GST/HST Rebate covers qualifying new or substantially renovated single-unit homes (including a duplex) and condo units for use as a primary residence, with the claimant generally the first occupant after construction or renovation. For a builder purchase, the agreement generally must be signed after March 19, 2025 and before 2031; construction must begin before 2031, be substantially complete before 2036, and ownership transfer before 2036. The buyer must generally be at least 18, a citizen or permanent resident, and meet the first-time test on the applicable date. For a builder purchase, that date is the ownership transfer: the buyer must not have lived, during that calendar year or the previous four calendar years, in a home they or their spouse/common-law partner owned as a primary residence in Canada or elsewhere. Other detailed rules apply.",
+          "For an eligible home up to $1 million, the federal rebate framework can return federal GST/HST paid up to $50,000; it phases down from $1 million to $1.5 million and is unavailable at or above $1.5 million. The calculation accounts for any ordinary new-housing rebate. A builder may credit it and file, or the buyer may need to apply to CRA, generally within two years of transfer. Do not count an unconfirmed rebate as closing-day cash.",
+          "Ontario's provincial 8% HST relief is separate from the federal rebate and is not limited to first-time buyers. For qualifying new or substantially renovated homes used as the buyer's or a relation's primary residence, the temporary Enhanced New Housing Rebate, together with the ordinary Ontario new-housing rebate, provides full eligible provincial HST relief up to $1 million (maximum $80,000), a flat $80,000 from above $1 million through $1.5 million, and partial relief above $1.5 million but below $1.85 million. The enhanced rebate is unavailable at $1.85 million or more. For builder purchases, the agreement generally must be entered into from April 1, 2026 through March 31, 2027; owner-built timing differs. Conditions apply, so verify them before relying on the rebate.",
+          "CRA's current notice also describes the Ontario New Home Affordability Payment (ONHAP), a separate payment administered by Ontario. An individual eligible for the enhanced rebate may also qualify for up to $50,000; the payment is reduced by the federal part of any applicable new-housing or first-time buyer rebate and may be credited by a builder or issued separately. Confirm eligibility and payment timing before including it in a cash-to-close estimate."
+        ],
+        sourceLinks: [
+          { label: "CRA: First-Time Home Buyers' GST/HST Rebate rules and limits", url: "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-10/first-time-home-buyers-gst-hst-rebate.html" },
+          { label: "CRA: applying for the rebate on a builder-purchased home", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/how-apply/home-purchased-from-builder.html" },
+          { label: "CRA: ordinary GST/HST new housing rebate", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html" },
+          { label: "CRA: Ontario Enhanced New Housing Rebate", url: "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html" },
+        ],
+      },
+      {
+        heading: "First-Time Homebuyer Rebates and Savings Programs",
+        body: [
+          "There is no single first-time buyer rebate. Ontario's provincial LTT refund is up to $4,000; Toronto has a separate municipal tax and rebate. BC's first-time PTT exemption has its own residence, ownership, value and occupancy tests. Verify requirements for every buyer on title before including relief in your budget.",
+          "The federal GST/HST rebate applies only to qualifying new homes, not ordinary resales. The FHSA and Home Buyers' Plan are separate savings or withdrawal programs, not closing-tax rebates. Check current rules before relying on any program."
+        ],
+        internalLinks: [{ label: "First-Time Home Buyer Guide in Canada", href: "/search/article/first-time-home-buyer-guide-canada" }],
+        sourceLinks: [
+          { label: "CRA: first-time buyer rebate eligibility", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/who-can-apply.html" },
+          { label: "Ontario: refund for first-time homebuyers", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" },
+          { label: "British Columbia: first-time buyer PTT exemption", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers/current-amount" },
+        ],
+      },
+      {
+        heading: "Other Expenses to Prepare for Before Moving In",
+        body: [
+          "Keep move-in costs separate from legal closing costs. Arrange home insurance by the date required by your lender and agreement. Plan for movers, storage, utility setup, essentials and immediate maintenance based on the actual property.",
+          "Condo or strata buyers should review status or estoppel documents, prepaid fees, move bookings and closing adjustments. Ask the corporation or manager about deadlines, deposits and special assessments; these are property-specific, not universal charges."
+        ],
+        internalLinks: [{ label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" }],
+        sourceLinks: [{ label: "CMHC: condominium buyer's guide", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium" }],
+      },
+      {
+        heading: "Example — Calculating Closing Costs on a Canadian Home Purchase",
+        body: [
+          "For a hypothetical $600,000 resale outside Toronto, Ontario provincial LTT is $8,475: $275 + $1,950 + $2,250 + $4,000 across the marginal brackets. An eligible first-time buyer may receive up to $4,000 back, leaving $4,475 if the full refund is confirmed. The assumed $60,000 down payment is separate.",
+          "Other figures below are hypothetical worksheet inputs, not quotes, market averages or recommended prices. Replace them with written estimates. This assumes no GST/HST, Toronto MLTT, condo charge or unusual title cost. If this $60,000 down payment is financed with an eligible high-ratio mortgage, mortgage loan insurance will typically apply. Its premium may be paid upfront or added to the mortgage, but Ontario sales tax on the premium is due separately and cannot be added to the loan. The subtotal excludes any premium and tax; ask the lender for a property-specific estimate."
+        ],
+        table: {
+          caption: "Illustrative worksheet for a $600,000 Ontario resale outside Toronto",
+          headers: ["Item", "Before an eligible LTT refund", "If the full $4,000 refund is confirmed"],
+          rows: [
+            ["Ontario provincial LTT", "$8,475", "$4,475 net after assumed maximum refund"],
+            ["Lawyer and disbursement placeholder", "$1,800", "$1,800"],
+            ["Inspection placeholder", "$650", "$650"],
+            ["Appraisal placeholder", "$450", "$450"],
+            ["Title insurance placeholder", "$300", "$300"],
+            ["Property-tax adjustment illustration", "$1,000", "$1,000"],
+            ["Utility adjustment placeholder", "$250", "$250"],
+            ["Illustrative closing-cost subtotal", "$12,925", "$8,925"],
+            ["Down payment (separate from closing costs)", "$60,000", "$60,000"],
+          ],
+        },
+        sourceLinks: [
+          { label: "Ontario: current LTT marginal rates", url: "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax" },
+          { label: "Ontario: first-time homebuyer refund maximum and conditions", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" },
+          { label: "FCAC: mortgage loan insurance and provincial tax on its premium", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html" },
+          { label: "CMHC: mortgage loan insurance costs and premium payment options", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost" },
+        ],
+      },
+      {
+        heading: "When Do You Pay Closing Costs?",
+        body: [
+          "An inspection or lender-ordered appraisal may be paid before closing. The deposit follows the accepted agreement and is usually credited toward the purchase price. Before completion, your lawyer or notary requests the remaining funds in trust; ask for an updated statement and verified payment instructions.",
+          "Your closing professional confirms when funds transfer, documents register and keys can be released. Confirm whether a rebate is credited at closing or claimed later, and keep enough cash until any credit is documented."
+        ],
+        sourceLinks: [{ label: "CMHC: deposits, purchase agreements and closing", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" }],
+      },
+      {
+        heading: "Closing Costs Checklist for Canadian Homebuyers",
+        body: "Use this list to request an itemized estimate. Confirm before marking an item not applicable.",
+        checklist: {
+          heading: "Before the closing statement is final",
+          items: [
+            "Confirm provincial and municipal land, property or deed transfer taxes, including any eligible rebate or exemption.",
+            "Get the lawyer or notary's professional fee, disbursements, title searches and registration amounts in writing.",
+            "Confirm the inspection scope and fee; note any specialist follow-up the report recommends.",
+            "Ask whether the lender requires an appraisal and who pays for it.",
+            "Ask whether mortgage loan insurance applies, whether the premium is paid upfront or added to the mortgage, and whether provincial tax on the premium is due at closing.",
+            "Review lender and owner title-insurance coverage, premium, limits and exclusions.",
+            "Check property-tax, utility, fuel, condominium and other adjustments on the statement.",
+            "Confirm whether GST/HST applies to a new or substantially renovated home and how the agreement treats rebates.",
+            "Arrange home insurance by the required effective date and keep the policy evidence available.",
+            "Budget separately for moving, storage, utility setup, immediate maintenance and household essentials.",
+            "Ask about property-specific charges such as condominium move bookings, deposits, status documents or special assessments."
+          ]
+        }
+      }
+    ],
+    faqs: [
+      { question: "How much money do I need for closing costs in Canada?", answer: "FCAC suggests budgeting about 1.5% to 4% of the home's purchase price for upfront costs. Use that only as a starting reserve: transfer taxes, legal work, services, adjustments and rebates vary by location and transaction. Ask your lawyer or notary, lender and service providers for property-specific figures." },
+      { question: "Are closing costs included in the down payment?", answer: "No. The down payment is part of the purchase price; closing costs are separate transaction expenses. A deposit paid under the purchase agreement is generally credited toward the purchase funds, while legal, tax and other closing charges are itemized separately." },
+      { question: "Do first-time homebuyers pay closing costs in Canada?", answer: "They may. Some buyers qualify for a provincial, municipal or federal rebate or exemption, but the programs have different eligibility rules and may cover only one tax or a qualifying new home. Do not assume a first-time buyer is exempt from all closing costs." },
+      { question: "Do you pay GST when buying a resale house in Canada?", answer: "A typical resale sold by an individual who is not a builder is generally exempt from GST/HST when the seller has not claimed input tax credits on costs to build or substantially renovate it. Special circumstances can make a sale taxable, so have the agreement reviewed if the tax treatment is unclear." },
+      { question: "Can closing costs be added to a mortgage?", answer: "Do not assume so. A lender must agree to the financing structure and may not permit transaction costs to be added to the mortgage. Ask the lender before making an offer, and do not rely on a rebate or borrowed amount until its timing and terms are confirmed in writing." },
+      { question: "When do buyers have to pay closing costs?", answer: "Some services, such as an inspection or appraisal, may be paid before closing. The buyer usually sends the remaining funds requested by the lawyer or notary before completion so the transfer can be registered. The deposit follows the purchase agreement's deadline and is generally credited toward the purchase price." },
+    ],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Buying a home and upfront costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" },
+      { name: "Canada Mortgage and Housing Corporation — Homebuying Step by Step", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
+      { name: "Financial Consumer Agency of Canada — Mortgage loan insurance and down-payment costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html" },
+      { name: "Canada Mortgage and Housing Corporation — Mortgage loan insurance premium costs", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost" },
+      { name: "Financial Consumer Agency of Canada — Choosing a mortgage and title insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+      { name: "Ontario Ministry of Finance — Calculating Land Transfer Tax", url: "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax" },
+      { name: "Ontario Ministry of Finance — First-time homebuyer refund", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" },
+      { name: "City of Toronto — 2026 Municipal Land Transfer Tax rates", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/" },
+      { name: "British Columbia — current Property Transfer Tax Act", url: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96378_01" },
+      { name: "British Columbia Budget 2026 — current homebuyer exemption thresholds", url: "https://www.bcbudget.gov.bc.ca/2026/pdf/2026_Budget_and_Fiscal_Plan.pdf" },
+      { name: "Alberta — Register a land title document or plan", url: "https://www.alberta.ca/register-land-title-document-plan" },
+      { name: "Manitoba Finance — Land Transfer Tax", url: "https://www.gov.mb.ca/finance/other/landtransfertax.html" },
+      { name: "Government of Quebec — Municipal property transfer duties", url: "https://www.quebec.ca/gouvernement/gestion-municipale/finances-fiscalite-municipales/fiscalite/droits-mutations-immobilieres" },
+      { name: "Saskatchewan Registries — Land Titles fees", url: "https://www.saskregistries.ca/Fees/LandTitlesFees" },
+      { name: "Government of Nova Scotia — Municipal deed transfer tax", url: "https://www.novascotia.ca/municipal-deed-transfer-and-property-tax" },
+      { name: "New Brunswick — Real Property Transfer Tax Act", url: "https://laws.gnb.ca/en/document/cs/r-2.1" },
+      { name: "Government of Prince Edward Island — Real Property Transfer Tax", url: "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction" },
+      { name: "Newfoundland and Labrador — Registry of Deeds prescribed fee schedule", url: "https://www.gov.nl.ca/dgsnl/files/forms-files-fees-deed.pdf" },
+      { name: "Government of Yukon — Land Titles fees", url: "https://yukon.ca/en/find-out-land-titles-fees" },
+      { name: "Northwest Territories — Land Titles Office fee schedule", url: "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf" },
+      { name: "Nunavut — Land Titles Tariff of Fees Regulations (office consolidation; confirm later amendments)", url: "https://www.nunavutlegislation.ca/in/file-download/download/public/376" },
+      { name: "Canada Revenue Agency — First-time Home Buyers' GST/HST Rebate", url: "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-10/first-time-home-buyers-gst-hst-rebate.html" },
+      { name: "Canada Revenue Agency — Applying for the rebate on a builder-purchased home", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/how-apply/home-purchased-from-builder.html" },
+      { name: "Canada Revenue Agency — GST/HST new housing rebate", url: "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html" },
+      { name: "Canada Revenue Agency — Ontario Enhanced New Housing Rebate", url: "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html" },
+    ],
+    related: [
+      { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" },
+      { title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" },
+      { title: "Home Inspection Guide in Canada", slug: "home-inspection-guide-canada" },
+      { title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" },
+    ]
+  },
 };
 
 export function generateStaticParams() {
