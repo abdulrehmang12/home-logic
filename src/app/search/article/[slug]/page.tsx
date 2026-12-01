@@ -2323,6 +2323,234 @@ const expansionArticles: Record<string, Article> = {
       { title: "Debt Consolidation in Canada: Options, Costs and Risks", slug: "debt-consolidation-canada" },
     ]
   },
+  "property-taxes-canada": {
+    title: "Property Taxes in Canada Explained: How They Are Calculated and What Homeowners Pay",
+    category: "MORTGAGES & HOME LOANS",
+    description: "Learn how Canadian property taxes are assessed and calculated, why bills differ by location, how to pay them and where to find relief or challenge an assessment.",
+    published: "December 2, 2026",
+    readTime: "14 min read",
+    introduction: "Property tax is one of the costs that can reshape a homeownership budget after the mortgage is approved. The amount is not set by one Canada-wide rate: it depends on the property's taxable assessment, the tax rates and levies that apply locally, and any eligible credits or relief. Assessment systems, billing schedules and appeal routes also differ across provinces and municipalities. This guide explains the common calculation, then shows what to confirm with the authority that bills your property.",
+    sections: [
+      {
+        heading: "What Are Property Taxes in Canada?",
+        body: [
+          "Property tax is a recurring charge on real estate that helps fund public services and local infrastructure. Depending on the jurisdiction, revenue may support services such as roads, fire protection, transit, water systems, libraries and schools. The services funded, tax classes and responsibility for setting each rate are local or provincial decisions, not a single national formula.",
+          "A municipality commonly prepares the bill and collects the money, but there are exceptions. In Ontario, for example, the municipal bill includes a provincial education-tax component; properties in unincorporated areas may instead be billed through the province's Provincial Land Tax program. In Edmonton, the City bills and collects the provincial education portion along with municipal taxes. Canada has no single federal annual property-tax bill for homeowners. Do not confuse a recurring property tax with income tax, sales tax or a one-time land transfer tax."
+        ],
+        sourceLinks: [
+          { label: "Ontario: property tax and who prepares the bill", url: "https://www.ontario.ca/page/property-tax-0" },
+          { label: "City of Edmonton: property tax breakdown", url: "https://www.edmonton.ca/residential_neighbourhoods/property_tax_assessment/tax-breakdown" },
+        ],
+      },
+      {
+        heading: "How Are Property Taxes Calculated?",
+        body: [
+          "A useful starting formula is taxable assessment multiplied by the applicable tax rate. The bill may include more than one rate or levy, such as a municipal rate and a school-tax rate. Credits, exemptions, local service charges, special assessments or rules for a particular property class can then change the amount payable. The bill and the municipality's current rate schedule show which pieces apply.",
+          "A municipality sets its budget and determines how much revenue it needs from property taxes. That requirement is distributed across taxable properties using the assessment base and the rates for each class. Assessment authorities generally value properties; councils or other governments set the rates. If you have a question about the value, contact the assessment authority. If your concern is a rate, budget or local service, contact the municipality."
+        ],
+        table: {
+          caption: "The main parts of a property-tax calculation",
+          headers: ["Part", "What it means", "Where to check"],
+          rows: [
+            ["Taxable assessment", "The assessment amount and property class used for tax purposes, after applicable adjustments.", "Assessment notice and municipal bill"],
+            ["Tax rate or mill rate", "The rate applied to that assessment; it may contain municipal, school or other components.", "Municipal tax-rate schedule and bill"],
+            ["Credits and adjustments", "Eligible grants, exemptions, phase-ins or local charges that change the amount due.", "Municipality and provincial program rules"],
+          ],
+        },
+        sourceLinks: [
+          { label: "Ontario: property-tax calculation", url: "https://www.ontario.ca/page/property-tax-0" },
+          { label: "City of Toronto: property-tax rates and calculation", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rates-and-fees/" },
+        ],
+      },
+      {
+        heading: "Assessed Value, Market Value and Taxable Assessment",
+        body: [
+          "Market value is an estimate of what a property might sell for in an open market under defined conditions. A sale price is the amount two parties actually agreed to in one transaction. An assessment is an authority's estimate for taxation, usually based on a legislated valuation date and property information; it is not necessarily a current listing price or a promise of what a buyer would pay today.",
+          "Assessment authorities may use comparable sales and details such as location, lot size, building area, age, condition and use. MPAC in Ontario describes using mass appraisal, sales and property data. BC Assessment says its assessment is based on market value as of a set date. The relevant date, valuation method, property class and update cycle vary by jurisdiction. Ontario's Ministry of Finance states that its legislated valuation date is currently January 1, 2016, while BC Assessment uses a different annual valuation date. Always read the date and facts on your own notice.",
+          "Taxable assessment is the value basis to which tax rates are applied. The bill's tax basis may reflect phase-in or exemption rules, while a property's class generally determines which rates or levies apply. A rise in an assessment does not automatically mean the tax bill rises by the same percentage: municipal budgets, tax rates and the relative change in other properties also affect the result."
+        ],
+        sourceLinks: [
+          { label: "MPAC: how sales affect a property assessment", url: "https://www.mpac.ca/en/UnderstandingYourAssessment/HowSalesAffectYourPropertyAssessment" },
+          { label: "BC Assessment: understanding the assessment process", url: "https://info.bcassessment.ca/Services-products/Understanding-the-assessment-process" },
+          { label: "Ontario: property assessment and valuation date", url: "https://www.ontario.ca/page/property-tax-0" },
+        ],
+      },
+      {
+        heading: "Understanding Municipal Tax Rates and Mill Rates",
+        body: [
+          "A property-tax rate expresses the amount charged against a taxable value. Some jurisdictions publish a percentage; others commonly describe the charge as a mill rate. One mill represents $1 of tax for each $1,000 of taxable assessment. A 9-mill rate is therefore equivalent to 0.9% before any additional rates, credits or adjustments.",
+          "Bills may combine several components. Ontario's calculation uses the applicable municipal and education rates, while Edmonton separately describes municipal and provincial education portions. Rates can also differ by property class, neighbourhood service area or local levy. Compare the total dollar bill and the components on the notice rather than comparing one headline rate between cities that may use different assessment bases or include different services."
+        ],
+        sourceLinks: [
+          { label: "Ontario: municipal and education property-tax rates", url: "https://www.ontario.ca/page/property-tax-0" },
+          { label: "City of Edmonton: how the property-tax rate is calculated", url: "https://www.edmonton.ca/residential_neighbourhoods/property_tax_assessment/tax-breakdown" },
+        ],
+      },
+      {
+        heading: "A Practical Property-Tax Calculation Example",
+        body: [
+          "Suppose a home has a hypothetical taxable assessment of $650,000 and the combined applicable rate is 0.90%. The estimated annual tax before credits or other adjustments is $650,000 x 0.009 = $5,850. If that annual amount were spread evenly for budgeting, it would be $487.50 per month. That monthly figure is only a budgeting average, not a promise that the municipality accepts monthly payments.",
+          "The same example can be expressed as 9 mills: $650,000 divided by 1,000, then multiplied by $9, equals $5,850. These figures are deliberately hypothetical, not a current rate or estimate for any Canadian city. For a real estimate, use the assessed or taxable amount on the property's notice and the current combined rates for its location and tax class."
+        ],
+        table: {
+          caption: "Hypothetical annual property-tax calculation",
+          headers: ["Calculation", "Amount"],
+          rows: [
+            ["Taxable assessment", "$650,000"],
+            ["Combined hypothetical rate", "0.90% (9 mills)"],
+            ["Estimated tax before credits", "$650,000 x 0.009 = $5,850"],
+            ["Even monthly budget equivalent", "$5,850 / 12 = $487.50"],
+          ],
+        },
+      },
+      {
+        heading: "Why Property Taxes Differ Across Canada",
+        body: [
+          "Two similar homes can receive different bills because they sit in different jurisdictions, use different services or fall under different tax classes. A municipality with a larger revenue need, a smaller tax base, costly infrastructure or additional local levies may need a different rate. Assessment practices, valuation dates, school-tax arrangements, exemptions and provincial rules also differ.",
+          "Even within one municipality, a property's assessment can move differently from the local average because of renovations, new construction, property characteristics or updated market evidence. That can affect its share of the total tax levy. A higher assessment does not by itself prove the assessor made an error, and a low rate does not necessarily mean a lower bill if the assessed value or other charges are higher."
+        ],
+        table: {
+          caption: "Examples of jurisdiction-specific differences",
+          headers: ["Example", "What it illustrates"],
+          rows: [
+            ["Ontario", "Municipalities set municipal rates; the province sets education rates, and the municipality generally prepares the bill."],
+            ["Edmonton, Alberta", "The City calculates its municipal portion and collects a provincial education-tax amount on the same property-tax bill."],
+            ["Rural or unincorporated areas", "A province or another designated authority may bill taxes where there is no local municipality."],
+          ],
+        },
+        sourceLinks: [
+          { label: "Ontario: property tax", url: "https://www.ontario.ca/page/property-tax-0" },
+          { label: "British Columbia: property taxes in rural areas", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/rural-area" },
+          { label: "City of Edmonton: property taxes", url: "https://www.edmonton.ca/residential_neighbourhoods/property-taxes" },
+        ],
+      },
+      {
+        heading: "How Property-Tax Bills and Payments Work",
+        body: [
+          "The billing authority sets the bill and due dates. Many municipalities issue an annual bill with interim and final instalments, while some offer an optional monthly pre-authorized plan. The calendar, payment channels, instalment amount and enrollment rules are local. An assessment notice is not the same thing as a tax bill; keep both and check that the property address, roll number, class and payment instructions match.",
+          "Some municipalities allow homeowners to pay through online banking, at a bank, by pre-authorized debit or through a monthly plan. Others have different options or fees. Set reminders for each due date, confirm that a payment has cleared, and save receipts. If a bill appears wrong or does not arrive, contact the municipality's tax office rather than assuming no tax is due."
+        ],
+        sourceLinks: [
+          { label: "City of Toronto: property tax billing and payments", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/" },
+          { label: "City of Edmonton: property-tax payments and plans", url: "https://www.edmonton.ca/residential_neighbourhoods/property-taxes" },
+        ],
+      },
+      {
+        heading: "Paying Property Taxes Through a Mortgage Lender",
+        body: [
+          "Some lenders collect property tax as part of the borrower's regular mortgage payment, hold the amount in a tax account and pay the municipality when the bill is due. FCAC notes that collecting taxes may be a lender condition. Other borrowers pay the municipality directly. The arrangement depends on the lender, mortgage contract, property and local process; do not assume the lender is paying unless the written agreement confirms it.",
+          "If the lender administers taxes, review its annual statement, compare the account with the municipal bill and check for a shortfall or surplus. The amount collected may be an estimate that changes when the bill changes. If you pay directly, keep the mortgage lender informed when asked and send proof of payment if required. The homeowner should monitor that the municipal account is paid and resolve discrepancies promptly."
+        ],
+        internalLinks: [
+          { label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" },
+          { label: "Mortgage Renewal in Canada", href: "/search/article/mortgage-renewal-canada" },
+        ],
+        sourceLinks: [
+          { label: "FCAC: choosing a mortgage and property-tax payments", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+        ],
+      },
+      {
+        heading: "What Happens If Property Taxes Are Late or Unpaid?",
+        body: [
+          "A missed due date can trigger penalties, interest, collection steps and added costs. The exact rate, notices and timeline are set by local law and the billing authority. Persistent arrears can lead to serious enforcement against the property, including a tax sale or other forced-sale process, depending on the jurisdiction. Do not assume a grace period or that a mortgage lender will cover an overdue balance.",
+          "For example, the City of Toronto says late charges apply to past-due accounts and that a public-tender sale process may proceed when taxes have been in arrears for at least two years and no suitable payment arrangement is made. That is a Toronto process, not a Canada-wide deadline. Contact the tax office as soon as a payment problem appears, ask whether a payment arrangement is available, and get independent legal or financial advice if formal collection notices arrive."
+        ],
+        sourceLinks: [
+          { label: "City of Toronto: late property-tax payments and tax sale", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/late-tax-bill-payments/" },
+          { label: "City of Edmonton: property-tax penalties and service charges", url: "https://www.edmonton.ca/residential_neighbourhoods/property_tax_assessment/penalties-service-charges" },
+        ],
+      },
+      {
+        heading: "Property-Tax Reassessments and Appeals",
+        body: [
+          "Assessment authorities update records and values on schedules set by provincial law. A reassessment may follow a regular valuation cycle or a change such as new construction, an addition, a demolition or a change in use. Read the notice promptly: confirm the valuation date, property class, measurements and features, then compare the assessment with similar properties assessed on the same basis. A recent sale can be useful evidence, but the assessor may consider its date, property condition and other comparable sales.",
+          "If you believe the assessment contains an error, use the review or appeal route for that jurisdiction. In Ontario, owners of many residential properties must first file a Request for Reconsideration with MPAC before appealing to the Assessment Review Board; the deadline is printed on the notice. In British Columbia, owners must first complain to BC Assessment by the published January 31 deadline before the first-level Property Assessment Review Panel. Further appeal routes and dates differ. An appeal about value is separate from disputing a tax rate or asking for a hardship credit.",
+          "Prepare a focused case: identify the specific error, gather photographs or records, note changes to the property, and use comparable sales near the valuation date where relevant. Follow the notice's filing instructions and keep proof of submission. Filing a review does not necessarily pause tax payments, so keep paying by the due dates unless the responsible authority confirms otherwise."
+        ],
+        internalLinks: [
+          { label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" },
+        ],
+        sourceLinks: [
+          { label: "MPAC: Request for Reconsideration", url: "https://www.mpac.ca/en/MakingChangesUpdates/DisagreeingYourAssessedValue/RfR" },
+          { label: "BC Assessment: assessment review and appeal process", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/owning-a-home/property-assessment-review-panels2" },
+          { label: "BC Assessment: how properties are assessed", url: "https://info.bcassessment.ca/Services-products/Understanding-the-assessment-process" },
+        ],
+      },
+      {
+        heading: "Property-Tax Adjustments When Buying a Home",
+        body: [
+          "At closing, the buyer and seller may need to divide property taxes for the period around the possession date. If the seller has prepaid the bill for a period after closing, the buyer may reimburse the seller for the buyer's share. If the seller owes taxes for a period before closing, the statement of adjustments may credit the buyer or require another arrangement. The lawyer or notary calculates the adjustment from available tax records, the agreement and local practice.",
+          "For a simple illustration, if an annual bill is $3,650 and the seller prepaid it, an assumed 100 days after closing at $10 per day would represent $1,000 for the buyer's period. The actual adjustment depends on the bill, closing date, day-count method and contract. Ask the closing professional to explain any estimated bill, arrears or adjustment. A sale price does not automatically replace the municipal assessment used for the next tax bill."
+        ],
+        internalLinks: [
+          { label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" },
+          { label: "First-Time Home Buyer Guide in Canada", href: "/search/article/first-time-home-buyer-guide-canada" },
+        ],
+        sourceLinks: [
+          { label: "FCAC: home-buying costs and closing adjustments", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" },
+        ],
+      },
+      {
+        heading: "Property-Tax Grants, Credits and Deferrals",
+        body: [
+          "Relief is not uniform across Canada. Provinces may offer grants, credits or deferrals, and municipalities may have their own reductions, payment plans or hardship processes. Eligibility can depend on principal-residence status, age, income, disability, ownership, assessed value, property class or the date an application is filed. A deferral is not the same as a grant: it postpones payment and may create a loan or lien that must later be repaid.",
+          "Examples illustrate how different these programs can be. British Columbia has a Home Owner Grant for eligible principal residences and a separate property-tax deferment loan program with age, family or disability routes, property and equity requirements, a lien and interest. The province says amounts deferred for 2026 and later accrue compound interest. Ontario's Senior Homeowners' Property Tax Grant may provide up to $500 for qualifying lower- or moderate-income seniors; its page lists age, residence, income and tax-filing conditions. Manitoba's Homeowners Affordability Tax Credit applies to qualifying principal residences and is capped at $1,600 for the 2026 tax year, or the gross school taxes if lower.",
+          "These are examples, not a full list or a guarantee of eligibility. Program amounts and rules can change. Check the current provincial program and municipality before budgeting, and confirm whether an application must be made separately from paying the tax bill."
+        ],
+        sourceLinks: [
+          { label: "British Columbia: Home Owner Grant", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/home-owner-grant" },
+          { label: "British Columbia: property-tax deferment eligibility", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/eligibility" },
+          { label: "Ontario: Senior Homeowners' Property Tax Grant", url: "https://www.ontario.ca/page/senior-homeowners-property-tax-grant" },
+          { label: "Manitoba: Homeowners Affordability Tax Credit", url: "https://www.gov.mb.ca/finance/tao/hatc.html" },
+        ],
+      },
+      {
+        heading: "How to Prepare for Property-Tax Increases",
+        body: [
+          "Property taxes can rise when a municipality changes its budget or rates, when an assessment or property class changes, when a temporary credit ends, or when a local levy is added. A larger bill is not always caused by a higher assessed value alone. Compare this year's bill with last year's by separating assessment, each rate, credits and additional charges.",
+          "For a practical budget, convert the latest annual bill into a monthly amount and set that money aside even if the municipality bills only a few times a year. Check the municipal budget and rate notice before renewal or purchase, and ask the tax office how proposed changes affect your property class. If the cost is no longer manageable, ask promptly about payment arrangements, relief programs or a formal assessment review. Avoid estimating from a neighbour's bill unless the properties, assessment year, class and credits are comparable."
+        ],
+        internalLinks: [
+          { label: "Mortgage Renewal in Canada", href: "/search/article/mortgage-renewal-canada" },
+          { label: "Home Equity Line of Credit in Canada", href: "/search/article/heloc-canada" },
+        ],
+      },
+      {
+        heading: "Conclusion",
+        body: "The most reliable property-tax estimate starts with the property's taxable assessment and the current rates for its municipality and class. Check the bill for local charges and eligible credits, then verify payment dates and appeal options with the authority named on the notice. Because valuation dates, collection systems and relief programs vary, treat any national explanation as a framework and use local official information for the final amount."
+      }
+    ],
+    faqs: [
+      { question: "How are property taxes calculated in Canada?", answer: "A common starting formula is taxable assessment multiplied by the applicable tax rate or rates. The bill may also include school-tax components, local levies, credits or other adjustments. The exact calculation depends on the property's class and jurisdiction." },
+      { question: "Are property taxes based on current market value?", answer: "Usually they are based on an assessment intended to estimate value for taxation, but not necessarily what the property would sell for today. Assessment dates, methods and any phase-in or adjustment rules differ. Check the valuation date and taxable amount on the local notice." },
+      { question: "Do property taxes vary by province and municipality?", answer: "Yes. Tax rates, assessment practices, school-tax components, property classes, billing schedules and relief programs can vary by province, municipality and sometimes neighbourhood or property type." },
+      { question: "Can I pay property taxes monthly?", answer: "Some municipalities offer monthly pre-authorized plans, and some mortgage lenders collect tax with mortgage payments. Availability and terms vary. Confirm the arrangement with the municipal tax office or lender and monitor that the account is paid." },
+      { question: "Can property taxes increase every year?", answer: "They can increase, but the amount and timing are not the same everywhere. A change may reflect a municipal budget or rate, the property's assessment relative to others, a new levy, a class change or a credit ending." },
+      { question: "Can I appeal my property-tax assessment?", answer: "You may be able to request a review or appeal an assessment through the local process. The grounds, first step and deadlines vary. Read the assessment notice and contact the assessment authority promptly; a rate or billing dispute may need to go to the municipality instead." },
+      { question: "What happens if I do not pay property taxes?", answer: "The billing authority may add penalties and interest and use collection procedures. Continued arrears can lead to enforcement against the property, potentially including a tax sale, depending on local law. Contact the authority before or as soon as you miss a payment." },
+      { question: "Are property taxes included in mortgage payments?", answer: "Sometimes. A lender may require or offer to collect property tax with regular mortgage payments and pay the municipality, while other borrowers pay the municipality directly. Check the mortgage agreement and confirm who is responsible for making and monitoring the tax payment." },
+    ],
+    sources: [
+      { name: "Government of Ontario - Property tax", url: "https://www.ontario.ca/page/property-tax-0" },
+      { name: "MPAC - How sales affect your property assessment", url: "https://www.mpac.ca/en/UnderstandingYourAssessment/HowSalesAffectYourPropertyAssessment" },
+      { name: "MPAC - Request for Reconsideration", url: "https://www.mpac.ca/en/MakingChangesUpdates/DisagreeingYourAssessedValue/RfR" },
+      { name: "BC Assessment - Understanding the assessment process", url: "https://info.bcassessment.ca/Services-products/Understanding-the-assessment-process" },
+      { name: "Province of British Columbia - Property assessment review panels", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/owning-a-home/property-assessment-review-panels2" },
+      { name: "City of Toronto - Property-tax rates and fees", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rates-and-fees/" },
+      { name: "Financial Consumer Agency of Canada - Choosing a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" },
+      { name: "City of Toronto - Late tax bill payments", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/late-tax-bill-payments/" },
+      { name: "Province of British Columbia - Home Owner Grant", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/home-owner-grant" },
+      { name: "Province of British Columbia - Property-tax deferment program eligibility", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/eligibility" },
+      { name: "Government of Ontario - Senior Homeowners' Property Tax Grant", url: "https://www.ontario.ca/page/senior-homeowners-property-tax-grant" },
+      { name: "Province of Manitoba - Homeowners Affordability Tax Credit", url: "https://www.gov.mb.ca/finance/tao/hatc.html" },
+    ],
+    related: [
+      { title: "Closing Costs When Buying a House in Canada: A Complete Guide", slug: "closing-costs-buying-house-canada" },
+      { title: "Mortgage Renewal in Canada: A Complete Guide for Homeowners", slug: "mortgage-renewal-canada" },
+      { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" },
+      { title: "Home Inspection Guide in Canada: What Buyers Need to Know", slug: "home-inspection-guide-canada" },
+    ]
+  },
 };
 
 export function generateStaticParams() {

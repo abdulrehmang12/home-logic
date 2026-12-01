@@ -159,6 +159,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["closing-costs-buying-house-canada", "Closing Costs When Buying a House in Canada: A Complete Guide", "property", "Estimate the cash needed to complete a Canadian home purchase, including regional transfer taxes, legal costs, adjustments and new-home tax rebates.", ["closing costs when buying a house in Canada", "closing costs Canada", "first-time home buyer closing costs Canada", "land transfer tax Canada", "closing costs Ontario"]],
   ["mortgage-renewal-canada", "Mortgage Renewal in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Prepare for mortgage renewal in Canada by comparing offers, negotiating terms, understanding switches and reviewing costs before maturity.", ["mortgage renewal Canada", "when to renew mortgage in Canada", "mortgage renewal process Canada", "switch mortgage lenders at renewal Canada", "mortgage renewal vs refinancing"]],
   ["heloc-canada", "Home Equity Line of Credit in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Understand how a Canadian HELOC works, including eligibility, borrowing limits, costs, repayment choices and risks before borrowing against home equity.", ["HELOC Canada", "home equity line of credit Canada", "how does a HELOC work", "HELOC eligibility Canada", "HELOC borrowing limit", "HELOC interest rates", "HELOC repayment", "HELOC risks"]],
+  ["property-taxes-canada", "Property Taxes in Canada Explained: How They Are Calculated and What Homeowners Pay", "mortgages-home-loans", "Understand how Canadian property taxes are assessed and calculated, why bills differ by location, how to pay them and where to find relief or challenge an assessment.", ["property taxes in Canada", "how property taxes are calculated", "Canadian property tax rates", "property assessment Canada", "property tax bill Canada", "property tax appeal Canada"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -179,6 +180,7 @@ const publishedReadTimes: Record<string, string> = {
   "closing-costs-buying-house-canada": "12 min read",
   "mortgage-renewal-canada": "13 min read",
   "heloc-canada": "13 min read",
+  "property-taxes-canada": "14 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -197,8 +199,8 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
@@ -266,6 +268,27 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
       "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-consumer-knowledge-behaviour.html",
       "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-trends-issues.html"
+    ];
+  }
+  if (slug === "property-taxes-canada") {
+    brief.seoTitle = "Property Taxes in Canada: How They Are Calculated";
+    brief.metaDescription = "Learn how property taxes work in Canada, how municipalities calculate your bill, how assessments and tax rates differ, and what homeowners should know.";
+    brief.questions = ["How are property taxes calculated in Canada?", "Are property taxes based on current market value?", "Do property taxes vary by province and municipality?", "Can I pay property taxes monthly?", "Can property taxes increase every year?", "Can I appeal my property-tax assessment?", "What happens if I do not pay property taxes?", "Are property taxes included in mortgage payments?"];
+    brief.outline = ["Explain the roles of assessment authorities, municipalities and provinces", "Distinguish market value, assessed value and taxable assessment", "Calculate a hypothetical bill using a tax rate or mill rate", "Compare local bills, due dates and mortgage collection", "Understand arrears, assessment reviews and closing adjustments", "Check jurisdiction-specific tax grants, credits and deferrals"];
+    brief.internalLinks = ["/search/article/closing-costs-buying-house-canada", "/search/article/mortgage-renewal-canada", "/search/article/first-time-home-buyer-guide-canada", "/search/article/home-inspection-guide-canada", "/search/article/heloc-canada"];
+    brief.sources = [
+      "https://www.ontario.ca/page/property-tax-0",
+      "https://www.mpac.ca/en/UnderstandingYourAssessment/HowSalesAffectYourPropertyAssessment",
+      "https://www.mpac.ca/en/MakingChangesUpdates/DisagreeingYourAssessedValue/RfR",
+      "https://info.bcassessment.ca/Services-products/Understanding-the-assessment-process",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/owning-a-home/property-assessment-review-panels2",
+      "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rates-and-fees/",
+      "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html",
+      "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/late-tax-bill-payments/",
+      "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/home-owner-grant",
+      "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/eligibility",
+      "https://www.ontario.ca/page/senior-homeowners-property-tax-grant",
+      "https://www.gov.mb.ca/finance/tao/hatc.html",
     ];
   }
   if (slug === "home-insulation-guide") {
