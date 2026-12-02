@@ -2762,6 +2762,165 @@ const expansionArticles: Record<string, Article> = {
       { title: "Home Inspection Guide in Canada: What Buyers Need to Know", slug: "home-inspection-guide-canada" },
     ]
   },
+  "property-line-disputes-canada": {
+    title: "Property Line Disputes in Canada: Boundary Issues, Fences and Neighbour Disagreements",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "Learn what to do when a Canadian property boundary is disputed, how surveys and fence rules differ, and when to contact a municipal authority or lawyer.",
+    published: "December 2, 2026",
+    readTime: "13 min read",
+    introduction: "A fence that seems misplaced, a new shed close to the lot line or a disagreement about an old marker can quickly become stressful. The first step is to separate the physical feature from the legal question: a fence, online map or neighbour’s recollection does not necessarily establish the boundary. Property descriptions, survey evidence, provincial law and local bylaws can all matter. The right process depends on where the property is, so treat the examples below as jurisdiction-specific guidance rather than one Canadian rule.",
+    sections: [
+      {
+        heading: "What a Property Line Dispute Can Involve",
+        body: [
+          "A boundary dispute is a disagreement about where one parcel ends and another begins, or about a feature that may cross that line. It can involve a fence, retaining wall, driveway, eaves, landscaping, a shed or another structure. Sometimes the line itself is unclear; in other cases, the parties know where it is but disagree about who may use or maintain the strip beside it.",
+          "These are not all the same legal problem. A fence-maintenance disagreement may be handled under a local or provincial fence process, while a question about title or the location of a legal boundary may require a land surveyor and, if unresolved, legal advice or a formal process. Permit approval, historic use or a long-standing fence should not be treated by itself as a final ruling on ownership."
+        ],
+      },
+      {
+        heading: "Start With Property Records, Not a Guess",
+        body: [
+          "Collect the documents you already have: the deed or transfer, legal description, plan referenced on title, closing file, any survey or real property report, and written correspondence about the property. Check whether a plan is an original or an official copy and whether it shows the features relevant to your question. A plan may have been prepared for a particular purpose; it may not answer every boundary or encroachment question.",
+          "A municipal map, listing diagram, fence line or rough measurement can help you describe the concern, but do not use it as the sole basis for moving a fence or accusing a neighbour of trespass. In British Columbia, the Land Title and Survey Authority says it cannot locate property boundaries and directs owners to a B.C. land surveyor. In Ontario, the Association of Ontario Land Surveyors explains that reference plans and Surveyor’s Real Property Reports serve different purposes; an SRPR is prepared to show buildings and other features in relation to property boundaries."
+        ],
+        sourceLinks: [
+          { label: "Association of Ontario Land Surveyors: Survey plans", url: "https://www.aols.org/resources/public-resources/survey-plans" },
+          { label: "Land Title and Survey Authority of British Columbia: Land survey plans", url: "https://ltsa.ca/property-owners/about-land-records/land-survey-plans/" },
+        ],
+      },
+      {
+        heading: "When a Land Surveyor Can Help",
+        body: [
+          "If the records do not settle the concern, contact a land surveyor licensed or authorized in the province where the property is located. Explain what you need to decide before requesting a quote: locating a line on the ground, checking whether a structure appears to cross it, preparing a plan for a purchase, or providing technical evidence for a legal process. Ask what records the surveyor will review, what markers or improvements will be shown, what the deliverable can establish, and whether the work includes placing or replacing monuments.",
+          "A surveyor interprets the available land records and survey evidence using professional standards. That can clarify where a boundary is represented on the ground, but it does not necessarily resolve every competing legal claim or decide what remedy a court should order. If the other owner disputes the survey, or the issue turns on title, historic rights, easements or a court deadline, ask a property lawyer in that province to review the documents and explain the next step.",
+          "Do not rely on an old plan without checking its purpose and date. The AOLS cautions against reliance on outdated plans, and the LTSA explains that plans are prepared by professional B.C. land surveyors and identify surveyed parcel boundaries and monuments. Ask the surveyor whether an existing plan is suitable for the current question or whether new field work is needed."
+        ],
+        sourceLinks: [
+          { label: "Association of Ontario Land Surveyors: Survey plans", url: "https://www.aols.org/resources/public-resources/survey-plans" },
+          { label: "Land Title and Survey Authority of British Columbia: Land survey plans", url: "https://ltsa.ca/property-owners/about-land-records/land-survey-plans/" },
+        ],
+      },
+      {
+        heading: "A Practical, Low-Conflict Way to Proceed",
+        body: [
+          "Keep the first conversation factual and calm. Describe the specific feature and why you are concerned, share the documents you have, and ask what records or information the other owner has. Avoid presenting a rough measurement as proof. If a survey is appropriate, discuss whether both owners can agree on the surveyor, scope and cost in writing before work begins; agreement can reduce confusion, but it does not replace any formal procedure required in the province.",
+          "Keep dated photographs, copies of plans, notes of conversations and any notices or contractor proposals. Do not enter the neighbour’s property without permission, move or damage a fence, cut landscaping, or disturb survey monuments to test your theory. If work is imminent, a structure is unstable, or you receive a lawyer’s letter or court document, get advice promptly rather than relying on an informal exchange."
+        ],
+        checklist: {
+          heading: "Before taking action",
+          items: [
+            "Write down the exact feature and the decision you need to make.",
+            "Gather the deed, legal description, registered plans, closing documents and any survey.",
+            "Take dated photographs from your own property and keep copies of messages.",
+            "Ask a qualified local land surveyor what scope and plan are appropriate.",
+            "Check municipal fence, setback, permit and utility-location requirements.",
+            "Agree in writing on survey scope and cost-sharing before jointly commissioning work.",
+            "Speak with a local property lawyer if the survey is disputed or legal rights are unclear.",
+            "Do not move a fence, remove a structure or disturb a survey monument while the issue is unresolved.",
+          ],
+        },
+      },
+      {
+        heading: "Fence Rules and Boundary Rules Are Not the Same",
+        body: [
+          "A municipality may regulate fence height, location, permits, pool enclosures or construction, while provincial legislation may address responsibility for a line fence. Those rules do not automatically determine the legal boundary. The details can vary even within a province, so contact the municipality for local requirements and use the correct provincial process for a boundary question."
+        ],
+        table: {
+          caption: "Examples of how provincial and local processes differ",
+          headers: ["Jurisdiction", "Relevant example", "Important limit"],
+          rows: [
+            ["Ontario", "The Line Fences Act provides a process for certain disputes about fence work and cost-sharing in most of Ontario.", "Ontario says fence-viewers do not determine the boundary; a separate Boundaries Act process addresses boundary confirmation."],
+            ["British Columbia", "Property Law Act section 36 addresses buildings or improperly located fences that encroach on adjoining land.", "A court application and survey are involved; the Act does not make removal automatic."],
+            ["Québec", "Government guidance distinguishes staking (piquetage) from formal boundary determination (bornage).", "A location certificate or staking is not the same process as formal boundary determination."],
+            ["Manitoba", "The Boundary Lines and Line Fences Act describes a boundary-survey process after one month’s notice and a separate fence-viewer process.", "The Act says a fence-viewer decision does not affect title to land on either side."],
+            ["Alberta", "The province has a Line Fence Act, and municipalities set their own development requirements.", "For example, Edmonton asks owners to use a land survey such as a Real Property Report to help avoid encroachments; local rules are not a national standard."],
+          ],
+        },
+        sourceLinks: [
+          { label: "Ontario: Line Fences Act", url: "https://www.ontario.ca/page/line-fences-act" },
+          { label: "Ontario: Boundaries Act Client Guide", url: "https://www.ontario.ca/land-registration/boundaries-act-client-guide" },
+          { label: "British Columbia: Property Law Act, section 36", url: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96377_01#section36" },
+          { label: "Québec: Property limits and boundary determination", url: "https://www.quebec.ca/en/housing-territory/being-a-good-neighbour/property-limits-and-boundary-determination" },
+          { label: "Manitoba: The Boundary Lines and Line Fences Act", url: "https://web2.gov.mb.ca/laws/statutes/ccsm/b070.php" },
+          { label: "Alberta: Line Fence Act", url: "https://kings-printer.alberta.ca/documents/Acts/L13.pdf" },
+          { label: "City of Edmonton: Fence and privacy screening permits", url: "https://www.edmonton.ca/residential_neighbourhoods/fence-permit" },
+        ],
+      },
+      {
+        heading: "If a Fence or Structure Appears to Cross the Line",
+        body: [
+          "Do not assume that a fence is correctly placed just because it has stood there for years, or that a neighbour can be forced to remove a structure as soon as a survey suggests an encroachment. The applicable law, title history, evidence, agreements and circumstances may affect the available remedies. First get a surveyor’s view of the physical facts, then have a local property lawyer explain the legal options before asking anyone to move or alter a structure.",
+          "British Columbia illustrates why the remedy is not automatic: under section 36 of its Property Law Act, if a survey finds a building encroaching or a fence improperly enclosing adjoining land, the Supreme Court may grant an easement, vest title on compensation, or order removal. That is a court’s discretionary authority in B.C., not a rule that applies across Canada. Other provinces and territories have their own laws and procedures."
+        ],
+        sourceLinks: [
+          { label: "British Columbia: Property Law Act, section 36", url: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96377_01#section36" },
+        ],
+      },
+      {
+        heading: "Boundary Checks When Buying or Selling a Home",
+        body: [
+          "Before buying, ask the seller for any available survey, plan, real property report, permits and records of boundary agreements or disputes. Compare the documents with visible fences, retaining walls, sheds and additions, but do not treat a home inspection as a boundary survey. An inspection can describe accessible conditions within its agreed scope; it does not establish legal lot lines. If an issue could affect your offer, intended renovation, access or use of the land, make time for professional review before conditions are removed or closing documents are signed.",
+          "A buyer and seller may also need to address an unresolved matter in the purchase agreement, but the wording and consequences are legal questions. Ask a local real-estate lawyer what disclosures, undertakings, title documents or survey updates are appropriate. For related due diligence, see our Home Inspection Guide in Canada and guide to Canadian home-buying closing costs."
+        ],
+        internalLinks: [
+          { label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" },
+          { label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" },
+        ],
+      },
+      {
+        heading: "Could Title Insurance Help?",
+        body: [
+          "Title insurance is a contract, not a survey and not a decision about where the boundary lies. Whether a policy is relevant to a particular boundary concern depends on its wording, exclusions and the facts. Do not assume it will resolve a neighbour dispute, pay for moving a fence or cover legal costs.",
+          "If you already have a policy, contact the insurer before paying for work or making admissions that could affect a claim. Ask the insurer or closing lawyer to identify the relevant wording and any notice requirements. A general explainer can provide background, but only the policy and the insurer’s review can address a specific claim."
+        ],
+        sourceLinks: [
+          { label: "Financial Services Regulatory Authority of Ontario: Understanding title insurance", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/understanding-title-insurance" },
+        ],
+      },
+      {
+        heading: "Costs, Timing and Formal Disputes",
+        body: [
+          "Survey costs depend on the property, available records, field work and the plan or report requested. Legal costs and timelines vary even more, especially if owners disagree about evidence or a formal application is needed. Ask for a written survey scope and fee estimate, whether record retrieval or monument replacement is additional, and what the surveyor will deliver. Do not assume that the neighbour must pay half: cost-sharing rules depend on the province, the type of work, any agreement and the procedure being used.",
+          "Some statutes set notice periods or objection steps. Manitoba’s Act, for example, describes one month’s notice before an owner employs a Manitoba Land Surveyor for a boundary survey, with interested parties paying their proportionate share of the expense. Ontario’s Boundaries Act guide describes an application and notice process for confirming boundaries. These examples are not interchangeable; verify current requirements with the responsible authority and a local lawyer before relying on a deadline."
+        ],
+        sourceLinks: [
+          { label: "Manitoba: The Boundary Lines and Line Fences Act", url: "https://web2.gov.mb.ca/laws/statutes/ccsm/b070.php" },
+          { label: "Ontario: Boundaries Act Client Guide", url: "https://www.ontario.ca/land-registration/boundaries-act-client-guide" },
+        ],
+      },
+      {
+        heading: "Conclusion",
+        body: "A careful boundary dispute response starts with records, a clear description of the concern and the right local professional—not a guess based on a fence or online map. A qualified land surveyor can investigate the physical line, while a lawyer can explain legal rights and remedies if the disagreement remains. Check municipal rules separately, keep communications and evidence, and avoid moving or damaging anything until the issue is resolved through the appropriate process."
+      }
+    ],
+    faqs: [
+      { question: "How can I find the exact property line in Canada?", answer: "Start with the legal description, registered plans and any survey or real property report. If they do not answer the question, contact a land surveyor authorized in your province and explain the feature or decision you need to assess. An online map or fence alone is not a substitute for professional boundary work." },
+      { question: "Does an existing fence prove where the boundary is?", answer: "No. A fence may be a useful clue, but it does not by itself establish the legal boundary or ownership. Fence statutes may address maintenance or cost-sharing without deciding title; the rules depend on the province and municipality." },
+      { question: "Can my municipality decide a property boundary dispute?", answer: "A municipality can enforce local rules such as fence permits, height limits or setbacks, and some provinces have statutory fence processes. Those roles are not necessarily authority to determine title. Ontario, for example, says fence-viewers under its Line Fences Act do not decide boundary location." },
+      { question: "Should I hire a surveyor before speaking to my neighbour?", answer: "If the documents and a calm discussion do not resolve the concern, a surveyor can explain what records and field work are needed. You can first ask whether both owners are willing to agree in writing on the survey scope and cost, but do not delay legal advice if a formal notice, court paper or imminent construction is involved." },
+      { question: "What should I do if a neighbour’s structure appears to cross the line?", answer: "Do not enter the property or move the structure. Keep dated photographs and records, ask a qualified surveyor to assess the physical facts, and consult a local property lawyer about the legal options. Remedies vary; in British Columbia, for example, section 36 of the Property Law Act gives the court several possible orders rather than requiring automatic removal." },
+      { question: "Does title insurance cover a property line dispute?", answer: "There is no general answer for every policy or dispute. Whether a policy is relevant depends on its wording, exclusions and the facts. Ask the insurer or closing lawyer to review your specific policy; title insurance is not a substitute for a survey." },
+      { question: "Do fence and boundary rules work the same way across Canada?", answer: "No. Provinces have different laws and some processes are municipal. Ontario distinguishes fence-work disputes from boundary confirmation, Québec distinguishes staking from formal boundary determination, and Manitoba has its own survey and fence-viewer provisions. Check the law and local requirements for the property’s location." },
+      { question: "What should I check before buying a home with a boundary concern?", answer: "Ask for the legal description, available survey plans, permits and written records of any dispute or agreement. Have a local real-estate lawyer review material concerns and ask a surveyor whether existing plans are adequate. Resolve important questions before removing offer conditions or completing the purchase." },
+    ],
+    sources: [
+      { name: "Ontario: Line Fences Act", url: "https://www.ontario.ca/page/line-fences-act" },
+      { name: "Ontario: Boundaries Act Client Guide", url: "https://www.ontario.ca/land-registration/boundaries-act-client-guide" },
+      { name: "Association of Ontario Land Surveyors: Survey plans", url: "https://www.aols.org/resources/public-resources/survey-plans" },
+      { name: "British Columbia: Property Law Act, section 36", url: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96377_01#section36" },
+      { name: "Land Title and Survey Authority of British Columbia: Land survey plans", url: "https://ltsa.ca/property-owners/about-land-records/land-survey-plans/" },
+      { name: "Québec: Property limits and boundary determination", url: "https://www.quebec.ca/en/housing-territory/being-a-good-neighbour/property-limits-and-boundary-determination" },
+      { name: "Manitoba: The Boundary Lines and Line Fences Act", url: "https://web2.gov.mb.ca/laws/statutes/ccsm/b070.php" },
+      { name: "Alberta: Line Fence Act", url: "https://kings-printer.alberta.ca/documents/Acts/L13.pdf" },
+      { name: "City of Edmonton: Fence and privacy screening permits", url: "https://www.edmonton.ca/residential_neighbourhoods/fence-permit" },
+      { name: "Financial Services Regulatory Authority of Ontario: Understanding title insurance", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/understanding-title-insurance" },
+    ],
+    related: [
+      { title: "Home Inspection Guide in Canada: What Buyers Need to Know", slug: "home-inspection-guide-canada" },
+      { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" },
+      { title: "Closing Costs When Buying a House in Canada: A Complete Guide", slug: "closing-costs-buying-house-canada" },
+    ]
+  },
 };
 
 export function generateStaticParams() {

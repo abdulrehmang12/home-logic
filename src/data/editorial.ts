@@ -161,6 +161,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["heloc-canada", "Home Equity Line of Credit in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Understand how a Canadian HELOC works, including eligibility, borrowing limits, costs, repayment choices and risks before borrowing against home equity.", ["HELOC Canada", "home equity line of credit Canada", "how does a HELOC work", "HELOC eligibility Canada", "HELOC borrowing limit", "HELOC interest rates", "HELOC repayment", "HELOC risks"]],
   ["property-taxes-canada", "Property Taxes in Canada Explained: How They Are Calculated and What Homeowners Pay", "mortgages-home-loans", "Understand how Canadian property taxes are assessed and calculated, why bills differ by location, how to pay them and where to find relief or challenge an assessment.", ["property taxes in Canada", "how property taxes are calculated", "Canadian property tax rates", "property assessment Canada", "property tax bill Canada", "property tax appeal Canada"]],
   ["buying-a-condo-canada", "Buying a Condo in Canada: Condo Fees, Reserve Funds and Hidden Costs to Check", "property", "Compare condo fees, reserve planning, building records and recurring costs before buying a resale or pre-construction condo in Canada.", ["buying a condo in Canada", "condo fees Canada", "condo reserve fund", "condo status certificate", "Form B strata certificate", "special assessment condo", "condo buying checklist"]],
+  ["property-line-disputes-canada", "Property Line Disputes in Canada: Boundary Issues, Fences and Neighbour Disagreements", "property", "Understand how to approach a Canadian boundary dispute, when to consult a land surveyor, how fence rules differ by jurisdiction and what buyers should verify.", ["property line dispute Canada", "property boundary dispute", "land survey Canada", "fence dispute Canada", "neighbour property line dispute", "boundary survey Canada", "fence encroachment Canada"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -183,6 +184,7 @@ const publishedReadTimes: Record<string, string> = {
   "heloc-canada": "13 min read",
   "property-taxes-canada": "14 min read",
   "buying-a-condo-canada": "13 min read",
+  "property-line-disputes-canada": "13 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -201,8 +203,8 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = slug === "buying-a-condo-canada" ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = slug === "buying-a-condo-canada" ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
@@ -316,6 +318,25 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-owner-and-tenant-insurance",
       "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/new-strata-developments",
       "https://www.condoauthorityontario.ca/resource/condo-buyers-guide/",
+    ];
+  }
+  if (slug === "property-line-disputes-canada") {
+    brief.seoTitle = "Property Line Disputes in Canada: Boundaries and Fences";
+    brief.metaDescription = "Learn how Canadian property line disputes are handled, when to hire a land surveyor, how fence rules differ by province, and what homeowners can do.";
+    brief.questions = ["How can I find the exact property line in Canada?", "Does an existing fence prove where the boundary is?", "Can my municipality decide a property boundary dispute?", "Should I hire a surveyor before speaking to my neighbour?", "What should I do if a neighbour’s structure appears to cross the line?", "Does title insurance cover a property line dispute?", "Do fence and boundary rules work the same way across Canada?", "What should I check before buying a home with a boundary concern?"];
+    brief.outline = ["Distinguish a boundary question from a fence-maintenance dispute", "Review title records and existing survey plans", "Choose a qualified surveyor and understand the limits of survey evidence", "Approach neighbours and municipalities without escalating the issue", "Compare provincial examples and local fence requirements", "Plan property-boundary due diligence when buying or selling"];
+    brief.internalLinks = ["/search/article/home-inspection-guide-canada", "/search/article/closing-costs-buying-house-canada", "/search/article/home-maintenance-checklist-canada"];
+    brief.sources = [
+      "https://www.ontario.ca/page/line-fences-act",
+      "https://www.ontario.ca/land-registration/boundaries-act-client-guide",
+      "https://www.aols.org/resources/public-resources/survey-plans",
+      "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96377_01#section36",
+      "https://ltsa.ca/property-owners/about-land-records/land-survey-plans/",
+      "https://www.quebec.ca/en/housing-territory/being-a-good-neighbour/property-limits-and-boundary-determination",
+      "https://web2.gov.mb.ca/laws/statutes/ccsm/b070.php",
+      "https://kings-printer.alberta.ca/documents/Acts/L13.pdf",
+      "https://www.edmonton.ca/residential_neighbourhoods/fence-permit",
+      "https://www.fsrao.ca/consumers/property-and-other-insurance/understanding-title-insurance",
     ];
   }
   if (slug === "home-insulation-guide") {
