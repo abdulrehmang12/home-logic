@@ -2551,6 +2551,217 @@ const expansionArticles: Record<string, Article> = {
       { title: "Home Inspection Guide in Canada: What Buyers Need to Know", slug: "home-inspection-guide-canada" },
     ]
   },
+  "buying-a-condo-canada": {
+    title: "Buying a Condo in Canada: Condo Fees, Reserve Funds and Hidden Costs to Check",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "Compare condo fees, reserve planning, building records and recurring costs before buying a resale or pre-construction condo in Canada.",
+    published: "December 2, 2026",
+    readTime: "13 min read",
+    introduction: "A condo can offer a home in a shared building or community, but the purchase price is only one part of the decision. Owners also share responsibility for common property, follow the corporation's governing documents and contribute to ongoing costs. Before comparing listings, look beyond the monthly fee: find out what it covers, what major work is coming, how it may be funded and which costs remain yours. The details differ by province, so treat Ontario and British Columbia examples as local guidance—not a Canada-wide rule.",
+    sections: [
+      {
+        heading: "What Does Buying a Condo Mean in Canada?",
+        body: [
+          "A condominium is a form of ownership, not a particular building style. You own an individual unit and share rights and responsibilities in common elements or property, such as a roof, hallways, elevators, landscaping, parking areas or recreation facilities. A condominium corporation or strata corporation manages shared property and costs. The exact ownership boundaries and repair duties are set out in provincial law and the property's legal documents.",
+          "That shared arrangement changes the buying process. Along with checking the unit itself, you are evaluating the corporation's budget, maintenance decisions, insurance, rules and ability to plan for future repairs. A well-kept lobby or an attractive amenity room cannot tell you whether the roof, plumbing or elevator has a realistic funding plan. The seller's asking price and advertised monthly fee are useful starting points, not a substitute for document review."
+        ],
+        sourceLinks: [
+          { label: "Condominium Authority of Ontario: How condos work", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/how-condos-work/" },
+          { label: "Condominium Authority of Ontario: Buying a condo", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/buying-a-condo/" },
+        ],
+      },
+      {
+        heading: "Condo Fees: What Your Monthly Payment Covers",
+        body: [
+          "Condo fees—often called common expenses in Ontario and strata fees in British Columbia—fund the corporation's shared obligations. Depending on the building and budget, that can include routine maintenance, cleaning, landscaping, snow removal, management, shared utilities, insurance and contributions to a reserve or contingency fund. The fee is not a personal maintenance plan for everything inside your unit, and the same service is not included in every building.",
+          "Check the current budget and ask which utilities, parking, storage, amenities and services are included. Then compare the unit's monthly contribution with the fee-allocation formula in the declaration, unit entitlement or other governing documents. A larger unit or one with a different allocation may pay a different share. Fees can change as costs, insurance premiums, utility prices and reserve contributions change; a low starting fee is not automatically a bargain."
+        ],
+        table: {
+          caption: "Questions to ask when comparing condo fees",
+          headers: ["Cost or service", "What to verify"],
+          rows: [
+            ["Building operations", "Are cleaning, management, landscaping, snow removal or security included in the budget?"],
+            ["Utilities and amenities", "Which utilities are included, and are parking, storage, a pool or a fitness room part of the fee?"],
+            ["Insurance and repairs", "What does the corporation insure, and how are common repairs and deductibles handled?"],
+            ["Long-term work", "How much is budgeted for the reserve fund, and does the current study support that contribution?"],
+          ],
+        },
+        sourceLinks: [
+          { label: "Condominium Authority of Ontario: Common expenses", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/common-expenses/" },
+          { label: "Government of British Columbia: Budgeting and strata fees", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/budgeting-and-strata-fees" },
+        ],
+      },
+      {
+        heading: "Reserve Funds, Depreciation Reports and Special Assessments",
+        body: [
+          "A reserve fund is meant to help pay for major repairs and replacements of shared components—not ordinary monthly bills or renovations inside an owner's unit. A reserve-fund study or depreciation report estimates the condition, timing and future cost of work, then models how contributions could meet those costs. Review the report and the corporation's adopted funding plan together. A large balance alone does not prove that the fund is adequate; compare it with the building's age, component list, project schedule and estimated costs.",
+          "The names and requirements vary. Ontario's Condominium Authority says reserve-fund studies include physical and financial analysis, with a funding projection of at least 30 years; corporations must review a study and plan future funding. In B.C., the province says strata corporations with five or more lots must obtain depreciation reports on a five-year cycle, and the report plans for common-property renewal over 30 years. Do not assume one province's study schedule or terminology applies elsewhere.",
+          "If routine fees and available funds are not enough for a major project or another shared expense, owners may face a special assessment or levy in addition to regular fees. The approval process and allocation method are jurisdiction-specific. For example, Ontario's CAO says an owner's share of a special assessment uses the same percentage as common expenses; B.C. describes a different statutory vote process. A buyer should ask whether a levy has been approved, whether a proposal is under discussion and what happens if a project estimate rises."
+        ],
+        sourceLinks: [
+          { label: "Condominium Authority of Ontario: Reserve funds", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/how-condos-work/condo-operations/reserve-funds/" },
+          { label: "Government of British Columbia: Strata depreciation reports", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/repairs-and-maintenance/depreciation-reports" },
+          { label: "Condominium Authority of Ontario: Special assessments", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/special-assessments/" },
+          { label: "Government of British Columbia: Special levies in stratas", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/special-levies" },
+        ],
+      },
+      {
+        heading: "Documents to Review Before You Make an Offer",
+        body: [
+          "Ask for the documents that explain the unit, the corporation and the building's future costs. In Ontario, a status certificate is a key resale document; the CAO says it can include the governing documents, current budget, audited financial statements, reserve-fund information, common expenses and arrears, special-assessment details, insurance and litigation information. In B.C., a Form B: Information Certificate reports items such as strata fees, amounts owing, approved levies, projected budget overruns, contingency reserve fund balance and insurance, and comes with specified supporting documents.",
+          "Read the documents as a set rather than looking for one reassuring number. Compare the reserve study's recommended contributions with the adopted budget. Check whether meeting minutes describe repeated water leaks, elevator failures, insurance claims, legal disputes, deferred work or fee increases. Confirm that a planned project is reflected in the financial plan and ask whether an amount is a firm approved levy or only a possibility. If a document is missing, outdated or unclear, ask the seller or representative to obtain it and have a lawyer familiar with local condominium law explain what it means before you waive conditions."
+        ],
+        table: {
+          caption: "A practical document review",
+          headers: ["Document", "Look for"],
+          rows: [
+            ["Status certificate (Ontario) or Form B (B.C.)", "Current fees, arrears, approved levies, financial issues, insurance, litigation and required attachments."],
+            ["Budget and financial statements", "Operating costs, actual results, reserve contributions, deficits and whether costs appear realistic."],
+            ["Reserve-fund study or depreciation report", "Major components, condition, estimated replacement timing and the funding plan."],
+            ["Minutes and notices", "Recurring repairs, proposed work, fee changes, disputes, insurance concerns and owner votes."],
+            ["Declaration, bylaws and rules", "Repair responsibilities, fee allocation, pets, rentals, renovations, parking and storage rights."],
+          ],
+        },
+        sourceLinks: [
+          { label: "Condominium Authority of Ontario: Status certificates", url: "https://www.condoauthorityontario.ca/condo-living/corporate-records/status-certificates/" },
+          { label: "Government of British Columbia: Form B information certificate", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/paperwork-for-buyers-and-sellers/form-b-information-certificate" },
+          { label: "Condominium Authority of Ontario: Meeting minutes", url: "https://www.condoauthorityontario.ca/condo-living/corporate-records/meeting-minutes/" },
+        ],
+      },
+      {
+        heading: "Budgeting for the Full Cost of Condo Ownership",
+        body: [
+          "Build a monthly budget from the costs you will actually pay, not just the mortgage and condo fee. Include property tax, your own insurance, utilities not included in the fee, and a personal allowance for unit repairs and unexpected costs. Condo fees do not normally replace property tax or owner insurance, but billing and coverage arrangements vary—confirm the details for the specific unit. If you are comparing homes, put included utilities and services on the same basis before judging which fee is lower.",
+          "Here is an illustrative monthly budget, not a quote or typical Canadian price: mortgage principal and interest of $2,300; condo fee of $560; property tax of $260; unit insurance of $65; utilities of $110; and a personal repair allowance of $150. Together these add to $3,445 per month. The actual amounts depend on the buyer, property, location, lender and service inclusions. Annual bills, repairs, a fee increase or a special levy can make cash flow uneven, so keep a separate emergency buffer."
+        ],
+        table: {
+          caption: "Hypothetical monthly condo budget",
+          headers: ["Budget item", "Illustrative amount"],
+          rows: [
+            ["Mortgage principal and interest", "$2,300"],
+            ["Condo fee", "$560"],
+            ["Property tax", "$260"],
+            ["Owner insurance", "$65"],
+            ["Utilities not included in the fee", "$110"],
+            ["Personal unit-repair allowance", "$150"],
+            ["Illustrative total", "$3,445 per month"],
+          ],
+        },
+        internalLinks: [
+          { label: "Property Taxes in Canada", href: "/search/article/property-taxes-canada" },
+          { label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" },
+          { label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" },
+        ],
+      },
+      {
+        heading: "Resale Condo or Pre-Construction Unit?",
+        body: [
+          "A resale condo has an operating history that you can investigate: budgets, financial statements, meeting records, previous repairs and current building condition. That history does not guarantee that costs will stay stable, but it gives you evidence to test the asking price and monthly fee. Arrange a unit inspection where appropriate, and make sure you understand what the inspector can and cannot assess in shared systems and common areas.",
+          "A pre-construction purchase is a contract with a developer before the building has an established operating record. Read the purchase agreement, disclosure material, proposed budget, specifications, deposit terms, closing adjustments and warranty information with a qualified local real-estate lawyer. In B.C., the provincial guidance notes that a developer provides an interim budget before purchase and has specific responsibilities while the strata is being established. Ontario's CAO buyer guide also distinguishes pre-construction steps, including interim occupancy. The rules, timelines, remedies and costs differ across provinces; do not rely on a generic online summary to interpret your contract."
+        ],
+        table: {
+          caption: "How the due diligence differs",
+          headers: ["Resale", "Pre-construction"],
+          rows: [
+            ["Review actual budgets, financial statements, reserve planning and available minutes.", "Review the contract, disclosure material, interim budget, specifications and warranty terms."],
+            ["Look for completed and upcoming repairs, fee history and approved assessments.", "Allow for construction, occupancy and final-closing details set by the contract and provincial rules."],
+            ["Inspect the unit and ask what work is planned for common elements.", "Recognize there may be no long operating history or track record of actual expenses."],
+          ],
+        },
+        sourceLinks: [
+          { label: "Condominium Authority of Ontario: Condo buyers' guide", url: "https://www.condoauthorityontario.ca/resource/condo-buyers-guide/" },
+          { label: "Government of British Columbia: New strata developments", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/new-strata-developments" },
+        ],
+      },
+      {
+        heading: "Insurance, Inspections and Building Condition",
+        body: [
+          "The corporation's insurance and your own condo policy do different jobs. The corporation's policy generally addresses insured property and liability for the corporation, while an owner's policy can protect personal belongings, improvements, personal liability and additional living expenses. The exact boundaries depend on the policy, the building's standard-unit definition, the governing documents and provincial law. Ask for the insurance summary, understand major deductibles and confirm with an insurance professional what coverage you need before closing.",
+          "A unit inspection can identify visible issues inside the suite, but it is not a substitute for reviewing records about the roof, garage, structure, elevators or shared plumbing. Ask whether the inspection scope includes the unit's accessible systems and what is outside it. Read repair reports and minutes alongside the reserve plan; if there is evidence of moisture, structural movement or repeated system failures, ask whether further specialist advice is appropriate. Keep the written inspection scope and any follow-up answers with your purchase records."
+        ],
+        internalLinks: [
+          { label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" },
+          { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" },
+        ],
+        sourceLinks: [
+          { label: "Condominium Authority of Ontario: Insurance", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/" },
+          { label: "Government of British Columbia: Strata corporation insurance", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-corporation-insurance" },
+          { label: "Government of British Columbia: Strata owner and tenant insurance", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-owner-and-tenant-insurance" },
+        ],
+      },
+      {
+        heading: "Provincial Differences: Ontario, B.C. and Elsewhere",
+        body: [
+          "Condo ownership is governed provincially, and official forms, terminology, repair duties and decision-making processes are not uniform across Canada. Ontario commonly uses terms such as condominium corporation, common expenses, reserve fund and status certificate. B.C. uses strata corporation, strata fees, contingency reserve fund and Form B; it also requires qualifying strata corporations to obtain depreciation reports. These examples help show what to ask, but a buyer in another province or territory should use that jurisdiction's legislation, regulator and current forms.",
+          "Some core questions travel well: What does the fee include? Which major repairs are expected? Does the funding plan keep pace with them? Are any levies approved or being considered? What does the corporation's insurance cover, and what must the owner insure? The documents and legal answers will vary. Confirm current requirements with the responsible provincial authority and ask a local real-estate lawyer to review documents that affect your offer or ownership obligations."
+        ],
+        table: {
+          caption: "Examples of province-specific documents and terms",
+          headers: ["Ontario example", "British Columbia example"],
+          rows: [
+            ["Status certificate describes the unit and corporation's financial and legal status.", "Form B provides current strata-lot and corporation information with specified attachments."],
+            ["Reserve-fund study estimates major repair and replacement needs and a future funding plan.", "Depreciation report forecasts shared-property repair and renewal needs over 30 years."],
+            ["Common expenses and special-assessment shares follow the corporation's governing documents and applicable law.", "Strata fees, contingency reserve contributions and special levies follow B.C. legislation and strata documents."],
+          ],
+        },
+      },
+      {
+        heading: "A Practical Condo-Buying Checklist",
+        body: [
+          "Before you commit, make sure your offer timeline leaves room to review the documents and ask follow-up questions. Do not treat a seller's description, a management summary or a single balance-sheet figure as a complete picture. If the answers raise concerns, seek advice before removing conditions or signing a binding agreement."
+        ],
+        checklist: {
+          heading: "Questions to answer before buying",
+          items: [
+            "What exactly does the monthly fee include, and which expenses are billed separately?",
+            "What do the current budget and recent financial statements say about operating costs and reserve contributions?",
+            "Which major repairs are forecast, and does the funding plan address their timing and estimated cost?",
+            "Are special assessments approved, proposed or discussed in meeting records?",
+            "Do the rules, declaration or bylaws affect pets, rentals, renovations, parking or storage?",
+            "What insurance does the corporation carry, what are the deductibles, and what owner coverage is needed?",
+            "Have a local real-estate lawyer review the status certificate, Form B or equivalent documents and the purchase agreement.",
+          ],
+        },
+      },
+      {
+        heading: "Conclusion",
+        body: "A sound condo purchase depends on more than finding a fee that fits today's budget. Compare the services included, the corporation's financial plan, upcoming repairs, insurance and the rules that govern the unit. Then add property tax, utilities, owner insurance, closing costs and a buffer for future changes. Because condominium law and documents differ by province, verify the specific requirements for the property and get local professional advice where the decision turns on legal or technical details."
+      }
+    ],
+    faqs: [
+      { question: "What do condo fees usually cover in Canada?", answer: "They commonly fund shared operating costs, maintenance, management, insurance and contributions toward major future repairs. Which utilities or amenities are included depends on the building's budget and governing documents, so check the specific unit rather than assuming a standard package." },
+      { question: "How can I tell whether condo fees are too high or too low?", answer: "Compare what the fee includes, the unit's allocation, recent budgets and financial statements, insurance costs, reserve contributions and forecast repairs. A low fee can reflect fewer included services or inadequate planning; a higher fee can fund services or reserves. The number alone does not establish value." },
+      { question: "What should I look for in a condo reserve fund study?", answer: "Review the component inventory, condition and estimated replacement timing, cost assumptions, current fund position and recommended funding plan. Compare the adopted budget with the plan and ask how any gap or major upcoming work will be handled." },
+      { question: "What is a special assessment, and can it happen after I buy?", answer: "It is an additional charge to owners for a shared expense not covered by the regular budget or available funds. It can be approved after a purchase if an unexpected cost or funding shortfall arises. Approval rules and each owner's share depend on provincial law and the corporation's documents." },
+      { question: "What documents should I review before buying a resale condo?", answer: "Request the applicable status certificate, Form B or local equivalent, governing documents, budget, financial statements, reserve study or depreciation report, insurance information and available meeting minutes. Have a local condominium lawyer review documents that affect your purchase." },
+      { question: "What is the difference between an Ontario status certificate and a B.C. Form B?", answer: "They are province-specific information documents. Ontario's status certificate summarizes information about the unit and condominium corporation, while B.C.'s Form B reports prescribed strata-lot and strata-corporation details and includes required attachments. They are not interchangeable, and requirements can change." },
+      { question: "What extra costs should I budget for when buying a condo?", answer: "Beyond the mortgage and condo fee, consider property tax, owner insurance, utilities not included, unit repairs, legal and inspection costs, applicable transfer taxes, closing adjustments and moving costs. A special levy or future fee increase is also a risk to understand, not a fixed cost you can predict exactly." },
+      { question: "Is buying a pre-construction condo different from buying a resale condo?", answer: "Yes. A pre-construction purchase involves a developer contract, disclosure and proposed budgets, and may have occupancy or closing steps set by local law and the agreement. A resale purchase offers an operating history to review. In either case, have the relevant documents reviewed by a local real-estate lawyer." },
+    ],
+    sources: [
+      { name: "Condominium Authority of Ontario: Buying a condo", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/buying-a-condo/" },
+      { name: "Condominium Authority of Ontario: Condo buyers' guide", url: "https://www.condoauthorityontario.ca/resource/condo-buyers-guide/" },
+      { name: "Condominium Authority of Ontario: Common expenses", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/common-expenses/" },
+      { name: "Condominium Authority of Ontario: Reserve funds", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/how-condos-work/condo-operations/reserve-funds/" },
+      { name: "Condominium Authority of Ontario: Special assessments", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/special-assessments/" },
+      { name: "Condominium Authority of Ontario: Status certificates", url: "https://www.condoauthorityontario.ca/condo-living/corporate-records/status-certificates/" },
+      { name: "Condominium Authority of Ontario: Meeting minutes", url: "https://www.condoauthorityontario.ca/condo-living/corporate-records/meeting-minutes/" },
+      { name: "Condominium Authority of Ontario: Insurance", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/" },
+      { name: "Government of British Columbia: Budgeting and strata fees", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/budgeting-and-strata-fees" },
+      { name: "Government of British Columbia: Form B information certificate", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/paperwork-for-buyers-and-sellers/form-b-information-certificate" },
+      { name: "Government of British Columbia: Strata depreciation reports", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/repairs-and-maintenance/depreciation-reports" },
+      { name: "Government of British Columbia: Special levies in stratas", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/special-levies" },
+      { name: "Government of British Columbia: New strata developments", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/new-strata-developments" },
+      { name: "Government of British Columbia: Strata corporation insurance", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-corporation-insurance" },
+      { name: "Government of British Columbia: Strata owner and tenant insurance", url: "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-owner-and-tenant-insurance" },
+    ],
+    related: [
+      { title: "Closing Costs When Buying a House in Canada: A Complete Guide", slug: "closing-costs-buying-house-canada" },
+      { title: "Property Taxes in Canada Explained: How They Are Calculated and What Homeowners Pay", slug: "property-taxes-canada" },
+      { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" },
+      { title: "Home Inspection Guide in Canada: What Buyers Need to Know", slug: "home-inspection-guide-canada" },
+    ]
+  },
 };
 
 export function generateStaticParams() {

@@ -160,6 +160,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["mortgage-renewal-canada", "Mortgage Renewal in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Prepare for mortgage renewal in Canada by comparing offers, negotiating terms, understanding switches and reviewing costs before maturity.", ["mortgage renewal Canada", "when to renew mortgage in Canada", "mortgage renewal process Canada", "switch mortgage lenders at renewal Canada", "mortgage renewal vs refinancing"]],
   ["heloc-canada", "Home Equity Line of Credit in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Understand how a Canadian HELOC works, including eligibility, borrowing limits, costs, repayment choices and risks before borrowing against home equity.", ["HELOC Canada", "home equity line of credit Canada", "how does a HELOC work", "HELOC eligibility Canada", "HELOC borrowing limit", "HELOC interest rates", "HELOC repayment", "HELOC risks"]],
   ["property-taxes-canada", "Property Taxes in Canada Explained: How They Are Calculated and What Homeowners Pay", "mortgages-home-loans", "Understand how Canadian property taxes are assessed and calculated, why bills differ by location, how to pay them and where to find relief or challenge an assessment.", ["property taxes in Canada", "how property taxes are calculated", "Canadian property tax rates", "property assessment Canada", "property tax bill Canada", "property tax appeal Canada"]],
+  ["buying-a-condo-canada", "Buying a Condo in Canada: Condo Fees, Reserve Funds and Hidden Costs to Check", "property", "Compare condo fees, reserve planning, building records and recurring costs before buying a resale or pre-construction condo in Canada.", ["buying a condo in Canada", "condo fees Canada", "condo reserve fund", "condo status certificate", "Form B strata certificate", "special assessment condo", "condo buying checklist"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -181,6 +182,7 @@ const publishedReadTimes: Record<string, string> = {
   "mortgage-renewal-canada": "13 min read",
   "heloc-canada": "13 min read",
   "property-taxes-canada": "14 min read",
+  "buying-a-condo-canada": "13 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -199,8 +201,8 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const publishedAt = slug === "buying-a-condo-canada" ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = slug === "buying-a-condo-canada" ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
@@ -289,6 +291,31 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/annual-property-tax/property-tax-deferment-program/eligibility",
       "https://www.ontario.ca/page/senior-homeowners-property-tax-grant",
       "https://www.gov.mb.ca/finance/tao/hatc.html",
+    ];
+  }
+  if (slug === "buying-a-condo-canada") {
+    brief.seoTitle = "Buying a Condo in Canada: Fees, Reserve Funds and Hidden Costs";
+    brief.metaDescription = "Buying a condo in Canada? Learn how fees, reserve funds, special assessments, status documents and hidden ownership costs vary by province.";
+    brief.questions = ["What do condo fees usually cover in Canada?", "How can I tell whether condo fees are too high or too low?", "What should I look for in a condo reserve fund study?", "What is a special assessment, and can it happen after I buy?", "What documents should I review before buying a resale condo?", "What is the difference between an Ontario status certificate and a B.C. Form B?", "What extra costs should I budget for when buying a condo?", "Is buying a pre-construction condo different from buying a resale condo?"];
+    brief.outline = ["Understand shared ownership, common elements and owner responsibilities", "Compare monthly fees with the services and utilities they include", "Review reserve-fund studies, depreciation reports and planned repairs", "Check for special assessments, insurance gaps and building risks", "Read the right resale or pre-construction documents for your province", "Budget for closing costs and the full monthly cost of ownership"];
+    brief.internalLinks = ["/search/article/closing-costs-buying-house-canada", "/search/article/property-taxes-canada", "/search/article/first-time-home-buyer-guide-canada", "/search/article/home-inspection-guide-canada", "/search/article/home-insurance-canada", "/search/article/understanding-mortgages-canada"];
+    brief.sources = [
+      "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/buying-a-condo/",
+      "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/how-condos-work/",
+      "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/common-expenses/",
+      "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/how-condos-work/condo-operations/reserve-funds/",
+      "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/special-assessments/",
+      "https://www.condoauthorityontario.ca/condo-living/corporate-records/status-certificates/",
+      "https://www.condoauthorityontario.ca/condo-living/corporate-records/meeting-minutes/",
+      "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/budgeting-and-strata-fees",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/special-levies",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/paperwork-for-buyers-and-sellers/form-b-information-certificate",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/repairs-and-maintenance/depreciation-reports",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-corporation-insurance",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/operating-a-strata/finances-and-insurance/strata-owner-and-tenant-insurance",
+      "https://www2.gov.bc.ca/gov/content/housing-tenancy/strata-housing/renting-buying-selling/buying-and-selling-strata/new-strata-developments",
+      "https://www.condoauthorityontario.ca/resource/condo-buyers-guide/",
     ];
   }
   if (slug === "home-insulation-guide") {
