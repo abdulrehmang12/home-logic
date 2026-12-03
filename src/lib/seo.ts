@@ -18,9 +18,74 @@ if (parsedSiteUrl.origin !== canonicalOrigin) {
 }
 
 export const siteBaseUrl = new URL(canonicalOrigin);
+export const organizationId = canonicalUrl("/#organization");
+export const websiteId = canonicalUrl("/#website");
 
 export function canonicalUrl(pathname: string): string {
   return new URL(pathname, siteBaseUrl).toString();
+}
+
+export function organizationJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": organizationId,
+    name: "Home Logic",
+    url: canonicalUrl("/"),
+  };
+}
+
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": websiteId,
+    name: "Home Logic",
+    url: canonicalUrl("/"),
+    publisher: { "@id": organizationId },
+  };
+}
+
+export function collectionPageJsonLd(page: {
+  name: string;
+  description: string;
+  url: string;
+  citations?: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: page.name,
+    description: page.description,
+    url: page.url,
+    isPartOf: { "@id": websiteId },
+    publisher: { "@id": organizationId },
+    ...(page.citations?.length ? { citation: page.citations } : {}),
+  };
+}
+
+export function articleJsonLd(article: {
+  headline: string;
+  description: string;
+  url: string;
+  datePublished?: string;
+  dateModified?: string;
+  image?: string;
+  citations?: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.headline,
+    description: article.description,
+    mainEntityOfPage: article.url,
+    author: { "@id": organizationId },
+    publisher: { "@id": organizationId },
+    ...(article.datePublished ? { datePublished: article.datePublished } : {}),
+    ...(article.dateModified ? { dateModified: article.dateModified } : {}),
+    ...(article.image ? { image: article.image } : {}),
+    ...(article.citations?.length ? { citation: article.citations } : {}),
+  };
 }
 
 export function breadcrumbJsonLd(items: { name: string; url: string }[]) {

@@ -5,9 +5,15 @@ import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
+import { ArticleResearchNotes } from "@/components/article-research-notes";
+import { CashToCloseCalculator } from "@/components/interactive/cash-to-close-calculator";
+import { LoanComparisonCalculator } from "@/components/interactive/loan-comparison-calculator";
+import { MortgageScenarioCalculator } from "@/components/interactive/mortgage-scenario-calculator";
+import { RenovationPaybackCalculator } from "@/components/interactive/renovation-payback-calculator";
 import { notFound } from "next/navigation";
 import { categories, publishedEntries } from "@/data/editorial";
-import { breadcrumbJsonLd, canonicalMetadata, canonicalUrl, faqPageJsonLd, serializeJsonLd, siteBaseUrl } from "@/lib/seo";
+import { articleResearchMethodology, articleResearchNotes } from "@/data/article-research-notes";
+import { articleJsonLd, breadcrumbJsonLd, canonicalMetadata, canonicalUrl, faqPageJsonLd, serializeJsonLd, siteBaseUrl } from "@/lib/seo";
 
 type Article = {
   title: string;
@@ -60,6 +66,18 @@ const articles: Record<string, Article> = {
           { label: "NRCan: ENERGY STAR windows, doors and skylights", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights" },
           { label: "NRCan: searchable certified product list for windows", url: "https://spl-lpi.nrcan-rncan.gc.ca/en-US/product/?page=1&product=Windows" },
         ],
+      },
+      {
+        heading: "Replacing a Roof Window or Skylight",
+        body: [
+          "A roof window or skylight is an opening in the roof assembly, so its replacement should be assessed separately from a vertical wall window or a roof-covering replacement. The unit, frame or curb, flashing and surrounding roof details all matter when investigating water entry; visible condensation or a leak does not by itself identify which component has failed.",
+          "Ask a qualified installer to identify whether the issue is the unit, flashing, roof materials or condensation, and compare a targeted repair with replacement. Confirm the exact model's Canadian performance certification, installation requirements, compatible flashing, warranty and whether related roof work is included in the written quote."
+        ],
+        sourceLinks: [
+          { label: "NRCan: ENERGY STAR windows, doors and skylights", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights" },
+          { label: "Government of Canada: planning a home renovation and comparing contractor quotes", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" }
+        ],
+        internalLinks: [{ label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" }]
       },
       {
         heading: "Understanding Roofing Materials",
@@ -127,6 +145,32 @@ const articles: Record<string, Article> = {
         ],
       },
       {
+        heading: "Compare Ways to Finance Roof and Window Work",
+        body: [
+          "Possible ways to pay may include savings, an unsecured personal loan, a home equity line of credit (HELOC) or financing arranged through a contractor. Availability and terms depend on the lender, contractor, borrower and jurisdiction; compare the written financing agreement separately from the renovation quote. Record the amount advanced, interest rate and whether it can change, required fees, payment schedule, total repayment, early-payment terms and what happens after a missed payment.",
+          "A HELOC is secured by the home. FCAC warns that failing to repay can put the home at risk, and a variable rate or interest-only payments can make repayment harder or leave the balance unpaid. A personal loan has its own costs and agreement terms. Do not compare options by monthly payment alone, assume contractor financing is the lowest-cost choice, or borrow more than the project requires. Check the lender and confirm the project scope, change-order process and payment milestones in a signed contract before work starts."
+        ],
+        table: {
+          caption: "Compare common ways to finance renovation work",
+          headers: ["Option", "Security or structure", "Potential fit", "Key trade-off to verify"],
+          rows: [
+            ["Savings", "Uses cash; no borrowing.", "The project can be paid for while retaining enough liquid funds for other expected needs.", "How much cash remains for emergencies and near-term costs; the trade-off of using savings."],
+            ["Unsecured personal loan", "Installment borrowing not secured by the home.", "A defined project cost and scheduled payments fit the budget.", "Rate, fees, total repayment, early-payment terms and payment affordability if income or expenses change."],
+            ["HELOC", "Revolving borrowing secured by the home.", "Costs arise in stages and the borrower can manage a variable rate and plan to repay principal.", "The rate can change, interest-only payments may leave principal unpaid, and missed repayment can put the home at risk."],
+            ["Contractor-arranged financing", "Creditor and structure depend on the agreement.", "Only after the actual lender, full project price and financing terms have been compared with alternatives.", "Who lends, fees, promotional-period conditions, total cost and how financing relates to the renovation contract or cancellation terms."]
+          ]
+        },
+        sourceLinks: [
+          { label: "FCAC: personal loans and comparing total borrowing costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" },
+          { label: "FCAC: HELOC features and risks", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
+          { label: "Government of Canada: home renovation planning and contracts", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" }
+        ],
+        internalLinks: [
+          { label: "Home Equity Line of Credit in Canada", href: "/search/article/heloc-canada" },
+          { label: "Personal Loans in Canada", href: "/search/article/personal-loans-canada" }
+        ]
+      },
+      {
         heading: "Repair or replace the whole assembly?",
         body: [
           "A localized window fault, such as worn weatherstripping or a hardware problem, may be repairable without replacing the frame. By contrast, repeated water entry, extensive rot or a failed sealed glass unit may call for a broader assessment. Ask the contractor to separate the repair needed now from optional efficiency upgrades so you can understand the trade-off. A new high-performance window will not correct water entering through defective flashing or a nearby wall joint unless those details are also addressed.",
@@ -191,6 +235,14 @@ const articles: Record<string, Article> = {
       {
         name: "Natural Resources Canada — Searchable product list for windows",
         url: "https://spl-lpi.nrcan-rncan.gc.ca/en-US/product/?page=1&product=Windows",
+      },
+      {
+        name: "Financial Consumer Agency of Canada — Personal loans",
+        url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html",
+      },
+      {
+        name: "Financial Consumer Agency of Canada — Home equity lines of credit",
+        url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
       },
       {
         name: "CMHC Housing Design Catalogue — Materials Guide (developed by Ha/f Climate Design)",
@@ -526,15 +578,15 @@ const articles: Record<string, Article> = {
     published: "November 12, 2026",
     readTime: "9 min read",
     introduction:
-      "House insulation slows heat loss in winter and heat gain in summer through the attic, exterior walls and foundation. In a Canadian home, where and how to add insulation depends on the climate, existing construction, air leakage, moisture control and ventilation. This guide compares common materials and explains what to check before planning an upgrade.",
+      "House insulation is installed in parts of the building envelope—such as the attic, exterior walls and foundation—to slow heat flow. There is no single best product for every house: start by identifying the area and existing assembly, then consider air leakage, moisture, ventilation, climate and installation details. This guide compares common materials and explains what to check before planning an upgrade.",
     sections: [
       {
-        heading: "Common Types of Insulation",
+        heading: "House Insulation Types and Where They Fit",
         body: [
           "Fibreglass, mineral wool, cellulose and rigid foam are among the materials used in residential construction. Their performance depends on the product, thickness, installation quality and where they are used. Some products suit open cavities, while others are used in continuous exterior assemblies or specific foundation details. A label or nominal R-value by itself does not show whether a product is appropriate for a particular wall or attic.",
           "Compare the assembly, not just the insulation: air control, moisture movement, vapour control, thermal bridging and ventilation all affect durability. In older homes, avoid disturbing unknown insulation or finishes until you understand potential hazards and have an appropriate assessment."
         ],
-        table: { caption: "Questions before choosing an insulation approach", headers: ["Location or condition", "What to assess"], rows: [["Attic", "Existing depth and condition, air leaks from below, ventilation and moisture signs"], ["Exterior wall", "Wall construction, wiring, moisture exposure and how cavities can be accessed"], ["Basement or crawlspace", "Water entry, drainage, foundation condition and whether work is interior or exterior"], ["Any older assembly", "Potential hazardous materials and safe assessment before disturbance"]] },
+        table: { caption: "Where to start when planning house insulation", headers: ["Location or condition", "What to assess first"], rows: [["Attic", "Existing depth and condition, air leaks from below, ventilation and moisture signs"], ["Exterior wall", "Wall construction, wiring, moisture exposure and how cavities can be accessed"], ["Basement or crawlspace", "Water entry, drainage, foundation condition and whether work is interior or exterior"], ["Any older assembly", "Potential hazardous materials and safe assessment before disturbance"]] },
       },
       {
         heading: "Understanding R-value",
@@ -576,14 +628,30 @@ const articles: Record<string, Article> = {
           { label: "NRCan: Climate-based insulation guidance and local requirements", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
           { label: "NRC: How model construction codes are adopted", url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system" },
           { label: "Government of Canada: Energy efficiency programs for homes", url: "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html" }
-        ]
+        ],
+        internalLinks: [{ label: "Heating, Cooling & Energy Efficiency guides", href: "/category/heating-cooling" }]
       },
       {
-        heading: "Prioritize areas without losing sight of the whole home",
+        heading: "Use comfort and moisture signs to prioritize assessment",
         body: [
-          "An attic, exterior wall, basement and crawlspace have different exposure and construction details. In an attic, a professional may look for air leakage from the rooms below, signs of roof moisture, ventilation paths and whether insulation covers the intended area. Wall work may involve wiring, plumbing, cladding and weather barriers. Basement improvements should be considered alongside water entry, foundation condition and drainage rather than treating insulation as a stand-alone layer.",
-          "A building is a system: changing one layer can alter heat flow, air movement and moisture behaviour elsewhere. An energy evaluation can help rank possible upgrades, but it is not a home inspection or approval that a product meets building code. Ask which work is measured, what recommendations assume, and whether separate structural, electrical, hazardous-material or permit review is needed. Compare the expected disruption and maintenance needs as well as the thermal performance claimed for a product."
+          "Before asking for an insulation quote, sketch which rooms or surfaces feel cold, drafty or damp and note when the symptoms appear, the weather, ventilation or fan use, and any recent water events. This record helps focus an assessment but does not diagnose a defect. Do not use one infrared image or temperature reading as proof that insulation is missing; weather, sunlight, air movement and measurement conditions affect what it shows.",
+          "Use a symptom to choose what to investigate, not to choose a material. NRCan treats a house as a system, and Health Canada advises identifying and resolving moisture sources; insulation alone may not address the underlying problem."
         ],
+        table: {
+          caption: "From a home comfort or moisture sign to the next assessment",
+          headers: ["What you notice", "What to investigate first", "Do not assume"],
+          rows: [
+            ["Water stains, damp materials or mould-like growth", "Identify the moisture source and assess the condition of the assembly before planning insulation.", "Adding insulation will fix the source or that a damp area is ready to enclose."],
+            ["Drafts or cold spots near an attic hatch or ceiling", "Ask about air-leak paths, existing insulation, roof-moisture signs and ventilation as part of the same assessment.", "One cold surface proves insulation is missing or that more insulation alone is appropriate."],
+            ["A cold basement or crawlspace", "Check water entry, drainage and foundation condition, then the specific assembly and proposed interior or exterior approach.", "The issue is only insulation level and moisture control can be ignored."],
+            ["Uneven room temperatures or high energy bills", "Record which rooms and conditions are affected; consider the envelope and mechanical systems in a whole-home energy evaluation.", "A symptom alone predicts a specific retrofit, energy saving or payback."]
+          ]
+        },
+        sourceLinks: [
+          { label: "NRCan: Keeping the heat in — retrofit and moisture guidance", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
+          { label: "Health Canada: Addressing moisture and mould in your home", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }
+        ],
+        internalLinks: [{ label: "Home Inspection Guide in Canada", href: "/search/article/home-inspection-guide-canada" }]
       },
       {
         heading: "Plan safely in an older home",
@@ -600,13 +668,6 @@ const articles: Record<string, Article> = {
           "After the project, pay attention to changes in indoor comfort, odours, condensation and moisture. If new symptoms appear, document when they occur and contact the contractor or an appropriate building professional. Avoid making another layer of changes until the cause is understood; an insulation improvement can change air movement and drying potential. If you are considering incentives or financing, verify current eligibility, application timing and approved-work requirements directly with the program administrator before signing or starting work."
         ],
         checklist: { heading: "Insulation project records", items: ["Save product names, specifications and installation details.", "Keep before-and-after photos and contractor invoices.", "Record permit and inspection information where applicable.", "Note any areas not completed or changes approved during the work.", "Verify any incentive terms with its administrator before relying on reimbursement."] },
-      },
-      {
-        heading: "Map comfort and moisture patterns before choosing a project",
-        body: [
-          "Before requesting an assessment, sketch the rooms and note where drafts, cold surfaces, condensation or uneven temperatures occur. Add when the issue appears, the weather, ventilation or fan use and whether a door was open or closed. A recurring problem at one exterior wall may call for a different investigation from a whole-home issue. This record helps a professional focus on the building details rather than starting with a product recommendation.",
-          "Do not use an infrared image or a single temperature reading as proof that insulation is missing; surface readings can be affected by weather, sunlight, air movement and measurement conditions. Ask the assessor what the observation can and cannot establish, whether further inspection is needed and how findings translate into a scoped project. If active water entry, mould-like growth or a safety concern is present, address that condition with the appropriate professional before enclosing the area with new insulation."
-        ],
       },
     ],
     faqs: [
@@ -640,6 +701,10 @@ const articles: Record<string, Article> = {
         url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system",
       },
       {
+        name: "Health Canada — Addressing moisture and mould in your home",
+        url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html",
+      },
+      {
         name: "Government of Canada — Energy efficiency for homes and program directory",
         url: "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html",
       },
@@ -650,6 +715,45 @@ const articles: Record<string, Article> = {
       { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" },
     ],
   },
+};
+
+const introductionHeadings: Record<string, string> = {
+  "window-roof-replacement": "Start with the failed component and scope",
+  "smart-home-repair": "Check compatibility before repair",
+  "home-heating-guide": "Match the system to the home and climate",
+  "home-insulation-guide": "Treat the assembly, not R-value alone",
+  "first-time-home-buyer-guide-canada": "Start with budget and conditions",
+  "understanding-mortgages-canada": "Compare the complete mortgage offer",
+  "home-inspection-guide-canada": "Know what an inspection can establish",
+  "personal-loans-canada": "Identify the product and total cost",
+  "home-insurance-canada": "Start with the policy, not a coverage label",
+  "car-insurance-canada": "Check the rules where the vehicle is registered",
+  "tenant-insurance-guide-canada": "Separate tenant coverage from the building policy",
+  "home-maintenance-checklist-canada": "Prioritize the home's risks",
+  "bathroom-renovation-planning-canada": "Define scope before choosing finishes",
+  "debt-consolidation-canada": "Compare repayment, not monthly payment",
+  "closing-costs-buying-house-canada": "Estimate cash to close for this property",
+  "mortgage-renewal-canada": "Start with maturity date and remaining balance",
+  "heloc-canada": "Start with borrowing purpose and repayment plan",
+  "property-taxes-canada": "Read the notice by component",
+  "buying-a-condo-canada": "Evaluate the corporation as well as the unit",
+  "property-line-disputes-canada": "Establish what is known about the boundary",
+};
+
+const calculatorTypes: Record<
+  string,
+  "cashToClose" | "mortgageScenario" | "loanComparison" | "renovationPayback"
+> = {
+  "closing-costs-buying-house-canada": "cashToClose",
+  "first-time-home-buyer-guide-canada": "cashToClose",
+  "understanding-mortgages-canada": "mortgageScenario",
+  "mortgage-renewal-canada": "mortgageScenario",
+  "personal-loans-canada": "loanComparison",
+  "debt-consolidation-canada": "loanComparison",
+  "window-roof-replacement": "renovationPayback",
+  "home-heating-guide": "renovationPayback",
+  "home-insulation-guide": "renovationPayback",
+  "bathroom-renovation-planning-canada": "renovationPayback",
 };
 
 type Props = {
@@ -665,6 +769,22 @@ const expansionArticles: Record<string, Article> = {
     readTime: "14 min read",
     introduction: "Buying a first home is a sequence of decisions, not just a mortgage application. You will need to decide what fits your household, plan for the down payment and other cash costs, arrange financing, evaluate a specific property, understand the purchase agreement and prepare for closing. The legal process, taxes, forms and available programs differ by province or territory. This guide is a starting point for organizing those decisions; confirm current rules and contract terms with the authorities and professionals responsible for your transaction.",
     sections: [
+      {
+        heading: "The First-Time Home-Buying Process in Canada",
+        body: "A first purchase can be organized into these steps, but program eligibility, legal documents and offer deadlines depend on your circumstances and jurisdiction.",
+        checklist: {
+          heading: "A practical home-buying sequence",
+          items: [
+            "Set a personal budget for monthly ownership costs and cash needed at closing.",
+            "Review your down-payment funds and check whether federal or local buyer programs may apply.",
+            "Compare mortgage options and get a pre-approval, understanding that it is not final approval.",
+            "Search for a suitable property and investigate its condition, documents and location.",
+            "Review the offer, conditions and deadlines with the appropriate professionals before signing.",
+            "Complete financing, inspection and legal due diligence, then arrange funds and insurance for closing.",
+            "After possession, organize home records, services and a maintenance plan."
+          ]
+        }
+      },
       {
         heading: "Decide whether homeownership fits your plans",
         body: [
@@ -691,7 +811,8 @@ const expansionArticles: Record<string, Article> = {
         body: [
           "A mortgage payment is only one part of owning a home. Estimate property tax, home insurance, electricity and other utilities, heating, condominium or strata fees where applicable, transportation, regular maintenance and repairs. Some costs are billed monthly, some annually and others arrive unexpectedly. Use actual local tax information, utility estimates and insurance quotations where available instead of assuming a national average.",
           "Keep purchase-day funds separate from the money you will need after possession. Closing costs may include legal or notarial services, registration, property or land transfer taxes where applicable, inspections, appraisal, title-related charges, adjustments for prepaid taxes or utilities, and moving or service connection costs. Which costs apply and when they are due depends on the property, lender, province or territory, and municipality.",
-          "For example, a buyer may have enough saved for the planned down payment but not enough for the deposit timing, legal bill, applicable transfer tax, moving costs and an early repair. A cash-to-close worksheet can reveal that gap before an offer is made. Ask each professional for a current estimate and keep a contingency appropriate to your circumstances; do not rely on one general percentage as a quote for your transaction."
+          "For example, a buyer may have enough saved for the planned down payment but not enough for the deposit timing, legal bill, applicable transfer tax, moving costs and an early repair. A cash-to-close worksheet can reveal that gap before an offer is made. Ask each professional for a current estimate and keep a contingency appropriate to your circumstances; do not rely on one general percentage as a quote for your transaction.",
+          "A starting calculation for funds still due at closing is: agreed down payment minus the deposit credited toward the purchase under the agreement, plus closing costs and adjustments still unpaid by closing. Hypothetical example: a $50,000 down payment minus a $15,000 credited deposit plus $10,000 in verified unpaid closing costs and adjustments leaves $45,000 due at closing. Keep moving and setup costs, and the cash you plan to retain after possession, separate. Do not subtract a rebate unless your eligibility, amount and timing are confirmed."
         ],
         table: {
           caption: "Cash-to-close planning worksheet",
@@ -708,6 +829,10 @@ const expansionArticles: Record<string, Article> = {
         },
         sourceLinks: [
           { label: "FCAC: Buying a home and common closing-cost categories", url: "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html" }
+        ],
+        internalLinks: [
+          { label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" },
+          { label: "Property Taxes in Canada", href: "/search/article/property-taxes-canada" }
         ]
       },
       {
@@ -725,8 +850,8 @@ const expansionArticles: Record<string, Article> = {
         heading: "Check federal programs and provincial or territorial differences",
         body: [
           "Federal savings programs have eligibility, contribution, withdrawal and reporting rules. The First Home Savings Account (FHSA) is a registered plan: eligible contributions are generally deductible and qualifying withdrawals for a qualifying first home are tax-free, subject to CRA rules and participation limits. The CRA currently lists first-year participation room of $8,000 and a lifetime limit of $40,000; room depends on when an account is opened and what has already been contributed or transferred. Check your CRA account and current CRA guidance before contributing or withdrawing.",
-          "The Home Buyers' Plan (HBP) allows an eligible participant to withdraw from an RRSP for a qualifying home. As checked on November 29, 2026, the CRA lists a withdrawal limit of $60,000 and temporary repayment relief for first withdrawals made from January 1, 2026, through December 31, 2028. HBP withdrawals are not a grant: amounts generally have to be repaid under the program rules, and amounts not repaid as required may have tax consequences. FHSA and HBP eligibility use their own definitions and conditions; CRA says both may be used for the same home only when the requirements for each are met.",
-          "The CRA also offers a first-time home buyers' GST/HST rebate for eligible newly built or substantially renovated homes bought or built for use as a primary residence. As checked on November 29, 2026, the federal rebate can cover up to the GST or federal part of the HST paid, to a maximum of $50,000, for an eligible home valued at $1 million or less. It is reduced for homes valued above $1 million and below $1.5 million, and is unavailable at $1.5 million or more. Eligibility depends on the buyer, home, agreement and construction dates, and application route. The CRA also describes a separate Ontario provincial HST rebate with its own conditions. Do not assume a resale home qualifies or that a rebate will be credited at closing; confirm the current rules and purchase-specific application process with the CRA and builder before including it in a cash-to-close estimate.",
+          "The Home Buyers' Plan (HBP) allows an eligible participant to withdraw from an RRSP for a qualifying home. As checked on December 3, 2026, the CRA lists a withdrawal limit of $60,000 and temporary repayment relief for first withdrawals made from January 1, 2026, through December 31, 2028. HBP withdrawals are not a grant: amounts generally have to be repaid under the program rules, and amounts not repaid as required may have tax consequences. FHSA and HBP eligibility use their own definitions and conditions; CRA says both may be used for the same home only when the requirements for each are met.",
+          "The CRA also offers a first-time home buyers' GST/HST rebate for eligible newly built or substantially renovated homes bought or built for use as a primary residence. As checked on December 3, 2026, the federal rebate can cover up to the GST or federal part of the HST paid, to a maximum of $50,000, for an eligible home valued at $1 million or less. It is reduced for homes valued above $1 million and below $1.5 million, and is unavailable at $1.5 million or more. Eligibility depends on the buyer, home, agreement and construction dates, and application route. The CRA also describes a separate Ontario provincial HST rebate with its own conditions. Do not assume a resale home qualifies or that a rebate will be credited at closing; confirm the current rules and purchase-specific application process with the CRA and builder before including it in a cash-to-close estimate.",
           "Provinces and territories may have their own first-buyer tax relief or other programs, each with separate definitions, property conditions, deadlines and application steps. Land or property transfer taxes and registration charges also differ by jurisdiction, and some municipalities have additional charges. A program described as ‘first-time buyer’ may not use the same definition as the federal FHSA or HBP. Verify the current program with the relevant provincial, territorial or municipal government before including it in your budget."
         ],
         sourceLinks: [
@@ -761,7 +886,8 @@ const expansionArticles: Record<string, Article> = {
           { label: "FCAC: Getting pre-approved for a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" },
           { label: "FCAC: Preparing to get a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html" },
           { label: "FCAC: Choosing a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" }
-        ]
+        ],
+        internalLinks: [{ label: "Understanding Mortgages in Canada", href: "/search/article/understanding-mortgages-canada" }]
       },
       {
         heading: "Search for a home and evaluate the property",
@@ -773,6 +899,10 @@ const expansionArticles: Record<string, Article> = {
         sourceLinks: [
           { label: "CMHC: Homebuying Step by Step guide and inspection resources", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying" },
           { label: "CMHC: Condominium buyer's guide", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/condominium" }
+        ],
+        internalLinks: [
+          { label: "Buying a Condo in Canada", href: "/search/article/buying-a-condo-canada" },
+          { label: "Property Line Disputes in Canada", href: "/search/article/property-line-disputes-canada" }
         ]
       },
       {
@@ -1131,7 +1261,7 @@ const expansionArticles: Record<string, Article> = {
     title: "Personal Loans in Canada: A Complete Guide", category: "PERSONAL LOANS & FINANCING", description: "How personal loans work, which costs to compare and what to ask before accepting a borrowing offer in Canada.", published: "November 13, 2026", readTime: "9 min read",
     introduction: "Personal borrowing can take several forms, and the product name alone does not tell you the full cost or risk. Compare the amount you receive, the total amount you must repay, fees, payment schedule, rate-change terms and whether an asset secures the debt. This Canadian guide provides a practical offer-review worksheet and explains where protections may differ between federally regulated banks and provincially or territorially regulated lenders. It is general education, not a recommendation to borrow.",
     sections: [
-      { heading: "Choose the product type you are actually comparing", body: ["An instalment loan usually provides a set amount that is repaid on a schedule. A line of credit is reusable up to an approved limit; interest is generally charged on the amount borrowed, and the rate is commonly variable. Credit cards, retail financing, overdraft protection and payday loans have different pricing and legal rules. Compare like with like and read the agreement for the specific product rather than assuming that every form of credit works as a personal instalment loan.", "Secured credit is backed by an asset, such as a vehicle or home; unsecured credit is not secured by a specific asset. Security can affect the lender's remedies and the borrower's risk if payments stop. It does not guarantee a lower cost, and pledging a home or vehicle can put that property at risk."] },
+      { heading: "Choose the product type you are actually comparing", body: ["FCAC notes that lenders may also call a personal loan a long-term financing plan, instalment loan or consumer loan. These labels do not tell you every contract term: check whether the offer is a fixed-amount instalment loan, a revolving line of credit or another product, then review its repayment rules. A line of credit is reusable up to an approved limit; interest is generally charged on the amount borrowed, and the rate is commonly variable. Credit cards, retail financing, overdraft protection and payday loans have different pricing and legal rules.", "Secured credit is backed by an asset, such as a vehicle or home; unsecured credit is not secured by a specific asset. Security can affect the lender's remedies and the borrower's risk if payments stop. It does not guarantee a lower cost, and pledging a home or vehicle can put that property at risk."], sourceLinks: [{ label: "FCAC: personal loans and common product names", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }], internalLinks: [{ label: "Home Equity Line of Credit in Canada", href: "/search/article/heloc-canada" }] },
       {
         heading: "Compare borrowing options in Canada",
         body: "The options below serve different needs and have different repayment rules. Compare the written terms and your ability to repay; no option is right for everyone.",
@@ -1151,7 +1281,24 @@ const expansionArticles: Record<string, Article> = {
           { label: "FCAC: credit counselling and debt management plans", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
         ],
       },
-        { heading: "Compare the full cost and repayment terms", body: ["A payment that looks manageable can still result in a larger total cost if repayment lasts longer or fees apply. Ask for the amount advanced, interest-rate basis, whether the rate can change, payment amount and dates, total scheduled repayment, all fees, optional products, missed-payment consequences and early-repayment rules. Confirm which amounts are included in any quoted annual percentage or cost-of-borrowing disclosure; applicable disclosure requirements depend on the lender, product and jurisdiction.", "Hypothetical offer comparison: suppose one lender offers a shorter repayment schedule with a higher regular payment, while another offers a longer schedule with a lower payment and more interest over time. These are illustrative terms only, not market quotes. To compare, write down each offer's amount received, all payments, compulsory fees and total repayment, then check whether the payment fits your budget if income or expenses change.", "Numerical example (hypothetical only): if a borrower receives $10,000 and repays it over 24 months at a fixed 12% nominal annual interest assumption applied monthly to the declining balance, the calculated payment is about $470.73 per month. Twenty-four payments total about $11,297.63, or about $1,297.63 above principal. If a separate $100 fee is paid upfront and is not financed, the borrower's combined outlay is about $11,397.63. This assumes equal monthly payments, no other charges and no missed or late payments; it is not a lender offer or a representation of a typical rate. A longer term can reduce each payment while increasing the number of interest-bearing months, and fees add cost even when the advertised payment is unchanged."],
+        {
+          heading: "Longer Personal-Loan Terms: Compare Payment and Total Cost",
+          body: [
+            "A longer repayment term can lower each scheduled payment while increasing the total interest or fees paid over the life of the loan. There is no single term that is right for every borrower or offer. Compare the total amount repayable, not just the monthly amount, and check whether the rate is fixed or variable, whether fees are included, and whether the agreement allows extra or early payments without a charge.",
+            "Before accepting a long-term offer, confirm the lender's legal name, the amount you will receive, the payment schedule and all required costs in the written disclosure. Check that the payment remains manageable alongside essential expenses and that the repayment period does not outlast the reason for borrowing. FCAC's personal-loan guidance explains that product names and terms vary; verify the terms of the specific agreement.",
+            "Hypothetical calculation only: for an equal-payment loan of $10,000 at a fixed 12% nominal annual rate applied monthly to a declining balance, with payments at each month-end and no fees or extra payments, the approximate payment is calculated using the principal, monthly rate and number of payments. At this assumed rate, extending repayment from 24 to 36 months lowers the payment by about $138.59 a month but adds about $659.52 to total scheduled payments. Monthly amounts in the table are rounded to cents; totals use unrounded calculations, so multiplying a displayed payment may differ by a few cents. An actual lender may also adjust the final payment. This is a calculation, not a lender offer or a claim about a typical rate."
+          ],
+          table: {
+            caption: "Hypothetical $10,000 loan comparison at an assumed 12% annual rate",
+            headers: ["Term", "Approx. monthly payment", "Total scheduled payments", "Interest above principal"],
+            rows: [
+              ["24 months", "$470.73", "$11,297.63", "$1,297.63"],
+              ["36 months", "$332.14", "$11,957.15", "$1,957.15"]
+            ]
+          },
+          sourceLinks: [{ label: "FCAC: personal loans, term and total cost", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }]
+        },
+        { heading: "Compare the full cost and repayment terms", body: ["A payment that looks manageable can still result in a larger total cost if repayment lasts longer or fees apply. Ask for the amount advanced, interest-rate basis, whether the rate can change, payment amount and dates, total scheduled repayment, all fees, optional products, missed-payment consequences and early-repayment rules. Confirm which amounts are included in any quoted annual percentage or cost-of-borrowing disclosure; applicable disclosure requirements depend on the lender, product and jurisdiction.", "As a quick check for equal scheduled payments, multiply the payment by the number of payments and add mandatory fees that are not included. Compare that amount with the money actually advanced and the lender's written total-cost disclosure. A fee added to the principal changes the amount financed; this simple check does not model variable rates, late charges or early repayment. Use the worksheet below to compare equivalent offers."],
           table: { caption: "Personal borrowing offer worksheet", headers: ["Question", "Offer A", "Offer B"], rows: [["Amount actually advanced", "", ""], ["Rate and whether it can change", "", ""], ["Payment amount, frequency and term", "", ""], ["Total repayment and mandatory fees", "", ""], ["Optional insurance or add-ons", "", ""], ["Security and what happens after missed payments", "", ""], ["Early repayment, cancellation or change fees", "", ""]] } },
         { heading: "Check the lender and understand Canadian protections", body: ["Start by confirming the lender's legal name, address, contact method and regulator. Banks and other federally regulated financial institutions have federal complaint-handling requirements; other lenders may be overseen under provincial or territorial laws. OSFI supervises federally regulated institutions for financial soundness and applicable supervisory requirements; consumer-related rules are handled by other federal or provincial agencies. Licensing, interest-cost disclosures, cancellation rights and complaint routes depend on the lender and product. Use the FCAC's regulator directory or the relevant provincial/territorial authority to verify the route that applies; do not assume a single national licence covers every lender.", "Read every page before signing, including the security agreement, payment authorization and any optional creditor insurance. Ask for a copy to review without pressure. Treat guaranteed-approval promises or urgent demands for unusual advance payments as reasons to pause and independently verify the lender, not as proof of a scam by themselves."], sourceLinks: [{ label: "FCAC personal-loan disclosures and protections", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }, { label: "OSFI: what federal financial supervision covers", url: "https://www.osfi-bsif.gc.ca/en/supervision/what-it-means-be-regulated" }, { label: "FCAC: how to file a complaint with your bank", url: "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html" }, { label: "ISED: provincial and territorial consumer-protection legislation", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/complaint-roadmap/consumer-protection-legislation-canada" }] },
         { heading: "Plan for repayment and compare alternatives", body: ["Before borrowing, map the proposed payment against essential expenses and existing debt. If the purchase is not urgent, delaying it and saving toward the cost can avoid interest and fees. A personal line of credit may offer flexible access to funds, but it is revolving credit, often variable-rate, and making only the minimum or interest payment can keep the balance outstanding; compare its rate, fees, security and a realistic payoff plan with the instalment loan. A balance transfer or consolidation loan is not automatically cheaper: include transfer or setup fees and compare the total time and amount to repay, including whether an asset becomes collateral.", "If existing payments are becoming difficult, a credit counsellor can help review a budget and explain options such as a debt management plan. FCAC advises consumers to check an agency's services, fees, reputation and written terms; not-for-profit status alone is not proof that a service is suitable. If you think you may miss a payment, contact the lender early and keep notes of what was agreed. Avoid sharing banking passwords or sending sensitive identity documents through unverified channels."], sourceLinks: [{ label: "FCAC: Getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" }, { label: "FCAC: Lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" }] },
@@ -1160,6 +1307,7 @@ const expansionArticles: Record<string, Article> = {
     ],
     faqs: [
       { question: "What should I compare when shopping for a personal loan?", answer: "Compare the amount advanced, rate and rate-change terms, fees, total repayment, payment schedule, security, optional add-ons, early-repayment rules and default terms." },
+      { question: "How does a longer personal-loan term affect the cost?", answer: "It may lower each scheduled payment but can increase total interest and fees because repayment lasts longer. Compare total repayment, the rate, required fees and early-payment terms rather than choosing by monthly payment alone." },
       { question: "Is a secured loan always cheaper?", answer: "No. Cost and terms depend on the borrower, lender and product, and a secured loan can put the pledged property at risk if the debt is not repaid." },
       { question: "Are personal-loan rules the same across Canada?", answer: "No. Federal rules apply to federally regulated institutions, while other lenders and products may be governed by provincial or territorial laws. Check the regulator for the specific lender and agreement." },
       { question: "Can a lender guarantee approval before checking my details?", answer: "A claim of guaranteed approval should prompt careful verification. Do not provide sensitive information or pay a fee until you have independently confirmed the lender and reviewed the written terms." },
@@ -1167,6 +1315,7 @@ const expansionArticles: Record<string, Article> = {
     ],
     sources: [
       { name: "Financial Consumer Agency of Canada — Personal loans", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" },
+      { name: "Financial Consumer Agency of Canada — Home equity lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
       { name: "Financial Consumer Agency of Canada — Lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/loans-lines-credit.html" },
       { name: "Financial Consumer Agency of Canada — Getting help from a credit counsellor", url: "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html" },
       { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" },
@@ -1175,7 +1324,7 @@ const expansionArticles: Record<string, Article> = {
       { name: "Financial Consumer Agency of Canada — How to file a complaint with your bank", url: "https://www.canada.ca/en/financial-consumer-agency/services/complaints/file-complaint-financial-institution.html" },
       { name: "Innovation, Science and Economic Development Canada — Provincial and territorial consumer-protection legislation", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/complaint-roadmap/consumer-protection-legislation-canada" },
     ],
-    related: [{ title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
+    related: [{ title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" }, { title: "Home Equity Line of Credit in Canada", slug: "heloc-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
   "home-insurance-canada": {
     title: "Home Insurance in Canada: Complete Guide", category: "HOME INSURANCE", description: "Learn the purpose of home insurance, common coverage terms and how to review limits, exclusions and deductibles.", published: "November 13, 2026", readTime: "10 min read",
@@ -1187,7 +1336,8 @@ const expansionArticles: Record<string, Article> = {
           checklist: { heading: "Water coverage questions", items: ["Is sudden plumbing escape covered, and what exclusions apply?", "Is sewer backup included or available as an endorsement?", "How does the policy define overland water or flood?", "Are groundwater, seepage, storm surge or surface runoff treated separately?", "Does a special deductible or sub-limit apply to any water loss?", "What mitigation steps or vacancy conditions does the policy require?"] }, sourceLinks: [{ label: "FCAC home insurance coverage overview", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { label: "IBC water damage: what may be covered and excluded", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }] },
         { heading: "Compare common home insurance coverage", body: ["The table describes common coverage categories in broad terms. A policy may treat these as core sections, endorsements or exclusions, and definitions differ among insurers and provinces. Sewer backup, overland water/flood and groundwater are not interchangeable terms: check whether each risk is covered, excluded or available only by endorsement for your property. The FCAC overview and IBC coverage guidance explain common categories; your own wording and declarations determine the applicable terms."],
           table: { caption: "Coverage categories to check in your home policy", headers: ["Coverage", "What it generally covers", "Important limitations or exclusions", "What to verify in your policy"], rows: [["Dwelling/building", "The insured home structure for damage caused by covered events.", "Excluded causes, maintenance-related damage, rebuilding-cost assumptions and policy conditions may limit payment.", "Insured address, rebuilding limit, covered causes, settlement basis, exclusions and required updates after renovations."], ["Detached structures", "Structures such as a detached garage or shed may be insured under a separate building limit or category.", "Separate limits, occupancy or use conditions and exclusions may apply; not every structure or item on the property is necessarily included.", "Which structures are insured, their limits, use restrictions and whether the limit is adequate for repair or replacement."], ["Personal belongings", "Household possessions may be covered against specified insured losses, including certain theft or damage.", "Special limits, exclusions, off-premises restrictions and actual-cash-value settlement may apply to some property.", "Contents limit, item sub-limits, off-site coverage and whether settlement is replacement cost or actual cash value."], ["Additional living expenses", "Certain extra accommodation and living costs when an insured loss makes the home unfit to live in.", "Only covered losses qualify; limits, time periods and eligible increased expenses are policy-specific.", "What counts as an eligible extra expense, the applicable limit and duration, and what receipts are needed."], ["Personal liability", "Covered amounts the insured becomes legally responsible to pay for certain bodily injury or property damage to others, subject to the policy.", "Exclusions and limits apply, and business or other activities may not be covered under a standard home policy.", "Who is insured, the liability limit, major exclusions and whether household or property use affects eligibility."], ["Sewer backup", "An endorsement may cover certain damage when water backs up through sewers or drains, as defined in the wording.", "Often not included in a standard policy; availability, exclusions, special deductibles and sub-limits vary.", "Whether an endorsement is present, what backup sources it includes, and its limit, deductible and conditions."], ["Overland water/flood", "An optional coverage may respond to specified surface water entering the property, such as overflow from a body of fresh water, as defined by the insurer.", "May be unavailable or limited based on risk; storm surge, groundwater, seepage and sewer backup may be treated separately.", "The insurer's definitions of flood and overland water, covered entry routes, exclusions, deductible, limit and whether groundwater or sewer backup needs separate protection."]] } },
-        { heading: "Understand deductibles, limits and exclusions", body: ["A limit is the maximum amount payable for a covered item or loss, subject to policy terms. A deductible is the amount the insured must bear for a claim before eligible payment is calculated; a separate deductible or rule may apply to a particular loss. Ask the insurer to explain the arithmetic using the actual wording rather than relying on a generic example.", "For belongings, replacement-cost settlement may pay the cost to repair or replace eligible property under policy conditions, while actual-cash-value settlement may account for depreciation; the contract defines how each is calculated and when conditions such as replacement must be met. For the building, an insured rebuilding limit is not necessarily the same as the home's market value or municipal assessment. Ask how the insurer estimates rebuilding cost and how renovations, building materials, local labour costs and code requirements are reflected. Check sub-limits for valuables, tools, business property, watercraft or items kept off-site.", "Some water damage, maintenance issues, vacancy conditions and gradual damage may be excluded or restricted, but the exact language varies by policy. Read the declarations page for the insured property, limits, deductibles and endorsements, then read the corresponding policy wording for definitions, exclusions and conditions. Do not rely on a coverage label alone to decide whether a particular loss would be covered."], sourceLinks: [{ label: "FCAC home insurance coverage and settlement information", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { label: "IBC: Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }],
+        { heading: "What Does Dwelling Coverage Mean?", body: ["Dwelling or building coverage generally refers to the insured residence structure, subject to the causes of loss, exclusions, limits and conditions in the policy. It is not the home's market price or municipal tax assessment: IBC explains that the building limit is generally based on an estimated replacement value, which can differ from both. Personal belongings and detached structures may have separate coverage limits, and the exact definitions depend on the insurer's wording.", "For a condo or strata unit, the corporation's policy and the unit owner's policy cover different interests. Confirm how the corporation's insurance, unit improvements, contents, liability and any loss-assessment protection fit together before relying on a general description."], sourceLinks: [{ label: "IBC: Homeowners' and condo/strata coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }], internalLinks: [{ label: "Buying a Condo in Canada", href: "/search/article/buying-a-condo-canada" }] },
+        { heading: "Understand deductibles, limits and exclusions", body: ["A limit is the maximum amount payable for a covered item or loss, subject to policy terms. A deductible is the amount the insured must bear for a claim before eligible payment is calculated; a separate deductible or rule may apply to a particular loss. For a hypothetical illustration, if an insurer accepts $8,000 as the amount of an eligible covered loss and the policy applies a $1,500 deductible, $8,000 minus $1,500 leaves $6,500 before any sub-limit or settlement adjustment. This is arithmetic, not a payout prediction: coverage, the accepted loss amount, deductible and settlement method depend on the wording.", "For belongings, replacement-cost settlement may pay the cost to repair or replace eligible property under policy conditions, while actual-cash-value settlement may account for depreciation; the contract defines how each is calculated and when conditions such as replacement must be met. For the building, an insured rebuilding limit is not necessarily the same as the home's market value or municipal assessment. Ask how the insurer estimates rebuilding cost and how renovations, building materials, local labour costs and code requirements are reflected. Check sub-limits for valuables, tools, business property, watercraft or items kept off-site.", "Some water damage, maintenance issues, vacancy conditions and gradual damage may be excluded or restricted, but the exact language varies by policy. Read the declarations page for the insured property, limits, deductibles and endorsements, then read the corresponding policy wording for definitions, exclusions and conditions. Do not rely on a coverage label alone to decide whether a particular loss would be covered."], sourceLinks: [{ label: "FCAC home insurance coverage and settlement information", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { label: "IBC: Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }],
           table: { caption: "Terms to locate in your policy", headers: ["Term", "Plain-language question"], rows: [["Limit", "What is the most the policy may pay for this property or type of loss?"], ["Deductible", "What amount do I pay, and does this loss have a separate deductible?"], ["Replacement cost", "What conditions must be met for repair or replacement-cost settlement?"], ["Actual cash value", "How can age, wear or depreciation affect a payment?"], ["Endorsement or rider", "What extra coverage or changed terms does this document add?"]] } },
         { heading: "Prepare a home inventory and claim record", body: ["An inventory is most useful before a loss. Record belongings room by room with a short description, make and model where available, approximate purchase date, receipts for higher-value items and clear photographs or video. Store a copy somewhere separate from the home, such as secure cloud storage or another location. Update it after major purchases or renovations.", "If damage occurs, first protect people and address immediate hazards. Follow emergency directions and take reasonable steps to prevent further damage when safe. Photograph the damage before cleanup if possible, keep receipts for urgent expenses, and contact the insurer promptly for claim instructions. Ask before disposing of damaged property unless keeping it creates a safety risk."],
           checklist: { heading: "Home insurance claims checklist", items: ["Protect people first. Take reasonable steps to prevent further damage only where safe; follow emergency directions and do not delay urgent work needed to address an immediate hazard.", "Contact the insurer or its claims representative promptly and ask what to do next.", "When safe, photograph or video damage before cleanup or repairs where practical.", "Keep receipts for emergency repairs, cleanup and temporary accommodation or other additional living expenses.", "Make an inventory of damaged or missing belongings, with descriptions, photos and receipts where available; keep an off-site inventory of important items for future reference.", "Where practical and safe, keep damaged property until the insurer advises that it can be discarded; do not keep items that create a safety or health hazard.", "Keep copies of claim forms, estimates, invoices and communications with the insurer, adjuster and contractors.", "Ask whether the insurer has preferred contractors, how estimates are handled, and what approvals or next steps are required.", "Keep your policy, endorsements and insurer's claim contact accessible, and know how to report an emergency."] } },
@@ -1197,6 +1347,7 @@ const expansionArticles: Record<string, Article> = {
           table: { caption: "Questions Maya could ask during her fictional policy review", headers: ["What changed or appears in the policy", "What to check", "Question for the insurer"], rows: [["Finished basement renovation", "Whether the dwelling estimate and policy information reflect the changed space and materials", "Does my current dwelling limit account for this work, and what records would help you review it?"], ["Sewer-backup endorsement", "Its limit, deductible, exclusions and any conditions", "What events does this endorsement cover, and how are overland water, groundwater and seepage treated separately?"], ["New belongings", "Contents limit, special-item sub-limits and settlement basis", "Are these items within the general limit, or do any need to be listed or insured separately?"], ["Temporary relocation and liability", "Additional-living-expense and personal-liability limits and conditions", "What limits and covered circumstances apply, and where are they stated in my policy?"]] } },
     ],
     faqs: [
+      { question: "What does dwelling coverage mean in home insurance?", answer: "Dwelling coverage generally protects the insured residence structure against covered losses, subject to the policy's definitions, exclusions and limit. Its rebuilding estimate is not necessarily the home's market value, and belongings and detached structures may have separate coverage." },
       { question: "Does every home policy cover flooding?", answer: "No. Water coverage depends on the policy and endorsements. Ask separately about sewer backup, overland water, surface runoff and any special deductible or limit." },
       { question: "Is the home's market value the same as its insurance limit?", answer: "Not necessarily. Market value and rebuilding cost are different measures. Ask how the insurer estimates the cost to repair or rebuild the insured structure and what assumptions apply." },
       { question: "What is the difference between replacement cost and actual cash value?", answer: "Replacement-cost settlement generally concerns the cost to repair or replace under policy conditions. Actual cash value may account for depreciation. The definitions and claim conditions in your contract control." },
@@ -1210,10 +1361,11 @@ const expansionArticles: Record<string, Article> = {
     title: "Car Insurance in Canada: Complete Guide", category: "AUTO & CAR INSURANCE", description: "A Canadian overview of auto insurance, mandatory provincial coverage, optional protection and questions to ask when comparing policies.", published: "November 13, 2026", readTime: "10 min read",
     introduction: "Canadian auto insurance is shaped by provincial and territorial law, the policy contract, and the insurer or public plan that provides coverage. The same coverage label can have different details across jurisdictions, while requirements and claim systems can change. This guide explains the main concepts and gives you a quote-comparison worksheet. Use it as a starting point, then confirm the current rules and policy wording with the regulator and insurer for the vehicle's registration location.",
     sections: [
-        { heading: "Mandatory coverage and provincial insurance systems", body: ["Every province and territory sets its own mandatory auto-insurance requirements, but where drivers buy coverage and how the system is organized differ. The Insurance Bureau of Canada groups Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut as primarily private-market jurisdictions for mandatory coverage. British Columbia, Manitoba and Saskatchewan require drivers to obtain basic mandatory coverage through a government insurer; optional coverage arrangements can differ, including availability through private insurers. Québec has a distinct split: the SAAQ public plan compensates for bodily injury, while vehicle owners must obtain private civil-liability insurance for property damage. These are system-level summaries, not a complete description of each jurisdiction's policy.", "Before buying, renewing or moving, verify the applicable provincial or territorial minimum coverages, limits, terminology, claim process and registration requirements with the responsible government, regulator or public insurer. Requirements can change, and a coverage name or rule in one province may not carry over to another."], sourceLinks: [{ label: "IBC mandatory auto coverage by province and territory", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { label: "SAAQ: Québec's public automobile insurance plan", url: "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief" }, { label: "FCAC directory of provincial and territorial insurance regulators", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
+        { heading: "Mandatory coverage and provincial insurance systems", body: ["Every province and territory sets its own mandatory auto-insurance requirements, but where drivers buy coverage and how the system is organized differ. The Insurance Bureau of Canada groups Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut as primarily private-market jurisdictions for mandatory coverage. British Columbia, Manitoba and Saskatchewan require drivers to obtain basic mandatory coverage through a government insurer; optional coverage arrangements can differ, including availability through private insurers. Québec has a distinct split: the SAAQ public plan compensates for bodily injury, while vehicle owners must obtain private civil-liability insurance for property damage. These are system-level summaries, not a complete description of each jurisdiction's policy.", "Before buying, renewing or moving, verify the applicable provincial or territorial minimum coverages, limits, terminology, claim process and registration requirements with the responsible government, regulator or public insurer. Requirements can change, and a coverage name or rule in one province may not carry over to another."], sourceLinks: [{ label: "IBC mandatory auto coverage by province and territory", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { label: "SAAQ: Québec's public automobile insurance plan", url: "https://saaq.gouv.qc.ca/en/traffic-accident/public-automobile-insurance-plan/in-brief" }, { label: "FCAC directory of provincial and territorial insurance regulators", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }], internalLinks: [{ label: "Auto & Car Insurance guides", href: "/category/auto-insurance" }],
           table: { caption: "Broad differences in where mandatory auto coverage is obtained", headers: ["System overview", "Jurisdictions", "What to verify"], rows: [["Primarily private-market mandatory coverage", "Alberta, Ontario, New Brunswick, Newfoundland and Labrador, Nova Scotia, Prince Edward Island, Yukon, Northwest Territories and Nunavut.", "The current mandatory coverages and limits, available insurers and claim procedures for your jurisdiction."], ["Government insurer provides basic mandatory coverage", "British Columbia, Manitoba and Saskatchewan.", "What the public basic plan includes and how optional coverage can be obtained; the public/private arrangement differs by province."], ["Public injury compensation with private property-damage liability", "Québec: the SAAQ public plan addresses bodily-injury compensation, while private insurance covers required civil liability for property damage.", "Which matters go to SAAQ and which require contacting the private insurer, along with current policy requirements."]] } },
         { heading: "What the common coverage terms mean", body: ["Third-party liability can respond to covered claims that an insured driver is legally responsible for, up to the policy limit. Accident benefits or injury coverage can provide specified medical, rehabilitation, income-replacement or other benefits, subject to local law, eligibility and policy terms. Uninsured automobile coverage may respond to specified losses involving an uninsured or unidentified driver; whether it is mandatory, included in another coverage or separately described depends on the jurisdiction. Direct compensation property damage systems may let an insured claim certain vehicle damage through their own insurer when local conditions are met. None of these labels means every loss or injury is automatically paid.", "Collision or upset coverage generally concerns damage to the insured vehicle from a collision or overturning. Comprehensive coverage generally addresses specified non-collision losses, such as certain theft, weather or vandalism losses, with covered perils and exclusions defined by the contract. Collision and comprehensive are optional in many situations, though a lease or financing agreement may require physical-damage coverage. Public plans may package vehicle-damage protection differently. Check the declarations page, wording, deductibles and endorsements rather than relying on a shorthand description."], sourceLinks: [{ label: "IBC: Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { label: "FSRA Ontario: optional and extra coverage", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }],
           table: { caption: "Main auto coverages to compare", headers: ["Coverage", "What it generally covers", "How it may vary", "Question to ask"], rows: [["Third-party liability", "Covered amounts the insured is legally responsible to pay for injury to others or damage to their property.", "Minimum limits and wording are set by each jurisdiction; the selected policy limit can be higher than the local minimum.", "What limit applies, who is insured, and what exclusions or situations affect it?"], ["Accident benefits or injury coverage", "Specified benefits for eligible people injured in a collision, which may include medical or rehabilitation support and other benefits.", "Names, benefit types, limits, eligibility and mandatory or optional status vary by jurisdiction and policy.", "Which benefits are included, which can be changed, and who qualifies under my policy?"], ["Collision", "Damage to the insured vehicle from a collision with another object or vehicle or from an upset, as the policy defines it.", "Often optional; a lender or lease contract may require it. A deductible and exclusions apply.", "What collision events are covered, what deductible applies, and how is a total loss settled?"], ["Comprehensive", "Specified non-collision losses, commonly including some theft, fire, weather or vandalism events, subject to the policy.", "Often optional; covered perils, exclusions and deductibles depend on the policy and local product structure.", "Which non-collision perils are covered or excluded, and what deductible applies?"], ["Uninsured automobile", "Specified losses involving an uninsured or unidentified motorist, as defined by the policy and local law.", "May be mandatory or included within a broader coverage in some jurisdictions; terminology, limits and eligible claims vary.", "Is it included, what events and people are covered, and what limit, deductible or claim conditions apply?"], ["Direct compensation property damage (where applicable)", "May cover certain damage to your vehicle through your own insurer when another driver is responsible and statutory conditions are met.", "Not used identically across jurisdictions; eligibility, options and deductibles depend on local rules and policy.", "Does this apply where my vehicle is insured, and what conditions or deductible govern a claim?"]] } },
+        { heading: "How a Car Insurance Claim and Deductible Work", body: ["You pay a premium for the coverages and limits in your policy. After an incident, report it to your insurer and provide the requested information. The insurer assesses the facts against the policy, including whether the loss is covered, which coverage applies, the eligible amount, any limit and the applicable deductible. A claim is not automatically paid just because damage occurred; policy wording, exclusions and local rules matter.", "For example, FCAC explains that if a covered claim is assessed at $2,000 and the deductible is $500, $1,500 would remain for the insurer to pay. This illustration does not account for other policy terms, limits or settlement adjustments. Auto policies may have different deductibles for different coverages, so confirm the amount for the specific claim and policy."], sourceLinks: [{ label: "FCAC: how insurance works, premiums and deductibles", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html" }, { label: "IBC: auto insurance coverage and claims", url: "https://www.ibc.ca/insurance-basics/auto" }] },
         { heading: "First-time drivers and factors that affect a premium", body: ["A driver who is new to buying insurance should expect the quote to depend on more than the vehicle and the coverage selected. Insurers may consider factors such as the driver's age and licensing experience, driving and claims history, where the vehicle is kept, how far and for what purpose it is driven, the vehicle itself, other listed drivers, coverage limits and deductibles. The factors used and how they are weighted vary by insurer and jurisdiction, so ask what information was used and check that it is accurate. A newer driver should disclose every regular driver and the vehicle's real use; do not describe a principal driver as occasional just to seek a lower price.", "Ask whether a recognized driver-training course, student status, low annual distance, or another discount may apply, what proof is required and how long the discount lasts. Availability and rules are insurer- and province-specific. For example, Ontario's regulator describes driver-training and graduated-licence discounts for qualifying drivers; those Ontario examples should not be assumed to apply in another province or territory. Compare the written coverage and conditions across quotes, not an insurer ranking or an advertised discount alone."], sourceLinks: [{ label: "IBC: How auto insurance rates are set in Canada", url: "https://www.ibc.ca/insurance-basics/auto/how-auto-insurance-rates-are-set" }, { label: "FSRA Ontario: How to save on auto insurance, including young-driver discounts", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/how-save-auto-insurance" }] },
         { heading: "Build a comparable quote request", body: ["Insurance quotes only compare fairly when the information and selected coverage are similar. Provide accurate details about every regular driver, the vehicle identification and use, annual distance if requested, address, claims and convictions when asked. Do not omit a driver or describe personal use when the vehicle is used for delivery, rideshare or other business activity. Ask the insurer how each detail is used and how to correct an error.", "Hypothetical Ontario comparison only: imagine the same fictional driver and vehicle receives Quote A for $1,900 per year with a $2 million third-party liability limit, collision coverage with a $500 deductible, and comprehensive coverage with a $500 deductible. Quote B is $1,550 per year with a $1 million liability limit, no collision coverage, and comprehensive coverage with a $1,000 deductible. These invented figures are for comparison practice only; they are not market prices, a recommendation, or a statement of Ontario's required minimums. The offers do not provide equivalent protection: Quote B has a lower liability limit, leaves collision damage outside the selected coverage, and requires the driver to absorb a larger deductible for a covered comprehensive loss. Check that every quote meets local legal and any lease or finance requirements, then compare the full policy wording and the amount of loss you could afford to retain.", "Compare the written coverage, not just the premium. Record the limits, deductibles, optional benefits, exclusions, endorsements, payment fees, cancellation terms and claims contact. If a quote is much cheaper, ask which coverage or assumption differs before choosing. Premiums depend on the individual, vehicle, location, insurer and chosen coverages; this guide does not estimate or predict a reader's price."], sourceLinks: [{ label: "FSRA Ontario: optional vehicle coverage and deductibles", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }],
           table: { caption: "Auto-insurance quote worksheet", headers: ["Comparison item", "Quote A", "Quote B"], rows: [["Insurer or public plan and policy term", "", ""], ["Mandatory limits and benefits", "", ""], ["Collision/comprehensive or included damage protection", "", ""], ["Deductibles and exclusions", "", ""], ["Endorsements and optional benefits", "", ""], ["Premium, payment fees and cancellation terms", "", ""], ["Claims reporting and roadside/repair arrangements", "", ""]] },
@@ -1223,14 +1375,16 @@ const expansionArticles: Record<string, Article> = {
           checklist: { heading: "Policy and collision checklist", items: ["Confirm the policy reflects all regular drivers and actual vehicle use.", "Keep proof of insurance and the claims contact accessible.", "Know local emergency and collision-reporting requirements.", "Document the scene only when it is safe and lawful to do so.", "Ask the insurer before authorizing non-emergency repairs.", "Keep claim communications, estimates and receipts together."] } },
     ],
     faqs: [
+      { question: "How does car insurance work in Canada?", answer: "You pay a premium for the coverages in your policy. After an incident, report it to your insurer, which assesses the facts against the policy, applicable limits and deductibles. Mandatory coverages and claim systems vary by province or territory." },
+      { question: "What is a car insurance deductible?", answer: "A deductible is the amount you pay toward an eligible covered claim before the insurer pays the remaining covered amount, subject to policy limits and terms. The applicable deductible can differ by coverage." },
       { question: "Is auto insurance mandatory everywhere in Canada?", answer: "Yes. Each province and territory sets its own mandatory requirements and insurance system. Check the current local regulator or public insurer for exact coverage and limits." },
       { question: "Are collision and comprehensive coverage mandatory?", answer: "They are optional in many situations, but financing or leasing terms and public plans can affect what protection is included or required. Check your contract and local rules." },
       { question: "What should I compare between auto-insurance quotes?", answer: "Compare limits, benefits, deductibles, exclusions, optional endorsements, payment fees and claims arrangements, using the same accurate driver and vehicle details for every quote." },
       { question: "Can I use the same coverage choices after moving provinces?", answer: "Do not assume so. Requirements and policy terms vary. Contact your insurer and the regulator in the new jurisdiction before relying on an existing policy." },
       { question: "Does comprehensive cover every non-collision loss?", answer: "No. It covers only the perils and circumstances described in the policy, subject to exclusions, limits and deductibles." },
     ],
-    sources: [{ name: "Insurance Bureau of Canada — Mandatory auto insurance requirements", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { name: "Insurance Bureau of Canada — Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { name: "Insurance Bureau of Canada — How auto insurance rates are set", url: "https://www.ibc.ca/insurance-basics/auto/how-auto-insurance-rates-are-set" }, { name: "Financial Services Regulatory Authority of Ontario — Optional and extra coverage (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }, { name: "Financial Services Regulatory Authority of Ontario — How to save on auto insurance (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/how-save-auto-insurance" }, { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
-    related: [{ title: "Personal Loans in Canada", slug: "personal-loans-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
+    sources: [{ name: "Insurance Bureau of Canada — Mandatory auto insurance requirements", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage/mandatory-auto-insurance-requirements" }, { name: "Insurance Bureau of Canada — Types of auto coverage", url: "https://www.ibc.ca/insurance-basics/auto/types-of-auto-coverage" }, { name: "Insurance Bureau of Canada — How auto insurance rates are set", url: "https://www.ibc.ca/insurance-basics/auto/how-auto-insurance-rates-are-set" }, { name: "Financial Consumer Agency of Canada — How insurance works, premiums and deductibles", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html" }, { name: "Financial Services Regulatory Authority of Ontario — Optional and extra coverage (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/optional-and-extra-coverage" }, { name: "Financial Services Regulatory Authority of Ontario — How to save on auto insurance (Ontario-specific)", url: "https://www.fsrao.ca/consumers/auto-insurance/purchasing-your-policy/how-save-auto-insurance" }, { name: "Financial Consumer Agency of Canada — Canadian oversight organizations", url: "https://www.canada.ca/en/financial-consumer-agency/corporate/federal-oversight-bodies-regulators.html" }],
+    related: [{ title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
   "tenant-insurance-guide-canada": {
     title: "Tenant Insurance in Canada: Coverage, Costs and What Renters Need to Know",
@@ -1794,7 +1948,7 @@ const expansionArticles: Record<string, Article> = {
           { label: "New Brunswick: Real Property Transfer Tax Act", url: "https://laws.gnb.ca/en/document/cs/r-2.1" },
           { label: "Prince Edward Island: Real Property Transfer Tax", url: "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction" },
           { label: "Prince Edward Island: first-time buyer exemption", url: "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption" },
-          { label: "Newfoundland and Labrador: Registry of Deeds prescribed fee schedule", url: "https://www.gov.nl.ca/dgsnl/files/forms-files-fees-deed.pdf" },
+          { label: "Newfoundland and Labrador: Registry of Deeds prescribed fee schedule", url: "https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf" },
           { label: "Yukon: Land Titles fees", url: "https://yukon.ca/en/find-out-land-titles-fees" },
           { label: "Northwest Territories: Land Titles fee schedule", url: "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf" },
           { label: "Nunavut: Land Titles Tariff of Fees Regulations", url: "https://www.nunavutlegislation.ca/in/file-download/download/public/376" },
@@ -1949,7 +2103,7 @@ const expansionArticles: Record<string, Article> = {
       { name: "Government of Nova Scotia — Municipal deed transfer tax", url: "https://www.novascotia.ca/municipal-deed-transfer-and-property-tax" },
       { name: "New Brunswick — Real Property Transfer Tax Act", url: "https://laws.gnb.ca/en/document/cs/r-2.1" },
       { name: "Government of Prince Edward Island — Real Property Transfer Tax", url: "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction" },
-      { name: "Newfoundland and Labrador — Registry of Deeds prescribed fee schedule", url: "https://www.gov.nl.ca/dgsnl/files/forms-files-fees-deed.pdf" },
+      { name: "Newfoundland and Labrador — Registry of Deeds prescribed fee schedule", url: "https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf" },
       { name: "Government of Yukon — Land Titles fees", url: "https://yukon.ca/en/find-out-land-titles-fees" },
       { name: "Northwest Territories — Land Titles Office fee schedule", url: "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf" },
       { name: "Nunavut — Land Titles Tariff of Fees Regulations (office consolidation; confirm later amendments)", url: "https://www.nunavutlegislation.ca/in/file-download/download/public/376" },
@@ -2110,7 +2264,7 @@ const expansionArticles: Record<string, Article> = {
         checklist: { heading: "Before you accept a renewal", items: ["Confirm the mortgage maturity date and outstanding balance.", "Record the remaining amortization, current rate, payment and payment frequency.", "Read the renewal offer, including the term, rate, charges and prepayment privileges.", "Compare alternative offers on equivalent balances, terms and amortization where possible.", "Consider fixed and variable options alongside payment stability and rate-change risk.", "Test the proposed payment against your household budget and future plans.", "Ask about portability, standard versus collateral registration and early-break terms.", "Identify appraisal, legal, discharge, registration, transfer, assignment and administration costs if switching.", "Confirm whether the proposed transaction is a renewal, straight switch or refinance and what qualification is required.", "Review the final agreement before confirming the new term."] },
       },
       {
-        heading: "Conclusion",
+        heading: "Choose a mortgage renewal you can sustain",
         body: "Mortgage renewal is a chance to revisit the rate, contract and repayment plan for the balance that remains. Start early enough to compare equivalent offers, understand switching costs and check the final agreement. A clear view of payment affordability, flexibility and total borrowing costs makes it easier to choose a term that fits your circumstances without assuming approval, savings or future rate movements."
       }
     ],
@@ -2296,7 +2450,7 @@ const expansionArticles: Record<string, Article> = {
         checklist: { heading: "Before you borrow", items: ["Confirm the home's estimated value and every debt already secured against it.", "Check that the requested amount fits the 65% revolving and 80% total-borrowing framework for the product.", "Review income, other debts and whether the lender's stress-test assessment is manageable.", "Compare the rate formula, payment rules, fees and credit-limit conditions from more than one suitable lender if possible.", "Calculate a repayment plan that includes principal, not only the interest minimum.", "Test the budget at a higher interest rate and avoid treating unused credit as savings.", "Document the purpose of each draw and keep records if tax deductibility may be relevant.", "Read the sale, refinance, default, cancellation and discharge terms before signing."] },
       },
       {
-        heading: "Conclusion",
+        heading: "Use home equity with a repayment plan",
         body: "A HELOC can be a flexible borrowing tool, but it is secured by a home and exposed to variable interest costs. Start with the reason for borrowing and a plan to repay principal, then compare the full agreement—not only the maximum limit or advertised rate. Understanding the distinction between revolving HELOC room and total secured borrowing helps homeowners use home equity cautiously and on terms they can manage."
       }
     ],
@@ -2516,7 +2670,7 @@ const expansionArticles: Record<string, Article> = {
         ],
       },
       {
-        heading: "Conclusion",
+        heading: "Budget and verify the local tax bill",
         body: "The most reliable property-tax estimate starts with the property's taxable assessment and the current rates for its municipality and class. Check the bill for local charges and eligible credits, then verify payment dates and appeal options with the authority named on the notice. Because valuation dates, collection systems and relief programs vary, treat any national explanation as a framework and use local official information for the final amount."
       }
     ],
@@ -2724,7 +2878,7 @@ const expansionArticles: Record<string, Article> = {
         },
       },
       {
-        heading: "Conclusion",
+        heading: "Review condominium records before committing",
         body: "A sound condo purchase depends on more than finding a fee that fits today's budget. Compare the services included, the corporation's financial plan, upcoming repairs, insurance and the rules that govern the unit. Then add property tax, utilities, owner insurance, closing costs and a buffer for future changes. Because condominium law and documents differ by province, verify the specific requirements for the property and get local professional advice where the decision turns on legal or technical details."
       }
     ],
@@ -2889,7 +3043,7 @@ const expansionArticles: Record<string, Article> = {
         ],
       },
       {
-        heading: "Conclusion",
+        heading: "Use records and the appropriate local process",
         body: "A careful boundary dispute response starts with records, a clear description of the concern and the right local professional—not a guess based on a fence or online map. A qualified land surveyor can investigate the physical line, while a lawyer can explain legal rights and remedies if the disagreement remains. Check municipal rules separately, keep communications and evidence, and avoid moving or damaging anything until the issue is resolved through the appropriate process."
       }
     ],
@@ -2967,6 +3121,9 @@ export default async function ArticlePage({ params }: Props) {
   const category = entry ? categories.find((item) => item.slug === entry.category) : undefined;
   const categoryLabel = category?.name ?? article.category;
   const relatedArticles = article.related.filter((item) => articles[item.slug] || expansionArticles[item.slug]);
+  const introductionHeading = introductionHeadings[slug] ?? "Start with the decision";
+  const researchNotes = articleResearchNotes[slug];
+  const calculatorType = calculatorTypes[slug];
   const articleUrl = siteBaseUrl ? new URL(`/search/article/${slug}`, siteBaseUrl).toString() : undefined;
   const breadcrumbData = breadcrumbJsonLd([
     { name: "Home", url: canonicalUrl("/") },
@@ -2976,18 +3133,15 @@ export default async function ArticlePage({ params }: Props) {
     { name: article.title, url: canonicalUrl(`/search/article/${slug}`) },
   ]);
   const faqData = faqPageJsonLd(article.faqs);
-  const structuredData = {
-    "@context": "https://schema.org",
-    "@type": "Article",
+  const structuredData = articleJsonLd({
     headline: article.title,
     description: article.description,
     datePublished: entry?.publishedAt,
     dateModified: entry?.updatedAt,
-    ...(entry?.image ? { image: new URL(entry.image.src, siteBaseUrl).toString() } : {}),
-    author: { "@type": "Organization", name: "Home Logic" },
-    publisher: { "@type": "Organization", name: "Home Logic" },
-    ...(articleUrl ? { mainEntityOfPage: articleUrl } : {}),
-  };
+    image: entry?.image ? new URL(entry.image.src, siteBaseUrl).toString() : undefined,
+    url: articleUrl ?? canonicalUrl(`/search/article/${slug}`),
+    citations: article.sources.map((source) => source.url),
+  });
 
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
@@ -3006,14 +3160,40 @@ export default async function ArticlePage({ params }: Props) {
       </section>
       <div className="mx-auto grid max-w-7xl gap-10 px-5 py-10 md:px-8 xl:grid-cols-[260px_minmax(0,760px)] xl:justify-center xl:gap-14 lg:py-14">
         <aside className="h-fit xl:sticky xl:top-8">
-          <nav aria-label="Table of contents" className="rounded-xl border border-[#e8e3da] bg-white p-5 shadow-[0_8px_28px_rgba(23,43,70,.04)]"><h2 className="text-sm font-bold ">In this guide</h2><ol className="mt-4 space-y-3 border-l border-[#e7ddcd] pl-4 text-sm leading-5 text-[#536170]"><li><a href="#introduction" className="hover:text-[#8e6938]">Introduction</a></li>{article.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index}`} className="hover:text-[#8e6938]">{section.heading}</a></li>)}<li><a href="#faqs" className="hover:text-[#8e6938]">Frequently asked questions</a></li><li><a href="#sources" className="hover:text-[#8e6938]">Sources and references</a></li></ol></nav>
+          <nav aria-label="Table of contents" className="rounded-xl border border-[#e8e3da] bg-white p-5 shadow-[0_8px_28px_rgba(23,43,70,.04)]">
+            <h2 className="text-sm font-bold">In this guide</h2>
+            <ol className="mt-4 space-y-3 border-l border-[#e7ddcd] pl-4 text-sm leading-5 text-[#536170]">
+              <li><a href="#introduction" className="hover:text-[#8e6938]">{introductionHeading}</a></li>
+              {article.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index}`} className="hover:text-[#8e6938]">{section.heading}</a></li>)}
+              {calculatorType && <li><a href="#planning-calculator" className="hover:text-[#8e6938]">Planning calculator</a></li>}
+              <li><a href="#sources" className="hover:text-[#8e6938]">Canadian reality check and sources</a></li>
+              <li><a href="#faqs" className="hover:text-[#8e6938]">Frequently asked questions</a></li>
+            </ol>
+          </nav>
           <div className="mt-4 rounded-xl bg-[#172b46] p-5 text-white"><p className="text-xs font-bold  text-[#dfbd8b]">Explore Home Logic</p><p className="mt-2 text-sm leading-6 text-slate-200">Browse more Canadian consumer and home guides.</p><Link href="/search" className="mt-4 inline-block text-sm font-semibold text-white underline decoration-[#bd9860] underline-offset-4">Find a guide</Link></div>
         </aside>
-        <article className="min-w-0">
-          <section id="introduction" className="motion-reveal scroll-mt-8 rounded-xl border border-[#e8e3da] bg-white p-6 shadow-[0_8px_28px_rgba(23,43,70,.04)] md:p-9"><h2 className="text-2xl font-bold">Introduction</h2><p className="mt-4 text-[17px] leading-8 text-[#394653]">{article.introduction}</p></section>
+        <article className="min-w-0 overflow-x-clip">
+          <section id="introduction" className="motion-reveal scroll-mt-8 rounded-xl border border-[#e8e3da] bg-white p-6 shadow-[0_8px_28px_rgba(23,43,70,.04)] md:p-9"><h2 className="text-2xl font-bold">{introductionHeading}</h2><p className="mt-4 text-[17px] leading-8 text-[#394653]">{article.introduction}</p></section>
           <div className="mt-8 space-y-3">{article.sections.map((section, index) => <section key={section.heading} id={`section-${index}`} className="scroll-mt-8 border-b border-[#e7e3dc] py-7 first:pt-2 motion-reveal"><h2 className="mt-2 text-2xl font-bold leading-snug md:text-[28px]">{section.heading}</h2>{(Array.isArray(section.body) ? section.body : [section.body]).map((paragraph, paragraphIndex) => <p key={paragraphIndex} className="mt-4 text-base leading-8 text-[#46515c]">{paragraph}</p>)}{section.image && <figure className="mt-6 max-w-3xl"><Image src={section.image.src} alt={section.image.alt} width={1200} height={675} loading="lazy" className="aspect-[16/9] w-full rounded-xl object-cover" /><figcaption className="mt-2 text-xs leading-5 text-[#536170]">{section.image.caption}</figcaption></figure>}{section.internalLinks?.length ? <p className="mt-4 text-sm leading-6 text-[#536170]">Related Home Logic guides: {section.internalLinks.map((item, itemIndex) => <span key={item.href}>{itemIndex > 0 ? "; " : ""}<Link href={item.href} className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">{item.label}</Link></span>)}</p> : null}{section.sourceLinks?.length ? <p className="mt-4 text-sm leading-6 text-[#536170]">Related guidance: {section.sourceLinks.map((source, sourceIndex) => <span key={source.url}>{sourceIndex > 0 ? "; " : ""}<a href={source.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#172b46]">{source.label}</a></span>)}</p> : null}{section.table && <><div className="mt-6 overflow-x-auto rounded-xl border border-[#e5e0d7] bg-white" role="region" aria-label={section.table.caption} tabIndex={0}><table className="w-full min-w-[640px] border-collapse text-left text-sm"><caption className="px-4 py-3 text-left font-semibold text-[#34485b]">{section.table.caption}</caption><thead className="bg-[#f2f0eb] text-[#34485b]"><tr>{section.table.headers.map((header) => <th key={header} scope="col" className="border-y border-[#e5e0d7] px-4 py-3 font-bold">{header}</th>)}</tr></thead><tbody>{section.table.rows.map((row, rowIndex) => <tr key={rowIndex} className="odd:bg-white even:bg-[#faf9f6]">{row.map((cell, cellIndex) => cell ? <td key={cellIndex} className="border-b border-[#eeeae3] px-4 py-3 align-top leading-6 text-[#46515c]">{cell}</td> : <td key={cellIndex} className="border-b border-[#eeeae3] px-4 py-3 align-top"><span className="sr-only">Enter a value</span></td>)}</tr>)}</tbody></table></div><p className="mt-2 text-xs text-[#536170] md:hidden">Swipe horizontally to read all columns.</p></>}{section.checklist && <div className="mt-6 rounded-xl border border-[#e8e3da] bg-white p-5 md:p-6"><h3 className="text-lg font-bold">{section.checklist.heading}</h3><ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-7 text-[#46515c]">{section.checklist.items.map((item) => <li key={item}>{item}</li>)}</ul></div>}</section>)}</div>
+          {calculatorType && (
+            <div id="planning-calculator" className="scroll-mt-8">
+              {calculatorType === "cashToClose" && <CashToCloseCalculator />}
+              {calculatorType === "mortgageScenario" && <MortgageScenarioCalculator />}
+              {calculatorType === "loanComparison" && <LoanComparisonCalculator />}
+              {calculatorType === "renovationPayback" && <RenovationPaybackCalculator />}
+            </div>
+          )}
+          {researchNotes && (
+            <ArticleResearchNotes
+              keyTakeaways={researchNotes.keyTakeaways}
+              canadianRealityCheck={researchNotes.canadianRealityCheck}
+              holdWhen={researchNotes.holdWhen}
+              actWhen={researchNotes.actWhen}
+              methodology={articleResearchMethodology}
+              sources={article.sources}
+            />
+          )}
           <section id="faqs" className="scroll-mt-8 mt-10 rounded-xl border border-[#e8e3da] bg-white p-6 md:p-8"><h2 className="mt-2 text-2xl font-bold">Frequently asked questions</h2><div className="mt-4 divide-y divide-[#eeeae3]">{article.faqs.map((faq) => <div key={faq.question} className="py-5"><h3 className="font-bold leading-6 text-[#26394c]">{faq.question}</h3><p className="mt-2 text-[15px] leading-7 text-[#5b6670]">{faq.answer}</p></div>)}</div></section>
-          <section id="sources" className="scroll-mt-8 mt-8 rounded-xl border border-[#e8e3da] bg-[#f2f0eb] p-6 md:p-8"><h2 className="mt-2 text-2xl font-bold">Sources and references</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Consult the original guidance and confirm current requirements with the authorities relevant to your location.</p><ul className="mt-5 grid gap-3">{article.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-4 rounded-xl border border-[#e3ddd2] bg-white px-4 py-3 text-sm font-semibold text-[#315c80] transition hover:border-[#bd9860] hover:text-[#8e6938]"><span>{source.name}</span><span aria-hidden="true">↗</span></a></li>)}</ul><p className="mt-5 text-sm leading-6 text-[#536170]">Explore more Canadian government and established industry references in the <Link href="/resources" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4">Home Logic Resources directory</Link>.</p></section>
           {relatedArticles.length > 0 && <section className="mt-10"><p className="text-sm font-semibold text-[#765a33]">Keep exploring</p><h2 className="mt-2 text-2xl font-bold">Related home topics</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Continue with practical guides connected to this topic.</p><div className="mt-5 grid gap-4 sm:grid-cols-2">{relatedArticles.map((item) => <Link key={item.slug} href={`/search/article/${item.slug}`} className="editorial-card motion-reveal group overflow-hidden rounded-xl border border-[#e4dfd6] bg-white transition-colors hover:border-[#bd9860]"><ArticleImage slug={item.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 50vw" /><span className="block p-5"><span className="text-[11px] font-bold text-[#765a33]">Home Logic Guide</span><span className="mt-2 block text-lg font-bold leading-6 text-[#20374d] group-hover:text-[#8e6938]">{item.title}</span><span className="mt-4 block text-sm font-semibold text-[#315c80]">Read guide</span></span></Link>)}</div></section>}
           <section className="mt-10 border-t border-[#e5e0d7] py-7"><h2 className="text-lg font-bold">Editorial disclaimer</h2><p className="mt-3 text-sm leading-7 text-[#536170]">Home Logic provides general educational information. This article is not a substitute for individualized financial, insurance, legal, engineering, safety or contractor advice. Products, policies, rules and requirements vary by provider and jurisdiction and may change. Verify important decisions with qualified professionals and relevant authorities. <Link href="/disclaimer" className="font-semibold text-[#315c80] underline underline-offset-4">Read our full disclaimer</Link>.</p></section>
         </article>

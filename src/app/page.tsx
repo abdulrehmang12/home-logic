@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { categories, publishedEntries } from "@/data/editorial";
-import { canonicalMetadata } from "@/lib/seo";
+import { canonicalMetadata, serializeJsonLd, websiteJsonLd } from "@/lib/seo";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
@@ -13,13 +13,6 @@ export const metadata = {
     "Canadian Consumer & Home Guides",
     "Guides for Canadian readers on mortgages, insurance, vehicles, property, home repairs and renovations.",
   ),
-};
-
-const structuredData = {
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  name: "Home Logic",
-  url: "https://www.homelogiccanada.com/",
 };
 
 // avoid-ai-design-ignore-file: L6
@@ -157,7 +150,7 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          __html: serializeJsonLd(websiteJsonLd()),
         }}
       />
     </main>

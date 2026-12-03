@@ -1,7 +1,7 @@
 
 import type { Metadata } from "next";
 import "./globals.css";
-import { siteBaseUrl } from "@/lib/seo";
+import { organizationJsonLd, serializeJsonLd, siteBaseUrl } from "@/lib/seo";
 
 export const metadata: Metadata = {
   metadataBase: siteBaseUrl,
@@ -32,6 +32,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           Skip to main content
         </a>
         {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(organizationJsonLd()) }}
+        />
       </body>
     </html>
   );

@@ -4,9 +4,12 @@ import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
+import { ArticleResearchNotes } from "@/components/article-research-notes";
+import { articleResearchMethodology } from "@/data/article-research-notes";
+import { categoryResearchNotes } from "@/data/category-research-notes";
 import { categoryGuides } from "@/data/category-content";
 import { categories, getCategory, getPublishedInCategory } from "@/data/editorial";
-import { breadcrumbJsonLd, canonicalMetadata, canonicalUrl, faqPageJsonLd, serializeJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, canonicalMetadata, canonicalUrl, collectionPageJsonLd, faqPageJsonLd, serializeJsonLd } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -42,6 +45,13 @@ export default async function CategoryPage({ params }: Props) {
     { name: category.name, url: canonicalUrl(`/category/${category.slug}`) },
   ]);
   const faqData = faqPageJsonLd(guide.faqs);
+  const researchNotes = categoryResearchNotes[slug];
+  const collectionData = collectionPageJsonLd({
+    name: category.name,
+    description: guide.introduction,
+    url: canonicalUrl(`/category/${category.slug}`),
+    citations: guide.sources.map((source) => source.url),
+  });
 
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
@@ -71,6 +81,7 @@ export default async function CategoryPage({ params }: Props) {
               {guide.sections.map((section, index) => <li key={section.heading}><a className="underline decoration-transparent underline-offset-4 hover:decoration-[#bd9860]" href={`#topic-${index}`}>{section.heading}</a></li>)}
               <li><a className="underline decoration-transparent underline-offset-4 hover:decoration-[#bd9860]" href="#planning-checklist">Planning checklist</a></li>
               <li><a className="underline decoration-transparent underline-offset-4 hover:decoration-[#bd9860]" href="#provider-questions">Questions to ask</a></li>
+              <li><a className="underline decoration-transparent underline-offset-4 hover:decoration-[#bd9860]" href="#sources">Canadian reality check and sources</a></li>
               <li><a className="underline decoration-transparent underline-offset-4 hover:decoration-[#bd9860]" href="#category-faqs">FAQs</a></li>
             </ol>
           </nav>
@@ -120,6 +131,17 @@ export default async function CategoryPage({ params }: Props) {
             <ul className="mt-5 list-disc space-y-3 pl-5 leading-7 text-[#46515c]">{guide.providerQuestions.map((question) => <li key={question}>{question}</li>)}</ul>
           </section>
 
+          {researchNotes && (
+            <ArticleResearchNotes
+              keyTakeaways={researchNotes.keyTakeaways}
+              canadianRealityCheck={researchNotes.canadianRealityCheck}
+              holdWhen={researchNotes.holdWhen}
+              actWhen={researchNotes.actWhen}
+              methodology={articleResearchMethodology}
+              sources={guide.sources.map((source) => ({ name: source.label, url: source.url }))}
+            />
+          )}
+
           <section id="category-faqs" aria-labelledby="faqs-heading" className="scroll-mt-8 border-b border-[#e5e0d7] py-9">
             <h2 id="faqs-heading" className="text-2xl font-bold">Frequently asked questions</h2>
             <div className="mt-3 divide-y divide-[#e5e0d7]">
@@ -141,6 +163,7 @@ export default async function CategoryPage({ params }: Props) {
         </div>
       </div>
       <SiteFooter />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(collectionData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(faqData) }} />
     </main>

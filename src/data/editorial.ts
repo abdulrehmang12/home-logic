@@ -142,17 +142,17 @@ function buildBrief(title: string, category: Category, primary: string, related:
 }
 
 const publishedRows: [string, string, string, string, string[]][] = [
-  ["window-roof-replacement", "Window and Roof Replacement in Canada", "roofing-windows", "A practical overview of window and roof replacement choices, Canadian weather factors and contractor planning.", ["window replacement Canada", "roof replacement Canada", "Canadian home exterior upgrade"]],
+  ["window-roof-replacement", "Window and Roof Replacement in Canada", "roofing-windows", "A practical overview of window and roof replacement choices, Canadian weather factors and contractor planning.", ["window and roof replacement Canada", "roof window replacement Canada", "roof financing Canada", "skylight replacement Canada"]],
   ["smart-home-repair", "Smart Home Repair and Maintenance Guide", "smart-home", "Troubleshooting, device upkeep and account security for connected home devices.", ["smart home repair", "smart device troubleshooting", "connected home maintenance"]],
   ["home-heating-guide", "Home Heating Guide for Canadian Homeowners", "heating-cooling", "An introduction to common Canadian home heating systems and efficiency considerations.", ["home heating Canada", "Canadian heating systems", "home heating efficiency"]],
-  ["home-insulation-guide", "Home Insulation Guide for Canadian Homes", "heating-cooling", "Understand insulation, air sealing, ventilation and planning an energy retrofit.", ["home insulation Canada", "air sealing", "home energy efficiency"]],
+  ["home-insulation-guide", "Home Insulation Guide for Canadian Homes", "heating-cooling", "Understand insulation, air sealing, ventilation and planning an energy retrofit.", ["house insulation Canada", "insulation types and R-values Canada", "attic wall foundation insulation"]],
   ["understanding-mortgages-canada", "Understanding Mortgages in Canada", "mortgages-home-loans", "Learn how mortgage terms, amortization, interest rates and lender qualification fit together in Canada.", ["mortgage Canada", "Canadian mortgage terms", "mortgage term vs amortization"]],
-  ["first-time-home-buyer-guide-canada", "First-Time Home Buyer Guide in Canada", "mortgages-home-loans", "Plan a first home purchase in Canada, from budgeting and financing through offers, closing and moving in.", ["first-time home buyer Canada", "steps to buy a first home in Canada", "first home costs and mortgage Canada", "mortgage pre-approval Canada", "closing costs home purchase Canada", "home inspection offer conditions Canada", "FHSA and Home Buyers' Plan Canada"]],
+  ["first-time-home-buyer-guide-canada", "First-Time Home Buyer Guide in Canada", "mortgages-home-loans", "Plan a first home purchase in Canada, from budgeting and financing through offers, closing and moving in.", ["first time home buyer guide Canada", "home buying process Canada", "steps to buying a house for the first time Canada", "first home costs and mortgage Canada", "mortgage pre-approval Canada", "closing costs home purchase Canada", "home inspection offer conditions Canada", "FHSA and Home Buyers' Plan Canada"]],
   ["home-inspection-guide-canada", "Home Inspection Guide in Canada: What Buyers Need to Know", "property", "Prepare for a pre-purchase home inspection, understand its limits and organize practical next steps for a Canadian property.", ["home inspection Canada", "what does a home inspection include Canada", "how to choose a home inspector Canada", "home inspection checklist for buyers", "home inspection report next steps"]],
   ["tenant-insurance-guide-canada", "Tenant Insurance in Canada: Coverage, Costs and What Renters Need to Know", "home-insurance", "Understand renters insurance, compare coverage and prepare questions before choosing a tenant policy in Canada.", ["tenant insurance Canada", "renters insurance Canada", "tenant insurance coverage and exclusions", "tenant insurance quote comparison", "tenant insurance moving checklist"]],
-  ["personal-loans-canada", "Personal Loans in Canada: A Complete Guide", "personal-loans", "Compare common personal loan features, interest costs, fees, security and repayment before borrowing.", ["personal loan Canada", "loan interest and fees", "compare personal loan offers"]],
-  ["home-insurance-canada", "Home Insurance in Canada: Complete Guide", "home-insurance", "Understand common home insurance protections, exclusions, deductibles and questions to ask your insurer.", ["home insurance Canada", "home insurance coverage", "home insurance exclusions"]],
-  ["car-insurance-canada", "Car Insurance in Canada: Complete Guide", "auto-insurance", "A Canadian overview of mandatory auto coverage, optional protection and provincial differences.", ["car insurance Canada", "auto insurance coverage Canada", "mandatory auto insurance by province"]],
+  ["personal-loans-canada", "Personal Loans in Canada: A Complete Guide", "personal-loans", "Compare common personal loan features, interest costs, fees, security and repayment before borrowing.", ["personal loans Canada", "consumer loans Canada", "long-term personal loans Canada", "compare personal loan offers"]],
+  ["home-insurance-canada", "Home Insurance in Canada: Complete Guide", "home-insurance", "Understand common home insurance protections, exclusions, deductibles and questions to ask your insurer.", ["home insurance Canada", "dwelling coverage Canada", "home insurance deductibles and limits"]],
+  ["car-insurance-canada", "Car Insurance in Canada: Complete Guide", "auto-insurance", "A Canadian overview of mandatory auto coverage, optional protection and provincial differences.", ["how car insurance works in Canada", "car insurance deductible Canada", "mandatory car insurance by province"]],
   ["home-maintenance-checklist-canada", "Home Maintenance Checklist for Canadian Homeowners", "property", "Build a property-specific maintenance plan, spot changes early and organize safe next steps for a Canadian home.", ["home maintenance Canada", "home maintenance checklist", "Canadian home maintenance plan"]],
   ["bathroom-renovation-planning-canada", "Bathroom Renovation Planning in Canada", "home-renovation", "Plan a Canadian bathroom renovation around moisture control, project scope, local requirements and comparable contractor quotes.", ["bathroom renovation Canada", "bathroom renovation planning", "bathroom renovation contractor questions"]],
   ["debt-consolidation-canada", "Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "Compare Canadian debt consolidation options, total costs, secured borrowing risks and next steps if a new loan is not suitable.", ["debt consolidation Canada", "debt consolidation options", "debt consolidation costs and risks"]],
@@ -204,8 +204,16 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
   const publishedAt = ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : slug === "home-insulation-guide" ? "2026-11-29" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : slug === "first-time-home-buyer-guide-canada" ? "2026-11-29" : ["home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : "2026-11-13";
+  const updatedAt = "2026-12-03";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
+  if (slug === "window-roof-replacement") {
+    brief.seoTitle = "Roof, Window and Skylight Replacement in Canada";
+    brief.metaDescription = "Plan roof and window replacement in Canada: compare materials and quotes, know when repair may be enough, and assess financing options and project scope.";
+    brief.questions = ["When should I repair or replace a roof or window?", "What should a roof or window replacement quote include?", "How do roof windows and skylights differ from ordinary windows?", "How can I compare roof-replacement financing options?", "What should I check before using a HELOC for renovations?"];
+    brief.outline = ["Assess the existing roof, windows and skylights", "Compare materials, ratings and installation scope", "Review contractor quotes, permits and project terms", "Compare renovation-financing costs and risks", "Document completed work and warranties"];
+    brief.internalLinks = ["/search/article/home-inspection-guide-canada", "/search/article/home-insulation-guide", "/search/article/heloc-canada", "/search/article/personal-loans-canada", "/category/home-renovation"];
+    brief.sources = [...sourceSets["roofing-windows"], "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html", "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations"];
+  }
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
     brief.metaDescription = "Plan Canadian home-buying closing costs, from provincial transfer taxes and legal fees to tax adjustments, new-home GST/HST and buyer rebates.";
@@ -232,7 +240,7 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://laws.gnb.ca/en/document/cs/r-2.1",
       "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction",
       "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption",
-      "https://www.gov.nl.ca/dgsnl/files/forms-files-fees-deed.pdf",
+      "https://www.gov.nl.ca/gs/files/forms-files-fees-deed.pdf",
       "https://yukon.ca/en/find-out-land-titles-fees",
       "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf",
       "https://www.nunavutlegislation.ca/in/file-download/download/public/376",
@@ -243,7 +251,7 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     ];
   }
   if (slug === "mortgage-renewal-canada") {
-    brief.seoTitle = "Mortgage Renewal in Canada: When to Start, How to Negotiate and What Homeowners Should Know";
+    brief.seoTitle = "Mortgage Renewal in Canada: A Homeowner Guide";
     brief.metaDescription = "Learn when to renew your mortgage in Canada, how to negotiate your rate, compare lenders, understand renewal costs and choose mortgage terms.";
     brief.questions = ["When should I start preparing for mortgage renewal?", "What must a federally regulated lender disclose before renewal?", "How do I compare a renewal with a lender switch?", "When might a switch need new qualification?", "How is renewal different from refinancing?"];
     brief.outline = ["Understand mortgage term, amortization and maturity", "Start comparing before the renewal statement arrives", "Review, negotiate and confirm a renewal offer", "Compare a renewal, lender switch and refinance", "Assess fixed and variable options, costs and qualification", "Use a practical renewal checklist before signing"];
@@ -260,7 +268,7 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     ];
   }
   if (slug === "heloc-canada") {
-    brief.seoTitle = "Home Equity Line of Credit (HELOC) in Canada: Eligibility, Costs, Risks and How It Works";
+    brief.seoTitle = "HELOC in Canada: Eligibility, Costs and Risks";
     brief.metaDescription = "Learn how a HELOC works in Canada, including eligibility, the 65% and 80% borrowing limits, interest costs, repayment choices, tax rules and risks.";
     brief.questions = ["How does a HELOC work in Canada?", "How much equity do I need for a HELOC?", "What is the 65% HELOC limit?", "Do I pay interest on unused HELOC room?", "Is HELOC interest tax deductible?"];
     brief.outline = ["Understand revolving borrowing secured by home equity", "Check eligibility, equity and stress-test requirements", "Separate the 65% revolving limit from 80% total secured borrowing", "Compare variable interest, payments, fees and risks", "Assess alternatives such as a home equity loan, second mortgage or refinance", "Use tax records and a borrower checklist before applying"];
@@ -340,16 +348,44 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     ];
   }
   if (slug === "home-insulation-guide") {
-    brief.metaDescription = "Compare insulation materials and R-values, understand attic, wall and basement considerations, and plan an upgrade suited to a Canadian home's climate and construction.";
+    brief.seoTitle = "House Insulation in Canada: R-Values and Types";
+    brief.metaDescription = "Compare house insulation types and R-values for attics, walls and foundations. Learn how climate, air sealing and moisture affect an upgrade in Canada.";
+    brief.questions = ["What type of insulation is used in a house?", "Where should I start with attic, wall or foundation insulation?", "How do R-value and RSI help compare insulation?", "How do air sealing, moisture and ventilation affect an insulation upgrade?", "Do insulation requirements vary across Canada?"];
+    brief.outline = ["Choose an insulation approach based on the location and existing assembly", "Compare materials, R-values and installation details", "Consider air sealing, moisture control and ventilation together", "Check climate guidance, local codes and current programs", "Plan and document a safe retrofit"];
     brief.internalLinks = ["/search/article/home-heating-guide", "/search/article/window-roof-replacement", "/search/article/home-maintenance-checklist-canada", "/search/article/home-inspection-guide-canada", "/category/heating-cooling"];
-    brief.sources = ["https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system", "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html", "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html", "https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html"];
+    brief.sources = ["https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system", "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html", "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html", "https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html"];
   }
   if (slug === "first-time-home-buyer-guide-canada") {
-    brief.seoTitle = "First-Time Home Buyer Guide in Canada";
-    brief.metaDescription = "Plan a first home purchase in Canada with steps for budgeting, down payments, mortgage pre-approval, offers, inspections, closing costs and moving in.";
+    brief.seoTitle = "First-Time Home Buyer Guide in Canada: Steps";
+    brief.metaDescription = "Plan your first home purchase in Canada: budget, compare mortgages, inspect a property, make an offer, complete due diligence and prepare for closing.";
     brief.questions = ["What are the steps to buy a first home in Canada?", "How should I budget for a down payment and closing costs?", "What does mortgage pre-approval confirm?", "What should I review before making an offer?", "Which federal and provincial first-time buyer programs may apply?"];
     brief.outline = ["Decide whether homeownership fits your plans", "Budget for monthly ownership and cash to close", "Plan the down payment and financing", "Review federal and provincial programs", "Evaluate a property and offer", "Complete due diligence, closing and move-in"];
+    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/closing-costs-buying-house-canada", "/search/article/buying-a-condo-canada", "/search/article/property-taxes-canada", "/search/article/property-line-disputes-canada", "/search/article/home-inspection-guide-canada"];
     brief.sources = ["https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying", "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/who-can-apply.html"];
+  }
+  if (slug === "personal-loans-canada") {
+    brief.seoTitle = "Personal Loans in Canada: Compare Terms and Costs";
+    brief.metaDescription = "Compare personal and consumer loans in Canada, including rates, fees, repayment terms and secured borrowing. See how a longer term affects total repayment.";
+    brief.questions = ["What is a personal or consumer loan?", "How do I compare personal loan costs and terms?", "How does a longer loan term affect total repayment?", "What should I compare before accepting a secured loan or line of credit?", "Which lender rules and complaint routes apply?"];
+    brief.outline = ["Identify the exact credit product and whether it is secured", "Compare interest, fees, payment schedule and total repayment", "Understand how longer terms affect cost", "Check lender disclosures and applicable protections", "Compare alternatives and plan repayment"];
+    brief.internalLinks = ["/search/article/heloc-canada", "/search/article/understanding-mortgages-canada", "/search/article/mortgage-renewal-canada", "/category/personal-loans"];
+    brief.sources = [...sourceSets["personal-loans"], "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html"];
+  }
+  if (slug === "home-insurance-canada") {
+    brief.seoTitle = "Home Insurance in Canada: Dwelling Coverage";
+    brief.metaDescription = "Understand dwelling, contents, liability and water coverage in Canada. Compare policy limits, deductibles and exclusions, and know what to ask your insurer.";
+    brief.questions = ["What does dwelling coverage mean in home insurance?", "How is dwelling coverage different from market value and contents coverage?", "How do deductibles, limits and exclusions affect a claim?", "What should condo owners confirm about corporation and unit insurance?", "Which provincial rules and policy terms should I check?"];
+    brief.outline = ["Identify the policy type and insured people", "Understand dwelling, contents and liability coverage", "Compare covered causes, limits, exclusions and deductibles", "Review condo or strata insurance responsibilities", "Prepare a policy and claims checklist"];
+    brief.internalLinks = ["/search/article/buying-a-condo-canada", "/search/article/first-time-home-buyer-guide-canada", "/category/home-insurance"];
+    brief.sources = [...sourceSets["home-insurance"], "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html"];
+  }
+  if (slug === "car-insurance-canada") {
+    brief.seoTitle = "Car Insurance in Canada: Coverage and Deductibles";
+    brief.metaDescription = "Learn how car insurance works in Canada, what coverage is mandatory by province, how deductibles affect claims and what to compare before choosing a policy.";
+    brief.questions = ["How does car insurance work in Canada?", "What auto insurance is mandatory in my province or territory?", "What is a car insurance deductible?", "How do deductibles affect a covered claim?", "What should I compare between auto insurance quotes?"];
+    brief.outline = ["Check mandatory coverage and the local insurance system", "Understand common coverages and deductibles", "Follow the claim process after an incident", "Compare quotes using accurate driver and vehicle details", "Verify current local rules with the regulator or public insurer"];
+    brief.internalLinks = ["/category/auto-insurance", "/search/article/home-insurance-canada"];
+    brief.sources = [...sourceSets["auto-insurance"], "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html"];
   }
   if (slug === "home-inspection-guide-canada") {
     brief.seoTitle = "Home Inspection Guide in Canada: What Buyers Need to Know";

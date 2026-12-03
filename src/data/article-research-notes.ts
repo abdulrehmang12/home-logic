@@ -1,0 +1,212 @@
+export type ArticleResearchNoteData = {
+  keyTakeaways: string[];
+  canadianRealityCheck: string;
+  holdWhen: string;
+  actWhen: string;
+};
+
+export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
+  "window-roof-replacement": {
+    keyTakeaways: [
+      "A leak, draft, or condensation issue does not by itself identify which component needs repair.",
+      "Compare repair and replacement using the full assembly, installation scope, and written quote.",
+      "Treat a roof window or skylight as a roof opening, not as an ordinary wall window.",
+    ],
+    canadianRealityCheck: "Product ratings, permits, installation requirements, and weather exposure depend on the exact product, building, and location.",
+    holdWhen: "The source of the problem or the proposed work scope is still unclear and there is no immediate safety concern.",
+    actWhen: "Water entry is active or a qualified assessment identifies a safety, structural, or building-envelope concern.",
+  },
+  "smart-home-repair": {
+    keyTakeaways: [
+      "Check device compatibility with the existing hub, network, and other equipment before replacing or expanding a system.",
+      "Review the manufacturer's privacy information, update support, and account-security options.",
+      "A device feature or protocol name alone does not establish that it will work with a particular setup.",
+    ],
+    canadianRealityCheck: "Support periods, privacy terms, and device functions vary by manufacturer and model; verify them in current product documentation.",
+    holdWhen: "Compatibility, continuing software support, or the handling of personal data has not been confirmed.",
+    actWhen: "A device is unsupported, cannot receive needed security updates, or is creating a reliability or privacy concern.",
+  },
+  "home-heating-guide": {
+    keyTakeaways: [
+      "Heating-system suitability depends on the home's heat loss, distribution system, local climate, and available energy sources.",
+      "Compare the complete installation and operating assumptions, not just equipment labels.",
+      "Ask for model-specific performance information and a written scope from a qualified contractor.",
+    ],
+    canadianRealityCheck: "Climate, utility rates, fuel availability, building conditions, and current programs differ by location and can change.",
+    holdWhen: "The home's heat-loss conditions, electrical capacity, or installation scope have not been assessed.",
+    actWhen: "The current system presents a safety concern or cannot maintain safe indoor conditions; contact a qualified professional.",
+  },
+  "home-insulation-guide": {
+    keyTakeaways: [
+      "Choose an insulation approach for the specific attic, wall, or foundation assembly rather than comparing R-values alone.",
+      "Air leakage, moisture control, and ventilation affect whether an insulation upgrade performs as intended.",
+      "Check local code requirements and program terms before choosing materials or scheduling work.",
+    ],
+    canadianRealityCheck: "Climate zones, adopted code provisions, existing assemblies, and incentive eligibility vary; confirm the rules for the property.",
+    holdWhen: "There is unresolved moisture, mould, or air-quality concern in the assembly being considered.",
+    actWhen: "The moisture source and assembly have been assessed and the proposed scope addresses air sealing, ventilation, and safe installation.",
+  },
+  "first-time-home-buyer-guide-canada": {
+    keyTakeaways: [
+      "A pre-approval is an early assessment, not a guarantee of final mortgage approval.",
+      "Budget for cash to close and ongoing ownership costs alongside the purchase price.",
+      "Complete financing, inspection, legal, and property due diligence before removing relevant conditions.",
+    ],
+    canadianRealityCheck: "Transfer taxes, municipal charges, buyer programs, and transaction requirements depend on the province, municipality, property, and buyer.",
+    holdWhen: "The budget, financing conditions, property information, or local closing costs remain uncertain.",
+    actWhen: "The financing and due diligence are complete, local costs are understood, and the agreement fits the buyer's plans.",
+  },
+  "understanding-mortgages-canada": {
+    keyTakeaways: [
+      "Compare the contract term, amortization, payment structure, fees, and prepayment privileges—not only the rate.",
+      "Fixed and variable products can respond differently to rate changes and payment adjustments.",
+      "A lender's approval amount is not necessarily a comfortable household budget.",
+    ],
+    canadianRealityCheck: "Qualification and contract terms depend on the transaction, lender, borrower, and current federal or provincial requirements.",
+    holdWhen: "The offer's payment-change rules, penalties, or total cost are not clear in the written documents.",
+    actWhen: "The borrower has compared equivalent offers and tested payments against their own budget and risk tolerance.",
+  },
+  "home-inspection-guide-canada": {
+    keyTakeaways: [
+      "An inspection is a visual assessment within an agreed scope, not a guarantee or a substitute for specialist investigation.",
+      "Read the report for limitations, safety concerns, and recommended follow-up—not only the summary.",
+      "Confirm inspection scope, access, timing, and any offer-condition deadlines in advance.",
+    ],
+    canadianRealityCheck: "Inspection practices, applicable standards, licensing, and legal requirements can differ by province and service provider.",
+    holdWhen: "A material finding needs specialist assessment or the report's scope and limitations are not understood.",
+    actWhen: "The findings and any follow-up assessments are understood before a purchase condition or repair decision is finalized.",
+  },
+  "personal-loans-canada": {
+    keyTakeaways: [
+      "Compare amount advanced, interest, fees, payment schedule, term, and total repayment.",
+      "A lower payment can result from a longer repayment period and may increase total cost.",
+      "Secured borrowing can put the pledged asset at risk if the agreement is not met.",
+    ],
+    canadianRealityCheck: "Lender oversight and consumer protections depend on the lender, product, and province or territory.",
+    holdWhen: "The lender, complete cost, collateral terms, or complaint route has not been verified.",
+    actWhen: "The written terms are understood and the payment fits a realistic budget without relying on an unverified claim.",
+  },
+  "home-insurance-canada": {
+    keyTakeaways: [
+      "The policy wording, limits, exclusions, deductibles, and endorsements determine coverage for a particular loss.",
+      "Dwelling replacement cost is different from market value and contents coverage.",
+      "Ask specifically how water damage, deductibles, and additional living expenses are treated.",
+    ],
+    canadianRealityCheck: "Available coverage and policy terms vary by insurer, property, location, and the facts of a claim.",
+    holdWhen: "A coverage summary leaves an important exclusion, limit, or endorsement unclear.",
+    actWhen: "The insurer or licensed representative has explained the applicable wording and the policy reflects the home's current use and features.",
+  },
+  "car-insurance-canada": {
+    keyTakeaways: [
+      "Mandatory coverage and insurance systems differ across provinces and territories.",
+      "A deductible is only one part of a policy comparison; limits, exclusions, and optional coverages matter too.",
+      "Compare quotes using the same accurate driver, vehicle, and coverage details.",
+    ],
+    canadianRealityCheck: "Confirm current mandatory coverage, regulator information, and claim procedures for the province or territory where the vehicle is registered.",
+    holdWhen: "The quote uses different coverage or driver details, making a comparison unreliable.",
+    actWhen: "The local mandatory requirements and written policy terms have been checked before coverage starts or changes.",
+  },
+  "tenant-insurance-guide-canada": {
+    keyTakeaways: [
+      "A landlord's building policy does not automatically insure a tenant's belongings or personal liability.",
+      "Review contents limits, deductibles, exclusions, and additional living expense terms.",
+      "Tell the insurer about relevant household, occupancy, or business-use details.",
+    ],
+    canadianRealityCheck: "Tenant-policy terms and legal obligations depend on the contract and provincial or territorial rules.",
+    holdWhen: "The tenant is unsure what the landlord's policy covers or what their own policy would pay for.",
+    actWhen: "The policy reflects the actual household and the tenant understands its limits and claim requirements.",
+  },
+  "home-maintenance-checklist-canada": {
+    keyTakeaways: [
+      "Use a checklist as a prompt to inspect the home, not as a substitute for product manuals or professional advice.",
+      "Prioritize active leaks, safety issues, and conditions that can cause further damage.",
+      "Record what was checked, what needs follow-up, and who is qualified to do the work.",
+    ],
+    canadianRealityCheck: "Seasonal timing and maintenance needs vary with climate, property design, equipment, and local conditions.",
+    holdWhen: "A task involves an unfamiliar system, hazardous material, electrical or structural work, or unsafe access.",
+    actWhen: "A condition is worsening or safety-critical; use a qualified professional when the work is outside the homeowner's competence.",
+  },
+  "bathroom-renovation-planning-canada": {
+    keyTakeaways: [
+      "Define the work scope, materials, schedule, exclusions, and payment milestones in writing.",
+      "Moisture management, ventilation, plumbing, and electrical work can affect durability and safety.",
+      "Check permit and contractor requirements with the municipality before work begins.",
+    ],
+    canadianRealityCheck: "Permits, code adoption, licensing, and project requirements vary by province and municipality.",
+    holdWhen: "The quote omits critical scope, the source of moisture is unresolved, or required approvals are unknown.",
+    actWhen: "The scope, approvals, qualified trades, and written terms are clear and any underlying moisture issue has been addressed.",
+  },
+  "debt-consolidation-canada": {
+    keyTakeaways: [
+      "Compare total repayment, fees, term, and interest—not only a lower monthly payment.",
+      "Consolidation does not erase debt and can cost more if repayment is extended or new balances are added.",
+      "Securing previously unsecured debt against a home or other asset changes the consequences of missed payments.",
+    ],
+    canadianRealityCheck: "Available options and protections depend on the lender, debt type, agreement, and applicable regulator.",
+    holdWhen: "The proposal's fees, total cost, collateral, or effect on the existing accounts is unclear.",
+    actWhen: "The written comparison shows an affordable repayment plan and the borrower understands the risks and alternatives.",
+  },
+  "closing-costs-buying-house-canada": {
+    keyTakeaways: [
+      "Cash to close includes more than the down payment; the exact items depend on the property and transaction.",
+      "Transfer taxes, exemptions, and local charges must be checked for the property's jurisdiction.",
+      "Use a current written estimate and confirm final adjustments with the closing professional.",
+    ],
+    canadianRealityCheck: "Provincial and municipal taxes, rebates, deadlines, and exemptions vary and may change; verify them with the responsible authority.",
+    holdWhen: "The buyer is relying on a national estimate instead of costs confirmed for the property's location and transaction.",
+    actWhen: "The closing statement and required funds have been reviewed with the relevant legal or transaction professional.",
+  },
+  "mortgage-renewal-canada": {
+    keyTakeaways: [
+      "Compare the renewal offer with equivalent written offers before the current term ends.",
+      "A lender switch may involve qualification, legal, appraisal, discharge, or registration costs.",
+      "Check payment, flexibility, penalties, and renewal terms as well as the interest rate.",
+    ],
+    canadianRealityCheck: "Qualification rules depend on the transaction and lender; confirm current OSFI guidance and lender requirements.",
+    holdWhen: "The renewal terms or the costs and qualification requirements for switching are still unclear.",
+    actWhen: "The borrower has compared the full contract, confirmed timing, and chosen a payment and term that fit their budget.",
+  },
+  "heloc-canada": {
+    keyTakeaways: [
+      "A HELOC is borrowing secured by a home; the lender's agreement controls access and repayment.",
+      "A variable rate can change borrowing costs, and an interest-only minimum may not repay principal.",
+      "Track each draw and its purpose; tax treatment depends on use and applicable CRA rules.",
+    ],
+    canadianRealityCheck: "Equity limits, qualification, lender terms, and tax treatment depend on current rules and the borrower's circumstances.",
+    holdWhen: "There is no principal repayment plan or the borrower is depending on unused credit as emergency savings.",
+    actWhen: "The amount, repayment plan, rate risk, fees, and consequences of default are understood before borrowing.",
+  },
+  "property-taxes-canada": {
+    keyTakeaways: [
+      "A property-tax bill can include an assessment, local rates, levies, credits, and adjustments.",
+      "Assessment and billing processes are local; a neighbour's bill may not be comparable.",
+      "Check the notice for the responsible authority, deadlines, payment options, and review process.",
+    ],
+    canadianRealityCheck: "Assessment dates, property classes, tax rates, relief programs, and appeal routes vary by province and municipality.",
+    holdWhen: "A bill or assessment appears wrong but the valuation period, property class, or responsible authority has not been checked.",
+    actWhen: "A payment or review deadline is approaching; contact the authority named on the notice promptly.",
+  },
+  "buying-a-condo-canada": {
+    keyTakeaways: [
+      "Condo fees alone do not show whether the building is financially prepared for future repairs.",
+      "Review the applicable status or strata documents, budgets, meeting records, insurance, and repair plans.",
+      "Add property tax, utilities, unit insurance, closing costs, and possible future changes to the ownership budget.",
+    ],
+    canadianRealityCheck: "Condominium and strata documents, disclosure rules, and owner obligations differ by province.",
+    holdWhen: "Important corporation documents, upcoming work, insurance exposure, or legal obligations have not been reviewed.",
+    actWhen: "The buyer has reviewed the applicable records and understands both current costs and material future risks.",
+  },
+  "property-line-disputes-canada": {
+    keyTakeaways: [
+      "A fence or online map does not by itself establish the legal property boundary.",
+      "Registered plans and a surveyor can help assess the physical evidence; legal remedies are a separate question.",
+      "Keep records and check the local process before moving or altering a disputed structure.",
+    ],
+    canadianRealityCheck: "Boundary, fence, notice, and dispute procedures differ by province and may involve municipal rules.",
+    holdWhen: "The evidence is limited to a fence, informal map, or assumption about who owns or must pay for a structure.",
+    actWhen: "Construction, a formal notice, or a deadline is imminent; obtain timely advice from the appropriate local professional.",
+  },
+};
+
+export const articleResearchMethodology =
+  "This guide summarizes the Canadian government, regulator, professional, or other primary-source references linked here. Source links are provided so readers can check current requirements and product terms directly. No individual professional reviewer or hands-on product testing is claimed.";
