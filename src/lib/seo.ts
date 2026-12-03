@@ -32,6 +32,10 @@ export function organizationJsonLd() {
     "@id": organizationId,
     name: "Home Logic",
     url: canonicalUrl("/"),
+    logo: {
+      "@type": "ImageObject",
+      url: canonicalUrl("/images/home-logic-canada-logo.png"),
+    },
   };
 }
 

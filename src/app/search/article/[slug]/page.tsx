@@ -728,9 +728,11 @@ const introductionHeadings: Record<string, string> = {
   "personal-loans-canada": "Identify the product and total cost",
   "home-insurance-canada": "Start with the policy, not a coverage label",
   "car-insurance-canada": "Check the rules where the vehicle is registered",
+  "winter-tire-insurance-rules-canada": "Separate road-law requirements from insurer discounts",
   "tenant-insurance-guide-canada": "Separate tenant coverage from the building policy",
   "home-maintenance-checklist-canada": "Prioritize the home's risks",
   "bathroom-renovation-planning-canada": "Define scope before choosing finishes",
+  "basement-finishing-waterproofing-canada": "Find and address moisture before framing",
   "debt-consolidation-canada": "Compare repayment, not monthly payment",
   "closing-costs-buying-house-canada": "Estimate cash to close for this property",
   "mortgage-renewal-canada": "Start with maturity date and remaining balance",
@@ -1357,6 +1359,116 @@ const expansionArticles: Record<string, Article> = {
     sources: [{ name: "Financial Consumer Agency of Canada — Home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { name: "Insurance Bureau of Canada — Water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }, { name: "Insurance Bureau of Canada — Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }, { name: "Insurance Bureau of Canada — How to file a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }],
     related: [{ title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" }, { title: "Car Insurance in Canada", slug: "car-insurance-canada" }],
   },
+  "winter-tire-insurance-rules-canada": {
+    title: "Winter Tire Insurance Rules in Canada: Province-by-Province Guide",
+    category: "AUTO & CAR INSURANCE",
+    description: "Compare Québec's winter tire law, B.C.'s designated-highway rules and Ontario's insurance discount requirement. Confirm tire markings and insurer conditions before changing tires.",
+    published: "December 3, 2026",
+    readTime: "8 min read",
+    introduction: "Winter tires can be a road-law requirement in one place, a route-specific requirement in another, and a potential insurance discount elsewhere. Québec's seasonal law, British Columbia's designated-highway rules and Ontario's insurance regulation do not create one national rule. Check the law for the vehicle's registration location and planned route, then confirm the exact tire and calendar terms with the insurer. This guide is educational; the current regulation, road signs and policy wording control.",
+    sections: [
+      {
+        heading: "Separate road rules from insurance discounts",
+        body: [
+          "A winter-tire law and an insurer discount answer different questions. Québec requires most covered road vehicles registered in the province to use qualifying winter tires during a defined period. British Columbia requires compliant tires or chains on designated highways during the signed seasonal period. Ontario's regulation requires insurers to offer a winter-tire discount for eligible policies; it is not a general winter-driving mandate for private drivers.",
+          "The table is a starting point, not a complete list of vehicle classes, route exceptions or enforcement details. Check the current rule for the vehicle and route before travelling, especially when crossing provincial borders."
+        ],
+        sourceLinks: [
+          { label: "SAAQ: Winter preparation and Québec's four-tire requirement", url: "https://saaq.gouv.qc.ca/en/road-safety/modes-transportation/automobile/maintenance-safety/winter-preparation" },
+          { label: "B.C.: Winter tire requirements on designated highways", url: "https://gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/about-winter-tires" },
+          { label: "Ontario Regulation 222/15: Automobile Insurance", url: "https://www.ontario.ca/laws/regulation/r15222" },
+          { label: "FSRA Ontario: Auto insurance", url: "https://www.fsrao.ca/consumers/auto-insurance" }
+        ],
+        table: {
+          caption: "Examples of how winter-tire rules differ in three provinces",
+          headers: ["Jurisdiction", "Rule type", "Timing and tire requirement", "What to verify"],
+          rows: [
+            ["Québec", "Provincial road-use law for most motorized road vehicles registered in Québec.", "December 1 through March 15 inclusive; qualifying vehicles generally need four winter tires. SAAQ identifies the mountain/snowflake pictogram or studded tires as qualifying.", "Vehicle-class exceptions, current statutory details, tire condition and any route or operating rules."],
+            ["British Columbia", "Requirements apply on designated highways, not every road in the province.", "The seasonal period is generally October 1 through April 30, although some routes end March 31. M+S or 3PMSF tires are accepted on standard passenger vehicles, with at least 3.5 mm of tread and at least two matching tires on the primary drive axle; four evenly matched tires are recommended.", "The exact route signs, current dates, tire marking and tread depth; check whether chains are required for the vehicle or conditions."],
+            ["Ontario", "Insurance regulation requires insurers to offer a winter-tire discount for eligible auto policies; it does not create a general winter-tire driving mandate.", "The regulation concerns a discount on contracts issued or renewed from January 1, 2016, for an automobile equipped with winter tires.", "The insurer's approved definition, eligible tires, required wheels, proof and policy-specific seasonal dates."]
+          ]
+        },
+        internalLinks: [
+          { label: "Car Insurance in Canada", href: "/search/article/car-insurance-canada" },
+          { label: "Auto & Car Insurance guides", href: "/category/auto-insurance" }
+        ]
+      },
+      {
+        heading: "Read the tire markings, not just the product name",
+        body: [
+          "M+S means Mud and Snow, but the marking alone does not establish the same snow-traction performance as the Three-Peak Mountain Snowflake (3PMSF) symbol, nor does it establish every province's winter definition or an insurer's discount criteria. The 3PMSF symbol is a separate snow-performance designation. British Columbia accepts specified M+S and 3PMSF tires for designated-highway requirements, sets a minimum tread depth for legal tires, and recommends four evenly matched winter tires.",
+          "All-weather is a product category, not a promise that every insurer will treat the tire as eligible for a winter discount. Some all-weather models carry the 3PMSF symbol; check the sidewall and the insurer's approved criteria for the exact make and model. Dedicated winter tires are intended for seasonal winter use rather than year-round use, but both types may carry 3PMSF. The phrase \"winter tire\" in a policy or regulation may have a specific definition, so do not rely on a retailer's label alone."
+        ],
+        sourceLinks: [
+          { label: "B.C.: accepted winter-tire markings and tread requirements", url: "https://gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/about-winter-tires" },
+          { label: "Ontario Regulation 222/15: Automobile Insurance", url: "https://www.ontario.ca/laws/regulation/r15222" }
+        ],
+        table: {
+          caption: "Tire labels and the questions they do not answer by themselves",
+          headers: ["Marking or type", "What it indicates", "Check before relying on it"],
+          rows: [
+            ["M+S", "A Mud and Snow marking on the tire.", "Whether the local road rule accepts it and whether the insurer recognizes that tire for a discount."],
+            ["3PMSF", "The Three-Peak Mountain Snowflake symbol indicates a separate snow-performance designation.", "Whether the insurer accepts the exact tire and whether the marking satisfies the route's current requirements."],
+            ["All-weather", "A product description commonly used for tires designed for year-round use; some models carry 3PMSF.", "The actual sidewall symbol and the insurer's written eligibility criteria; the name alone is not proof."],
+            ["Dedicated winter tire", "A tire marketed for seasonal cold-weather use.", "The legal definition, all-wheel fitment, approved tire models and any insurer calendar or documentation requirements."]
+          ]
+        },
+        internalLinks: [{ label: "Home Maintenance Checklist for Canadian Homeowners", href: "/search/article/home-maintenance-checklist-canada" }]
+      },
+      {
+        heading: "Confirm the insurer's discount conditions in writing",
+        body: [
+          "Ontario's regulation requires the insurer to offer a winter-tire discount, but it does not make every tire marketing term or installation pattern automatically eligible. Ask the insurer which tire markings and models qualify, whether all four wheels must be equipped, what proof is accepted, and when the discount applies. The answer can depend on the insurer's approved rules and your policy.",
+          "There is no single Canadian insurer calendar. A policy may define its own installation or removal dates, which need not match Québec's legal dates or every B.C. highway season. Ask how an early tire change, a replacement tire, or a temporary mismatch affects eligibility. Keep the written answer with the policy documents rather than assuming a common November-to-March window."
+        ],
+        checklist: {
+          heading: "Questions to ask before claiming a discount",
+          items: [
+            "Does the insurer accept this exact tire model and its M+S or 3PMSF marking?",
+            "Must all four wheels have qualifying tires, and must the tires be matched?",
+            "What installation, removal or renewal dates apply to this policy?",
+            "What proof is needed: a receipt, tire details, photographs or another record?",
+            "How should a replacement, puncture repair or temporary mismatch be reported?"
+          ]
+        },
+        sourceLinks: [
+          { label: "FSRA Ontario: Auto insurance consumer information", url: "https://www.fsrao.ca/consumers/auto-insurance" },
+          { label: "Ontario Regulation 222/15: Automobile Insurance", url: "https://www.ontario.ca/laws/regulation/r15222" },
+          { label: "IBC: Auto insurance", url: "https://www.ibc.ca/insurance-basics/auto" }
+        ]
+      },
+      {
+        heading: "Avoid assumptions about a winter claim",
+        body: [
+          "A tire mismatch, an early seasonal change or the absence of a discount does not by itself establish that an insurance claim is denied. Coverage depends on the policy, applicable law and facts of the loss. However, a discount can be adjusted if the policy's eligibility conditions are no longer met, and inaccurate information may create a separate problem. Tell the insurer what changed and ask how the policy should be updated.",
+          "After a collision, follow the ordinary safety and reporting steps and contact the insurer promptly. Keep purchase and installation records, tire specifications, maintenance information and written discount terms. If there is a dispute, ask the insurer to identify the specific policy wording or rule it is applying and use the regulator's complaint process for the jurisdiction."
+        ],
+        internalLinks: [
+          { label: "Car Insurance in Canada: coverage and claims", href: "/search/article/car-insurance-canada" },
+          { label: "Auto & Car Insurance guides", href: "/category/auto-insurance" },
+          { label: "Home Maintenance Checklist for Canadian Homeowners", href: "/search/article/home-maintenance-checklist-canada" }
+        ],
+        sourceLinks: [{ label: "IBC: Auto insurance", url: "https://www.ibc.ca/insurance-basics/auto" }]
+      }
+    ],
+    faqs: [
+      { question: "Are winter tires required by law across Canada?", answer: "There is no single national winter-tire rule. Québec has a seasonal requirement for most covered vehicles registered there, while British Columbia applies requirements to designated highways. Check the current rules for the vehicle and route." },
+      { question: "Does Ontario require drivers to use winter tires?", answer: "Ontario Regulation 222/15 requires insurers to offer a winter-tire discount for eligible policies. It is an insurance discount requirement, not a general provincial winter-driving mandate." },
+      { question: "Do all-weather tires qualify for an Ontario insurance discount?", answer: "It depends on the insurer's eligibility criteria and the exact tire. Check its sidewall markings and obtain the insurer's written confirmation rather than relying on the all-weather label." },
+      { question: "Can removing winter tires early invalidate a claim?", answer: "Not automatically. The policy wording, local law and facts of the loss govern a claim. A seasonal change may affect a discount if it breaches the insurer's stated conditions, so ask the insurer how to report it." }
+    ],
+    sources: [
+      { name: "Financial Services Regulatory Authority of Ontario — Auto insurance", url: "https://www.fsrao.ca/consumers/auto-insurance" },
+      { name: "Ontario Regulation 222/15 — Automobile Insurance", url: "https://www.ontario.ca/laws/regulation/r15222" },
+      { name: "SAAQ — Winter preparation", url: "https://saaq.gouv.qc.ca/en/road-safety/modes-transportation/automobile/maintenance-safety/winter-preparation" },
+      { name: "Government of British Columbia — Winter tire requirements on designated highways", url: "https://gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/about-winter-tires" },
+      { name: "Insurance Bureau of Canada — Auto insurance", url: "https://www.ibc.ca/insurance-basics/auto" }
+    ],
+    related: [
+      { title: "Car Insurance in Canada: Complete Guide", slug: "car-insurance-canada" },
+      { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" }
+    ]
+  },
   "car-insurance-canada": {
     title: "Car Insurance in Canada: Complete Guide", category: "AUTO & CAR INSURANCE", description: "A Canadian overview of auto insurance, mandatory provincial coverage, optional protection and questions to ask when comparing policies.", published: "November 13, 2026", readTime: "10 min read",
     introduction: "Canadian auto insurance is shaped by provincial and territorial law, the policy contract, and the insurer or public plan that provides coverage. The same coverage label can have different details across jurisdictions, while requirements and claim systems can change. This guide explains the main concepts and gives you a quote-comparison worksheet. Use it as a starting point, then confirm the current rules and policy wording with the regulator and insurer for the vehicle's registration location.",
@@ -1699,6 +1811,145 @@ const expansionArticles: Record<string, Article> = {
       { title: "Home Inspection Guide in Canada", slug: "home-inspection-guide-canada" },
       { title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" },
       { title: "Home Heating Guide for Canadian Homeowners", slug: "home-heating-guide" },
+    ]
+  },
+  "basement-finishing-waterproofing-canada": {
+    title: "Finishing a Basement in Canada: Moisture, Code and Costs",
+    category: "HOME IMPROVEMENT & RENOVATIONS",
+    description: "Plan a Canadian basement finish around moisture screening, foundation drainage, locally adopted code, insurance questions and comparable project quotes.",
+    published: "December 3, 2026",
+    readTime: "12 min read",
+    introduction: "A finished basement hides much of the foundation behind insulation and drywall, so water management and the wall assembly need attention before framing. A dry-looking slab or a new sump pump does not establish that the whole foundation is ready to close in. This guide lays out practical checks, code questions and quote variables for Canadian homeowners; moisture diagnosis, structural work and code interpretation should be confirmed with qualified professionals and the local authority.",
+    sections: [
+      {
+        heading: "Screen the slab and drainage before framing",
+        body: [
+          "Use a polyethylene patch as an initial screen for moisture moving through the slab. CMHC describes sealing a clear sheet about 600 mm by 600 mm to the floor and leaving it in place for at least two to three days. A 48-hour check is the short end of that guidance, not a pass/fail approval for construction: a dry patch only describes the test locations and period, and it does not rule out a wall leak, seasonal groundwater or a later plumbing failure. If moisture appears beneath the sheet, or you see efflorescence, water staining, persistent dampness or a musty odour, identify and address the source before covering the area.",
+          "Check the exterior water path as well as the slab. Look for grading that directs water toward the foundation, downspouts that discharge beside the wall, damaged extensions, visible cracks or recurring pooling. Where the property has weeping tile or a sump system, confirm the condition, discharge route and pump operation with a qualified person; a pump cannot correct every drainage or foundation problem. Ongoing dampness can support mould growth behind new drywall, so do not frame over signs of active water or assume a finished interior surface will waterproof the foundation."
+        ],
+        sourceLinks: [
+          { label: "CMHC: Basement floor moisture and polyethylene patch test (PDF)", url: "https://assets.cmhc-schl.gc.ca/sf/project/archive/publications/rht-penrt/63741.pdf" },
+          { label: "IBC: Flood and water protection for properties", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+          { label: "Health Canada: Moisture and mould in the home", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }
+        ],
+        table: {
+          caption: "Pre-framing checks that help identify hidden water risks",
+          headers: ["Check", "What to look for", "Next step if uncertain"],
+          rows: [
+            ["Concrete slab", "Moisture under a sealed polyethylene patch, efflorescence, stains or recurring dampness.", "Repeat screening at more than one location and get a qualified assessment before selecting flooring or closing the wall."],
+            ["Grading and downspouts", "Ground sloping toward the foundation, short or damaged downspouts, or water pooling near the house.", "Correct the exterior water route safely and confirm discharge does not create a neighbour or municipal drainage problem."],
+            ["Foundation and wall", "Cracks, seepage, damaged finishes, musty odour or evidence of earlier water entry.", "Find whether water is active and identify the source; do not conceal it behind a new wall."],
+            ["Weeping tile and sump", "Unknown system condition, pump that does not operate as expected, blocked discharge or no clear maintenance history.", "Ask a qualified drainage or plumbing professional to verify the installed system and any backup arrangement."]
+          ]
+        },
+        internalLinks: [{ label: "Home Maintenance Checklist for Canadian Homeowners", href: "/search/article/home-maintenance-checklist-canada" }]
+      },
+      {
+        heading: "Choose a wall assembly that manages heat and moisture",
+        body: [
+          "A basement wall is not the same as an above-grade stud wall: concrete stays cold in winter, and air leakage or moisture movement can bring indoor water vapour to cold surfaces. Insulation, air control, vapour control and the ability of the assembly to dry must work together. Do not press fiberglass batts against concrete and add a second interior polyethylene sheet without a code-compliant assembly design; moisture trapped between low-permeance layers can remain hidden and damage materials.",
+          "Continuous rigid foam board, including XPS products, can provide a thermal break when the board, joints, edges and transitions are detailed as part of the assembly. Closed-cell spray foam can conform to irregular surfaces and limit air movement when properly specified and installed, but it is not a repair for water entry and can conceal the foundation from later view. Product properties, thickness, fire protection, wiring, substrate condition and local code requirements matter. Ask the designer or installer to explain the complete assembly and its drying path rather than choosing a material by name alone."
+        ],
+        sourceLinks: [
+          { label: "NRCan: Keeping the Heat In — insulation and air leakage", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
+          { label: "CMHC: Basement floor moisture guidance (PDF)", url: "https://assets.cmhc-schl.gc.ca/sf/project/archive/publications/rht-penrt/63741.pdf" },
+          { label: "Health Canada: Moisture and mould in the home", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }
+        ],
+        table: {
+          caption: "Basement insulation approaches to discuss with a qualified designer",
+          headers: ["Approach", "Potential role", "Questions and risks to resolve"],
+          rows: [
+            ["Continuous rigid foam board", "Can separate the interior framing from cold concrete and contribute to a continuous thermal layer.", "What product and thickness fit the assembly, how joints and edges are sealed, how the wall can dry, and what fire protection is required?"],
+            ["Closed-cell spray foam", "Can conform to a foundation surface and provide insulation and air-control functions when correctly specified and installed.", "Is the substrate dry and suitable, who verifies the installation, how will wiring and fire protection be handled, and could the foam conceal future water entry?"],
+            ["Fiberglass batts with an interior vapour barrier", "May be used only as part of an assembly designed for the local climate and foundation conditions.", "Will air or moisture reach cold concrete, where is the vapour control layer, can the assembly dry, and does the detail comply with local code? Avoid an improvised second polyethylene layer."]
+          ]
+        },
+        internalLinks: [{ label: "Home Insulation Guide for Canadian Homes", href: "/search/article/home-insulation-guide" }]
+      },
+      {
+        heading: "Verify permits, bedroom egress and headroom locally",
+        body: [
+          "The National Building Code is a model code; provinces and territories adopt or amend it, and municipalities administer permits and inspections. Ask the local building department about the exact work before framing, adding plumbing, changing structure, creating a bedroom or making a separate dwelling unit. A permit and inspection may be required even when the work appears cosmetic, and existing-building rules can differ from new-construction assumptions.",
+          "For a bedroom, verify the required clear, openable egress area, minimum opening dimensions, sill and window-well clearance, and whether the route is actually usable in an emergency. Ontario's 2024 Building Code Compendium provides one province-specific example: the required bedroom window opening has an unobstructed open portion of at least 0.35 m² with no dimension under 380 mm; where it opens into a window well, the code requires at least 550 mm of clearance in front. These are clear-opening dimensions, not rough-frame measurements, and should not be applied as a nationwide rule.",
+          "Ceiling-height requirements depend on the room and code edition. In Ontario's 2024 Building Code Compendium, a bedroom must have 2,300 mm of height over at least 50% of the required floor area, or 2,100 mm over all of it; a general basement space has a different rule, including allowances under beams and ducts. The same Ontario code requires interconnection when more than one smoke alarm is required in a dwelling unit and has additional interconnection rules for a house with a secondary suite. Carbon-monoxide alarm placement and installation also depend on the applicable code and building conditions. Confirm the current local requirements rather than assuming that a finished room automatically qualifies as a legal bedroom."
+        ],
+        sourceLinks: [
+          { label: "NRC: Codes Canada and the model-code system", url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada" },
+          { label: "Ontario: 2024 Building Code Compendium, Part 9", url: "https://www.ontario.ca/document/2024-building-code-compendium/part-9-housing-and-small-buildings" }
+        ],
+        table: {
+          caption: "Code and permit checkpoints before finishing a basement",
+          headers: ["Item", "What to verify", "Important limitation"],
+          rows: [
+            ["Building permit and inspections", "Whether the scope changes structure, plumbing, electrical, heating, fire separation, occupancy or creates a secondary suite.", "Permit triggers and approval steps depend on the municipality, province and project scope."],
+            ["Bedroom egress", "The clear opening area and dimensions, operation from inside, window-well clearance and route to the exterior.", "Ontario's 2024 Part 9 example is 0.35 m² minimum clear area, no clear dimension below 380 mm, and 550 mm in front of a window well; verify local adoption and applicable exceptions."],
+            ["Ceiling height", "The height over the required floor area for the room's intended use, including beams, ducts and finished-floor buildup.", "Ontario's 2024 code example requires 2,300 mm over at least 50% of a bedroom's required floor area or 2,100 mm over all of it; a general basement space has a separate rule. Verify the current local code."],
+            ["Smoke and carbon-monoxide alarms", "Required locations, power supply, interconnection and whether adding a bedroom or secondary suite changes the requirements.", "Ontario's 2024 code requires interconnection where more than one smoke alarm is required in a dwelling unit; CO alarm rules and local adoption must be checked separately."]
+          ]
+        },
+        internalLinks: [
+          { label: "Bathroom Renovation Planning in Canada", href: "/search/article/bathroom-renovation-planning-canada" },
+          { label: "Home Improvement & Renovations category", href: "/category/home-renovation" }
+        ]
+      },
+      {
+        heading: "Review insurance and Ontario property-assessment implications",
+        body: [
+          "Tell the home insurer about the planned work before it begins and ask whether construction activity, a newly finished area, changed occupancy or new plumbing affects the policy, coverage limit or conditions. Ask specifically whether sewer-backup and overland-water protection are included, excluded or available by endorsement, and what deductibles, limits or prevention conditions apply. An upgraded basement is not automatically covered for every source of water.",
+          "In Ontario, MPAC lists a finished basement among residential property characteristics and may adjust an assessment for major renovations or additions. Assessment is not the same as a tax bill: the municipality sets tax rates and applies them to assessed values. A project cost does not translate one-for-one into a property-tax increase. For a property elsewhere in Canada, check the local assessment authority and municipality."
+        ],
+        sourceLinks: [
+          { label: "IBC: Flood and water protection and insurance questions", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+          { label: "MPAC: How residential properties are assessed", url: "https://www.mpac.ca/en/PropertyTypes/ResidentialPropertyAssessments/Howweassessresidentialproperties" }
+        ],
+        internalLinks: [
+          { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" },
+          { label: "Property Taxes in Canada", href: "/search/article/property-taxes-canada" }
+        ]
+      },
+      {
+        heading: "Compare the full project scope, not a generic price",
+        body: [
+          "Basement-finishing quotes are difficult to compare when one includes drainage or egress work and another assumes the space is already dry and code-ready. Ask each contractor to price the same scope and list assumptions, exclusions, allowances, permits, inspections, cleanup, taxes, schedule, change orders and warranty responsibilities. Keep structural repairs, water management and required safety work separate from optional finish upgrades.",
+          "Use the estimate to surface project-specific cost drivers rather than relying on a national price range: foundation or drainage repairs, sump work, egress-window excavation and wells, insulation and fire protection, electrical capacity, plumbing and ventilation, ceiling obstructions, moisture-resistant materials, waste removal and inspection requirements. Ask who is responsible for each item and what happens if concealed damage is found. Do not close the wall until the moisture plan, approved assembly and inspection responsibilities are clear."
+        ],
+        sourceLinks: [{ label: "Innovation, Science and Economic Development Canada: Home renovations and written contracts", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" }],
+        checklist: {
+          heading: "Make basement-finishing quotes comparable",
+          items: [
+            "Provide every contractor the same written scope and current site information.",
+            "Separate water, structural and drainage work from insulation and finishes.",
+            "Record product, assembly, egress, alarm, permit and inspection assumptions.",
+            "List allowances, exclusions, disposal, taxes, payment milestones and schedule.",
+            "Require written change orders if hidden conditions alter scope, cost or timing."
+          ]
+        },
+        internalLinks: [
+          { label: "Bathroom Renovation Planning in Canada", href: "/search/article/bathroom-renovation-planning-canada" },
+          { label: "Home Improvement & Renovations category", href: "/category/home-renovation" }
+        ]
+      }
+    ],
+    faqs: [
+      { question: "Is a 48-hour plastic-sheet test enough to confirm a basement is dry?", answer: "No. CMHC describes a sealed polyethylene patch of about 600 mm by 600 mm left on the slab for at least two to three days. It is an initial screen at a test location, not proof that the entire basement is dry or ready to finish." },
+      { question: "Can I put fiberglass batts directly against a concrete basement wall?", answer: "Do not assume that is safe. Cold concrete, air leakage and moisture can create condensation or hidden damage. Have the full insulation, air-control and vapour-control assembly designed for the foundation and local code." },
+      { question: "What egress-window opening is required for a basement bedroom?", answer: "Requirements depend on the adopted code and project. Ontario's 2024 Part 9 example requires an unobstructed opening of at least 0.35 m² with no dimension below 380 mm, plus 550 mm of clearance in front when the window opens into a well. Verify the current rules with the local building department." },
+      { question: "Does every basement finish need a building permit?", answer: "There is no single nationwide answer. Permit and inspection requirements depend on the work, occupancy and local authority. Ask the municipality before framing or adding a bedroom, plumbing, electrical work or a separate dwelling unit." },
+      { question: "Can finishing a basement change insurance or property taxes?", answer: "It can affect what you need to disclose to an insurer and may affect assessment in jurisdictions such as Ontario. Ask your insurer about coverage and endorsements; check the local assessment authority for how improvements are treated. Assessment changes do not translate one-for-one into a tax bill." }
+    ],
+    sources: [
+      { name: "Canada Mortgage and Housing Corporation — Basement floor moisture and polyethylene patch test (PDF)", url: "https://assets.cmhc-schl.gc.ca/sf/project/archive/publications/rht-penrt/63741.pdf" },
+      { name: "National Research Council Canada — Codes Canada", url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada" },
+      { name: "Government of Ontario — 2024 Building Code Compendium, Part 9", url: "https://www.ontario.ca/document/2024-building-code-compendium/part-9-housing-and-small-buildings" },
+      { name: "Insurance Bureau of Canada — Flood and water protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+      { name: "Municipal Property Assessment Corporation — How residential properties are assessed", url: "https://www.mpac.ca/en/PropertyTypes/ResidentialPropertyAssessments/Howweassessresidentialproperties" },
+      { name: "Innovation, Science and Economic Development Canada — Home renovations", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations" },
+      { name: "Health Canada — Guide to addressing moisture and mould indoors", url: "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html" }
+    ],
+    related: [
+      { title: "Bathroom Renovation Planning in Canada", slug: "bathroom-renovation-planning-canada" },
+      { title: "Home Insulation Guide for Canadian Homes", slug: "home-insulation-guide" },
+      { title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" }
     ]
   },
   "bathroom-renovation-planning-canada": {

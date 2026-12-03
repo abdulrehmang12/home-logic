@@ -153,8 +153,10 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["personal-loans-canada", "Personal Loans in Canada: A Complete Guide", "personal-loans", "Compare common personal loan features, interest costs, fees, security and repayment before borrowing.", ["personal loans Canada", "consumer loans Canada", "long-term personal loans Canada", "compare personal loan offers"]],
   ["home-insurance-canada", "Home Insurance in Canada: Complete Guide", "home-insurance", "Understand common home insurance protections, exclusions, deductibles and questions to ask your insurer.", ["home insurance Canada", "dwelling coverage Canada", "home insurance deductibles and limits"]],
   ["car-insurance-canada", "Car Insurance in Canada: Complete Guide", "auto-insurance", "A Canadian overview of mandatory auto coverage, optional protection and provincial differences.", ["how car insurance works in Canada", "car insurance deductible Canada", "mandatory car insurance by province"]],
+  ["winter-tire-insurance-rules-canada", "Winter Tire Insurance Rules in Canada: Province-by-Province Guide", "auto-insurance", "Compare Québec's winter tire law, B.C.'s designated-highway rules and Ontario's insurance discount requirement before changing tires.", ["winter tire insurance rules Canada", "winter tire discount Ontario", "winter tires required Quebec dates", "BC winter tire rules"]],
   ["home-maintenance-checklist-canada", "Home Maintenance Checklist for Canadian Homeowners", "property", "Build a property-specific maintenance plan, spot changes early and organize safe next steps for a Canadian home.", ["home maintenance Canada", "home maintenance checklist", "Canadian home maintenance plan"]],
   ["bathroom-renovation-planning-canada", "Bathroom Renovation Planning in Canada", "home-renovation", "Plan a Canadian bathroom renovation around moisture control, project scope, local requirements and comparable contractor quotes.", ["bathroom renovation Canada", "bathroom renovation planning", "bathroom renovation contractor questions"]],
+  ["basement-finishing-waterproofing-canada", "Finishing a Basement in Canada: Moisture, Code and Costs", "home-renovation", "Plan a Canadian basement finish around moisture screening, foundation drainage, locally adopted code, insurance questions and comparable project quotes.", ["finishing a basement in Canada", "basement waterproofing Canada", "basement moisture test", "basement bedroom egress Canada", "basement insulation assembly"]],
   ["debt-consolidation-canada", "Debt Consolidation in Canada: Options, Costs and Risks", "personal-loans", "Compare Canadian debt consolidation options, total costs, secured borrowing risks and next steps if a new loan is not suitable.", ["debt consolidation Canada", "debt consolidation options", "debt consolidation costs and risks"]],
   ["closing-costs-buying-house-canada", "Closing Costs When Buying a House in Canada: A Complete Guide", "property", "Estimate the cash needed to complete a Canadian home purchase, including regional transfer taxes, legal costs, adjustments and new-home tax rebates.", ["closing costs when buying a house in Canada", "closing costs Canada", "first-time home buyer closing costs Canada", "land transfer tax Canada", "closing costs Ontario"]],
   ["mortgage-renewal-canada", "Mortgage Renewal in Canada: A Complete Guide for Homeowners", "mortgages-home-loans", "Prepare for mortgage renewal in Canada by comparing offers, negotiating terms, understanding switches and reviewing costs before maturity.", ["mortgage renewal Canada", "when to renew mortgage in Canada", "mortgage renewal process Canada", "switch mortgage lenders at renewal Canada", "mortgage renewal vs refinancing"]],
@@ -176,8 +178,10 @@ const publishedReadTimes: Record<string, string> = {
   "personal-loans-canada": "9 min read",
   "home-insurance-canada": "10 min read",
   "car-insurance-canada": "10 min read",
+  "winter-tire-insurance-rules-canada": "8 min read",
   "home-maintenance-checklist-canada": "6 min read",
   "bathroom-renovation-planning-canada": "6 min read",
+  "basement-finishing-waterproofing-canada": "12 min read",
   "debt-consolidation-canada": "6 min read",
   "closing-costs-buying-house-canada": "12 min read",
   "mortgage-renewal-canada": "13 min read",
@@ -198,12 +202,14 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
   "personal-loans-canada": { src: "/images/articles/personal-loans-canada-photo.webp", alt: "Calculator and pen beside a blank sheet of paper", creditName: "Mediamodifier", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/black-calculator-beside-black-pen-on-white-printer-paper-I3HPUolh5hA" },
   "home-insurance-canada": { src: "/images/articles/home-insurance-canada-photo.webp", alt: "White detached home with dark shutters", creditName: "Jerrick Castillo", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/sunlight-illuminates-a-classic-white-house-with-dark-shutters-shi3DFJwi38" },
   "car-insurance-canada": { src: "/images/articles/car-insurance-canada-photo.webp", alt: "Car parked along a residential street with a row of homes", creditName: "Dickensian Street Urchin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-car-driving-down-a-street-next-to-a-row-of-houses-7zm90MjxnyM" },
+  "winter-tire-insurance-rules-canada": { src: "/images/articles/car-insurance-canada-photo.webp", alt: "Car parked along a residential street with a row of homes", creditName: "Dickensian Street Urchin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-car-driving-down-a-street-next-to-a-row-of-houses-7zm90MjxnyM" },
+  "basement-finishing-waterproofing-canada": { src: "/images/articles/home-inspection-guide-canada-photo.webp", alt: "Home inspector's hands holding a checklist and pen", creditName: "RDNE Stock project", sourceName: "Pexels", sourceUrl: "https://www.pexels.com/photo/person-in-yellow-reflective-safety-vest-holding-a-pen-and-checklist-of-house-inspection-8293680/" },
   "tenant-insurance-guide-canada": { src: "/images/articles/tenant-insurance-guide-canada-photo.webp", alt: "Bright, simply furnished rental living space", creditName: "Kari Shea", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/photo-of-white-painted-room-MfJ9g64-WxQ" },
 };
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const publishedAt = ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
   const updatedAt = "2026-12-03";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "window-roof-replacement") {
@@ -387,6 +393,20 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.internalLinks = ["/category/auto-insurance", "/search/article/home-insurance-canada"];
     brief.sources = [...sourceSets["auto-insurance"], "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html"];
   }
+  if (slug === "winter-tire-insurance-rules-canada") {
+    brief.seoTitle = "Winter Tire Rules in Canada: Insurance Discounts";
+    brief.metaDescription = "Compare Québec winter-tire law, B.C. highway rules and Ontario insurance discounts. Check tire markings, insurer terms and seasonal dates before changing tires.";
+    brief.questions = ["Are winter tires required by law across Canada?", "Does Ontario require drivers to use winter tires?", "Do all-weather tires qualify for an Ontario insurance discount?", "Do I need winter tires on all four wheels?", "Can removing winter tires affect an insurance claim or discount?"];
+    brief.outline = ["Separate provincial road rules from insurance discounts", "Understand M+S, 3PMSF, all-weather and dedicated winter tire labels", "Confirm the insurer's tire, wheel and calendar requirements", "Keep records and avoid assumptions after a winter collision"];
+    brief.internalLinks = ["/search/article/car-insurance-canada", "/category/auto-insurance", "/search/article/home-maintenance-checklist-canada"];
+    brief.sources = [
+      "https://www.fsrao.ca/consumers/auto-insurance",
+      "https://www.ontario.ca/laws/regulation/r15222",
+      "https://saaq.gouv.qc.ca/en/road-safety/modes-transportation/automobile/maintenance-safety/winter-preparation",
+      "https://gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/about-winter-tires",
+      "https://www.ibc.ca/insurance-basics/auto",
+    ];
+  }
   if (slug === "home-inspection-guide-canada") {
     brief.seoTitle = "Home Inspection Guide in Canada: What Buyers Need to Know";
     brief.metaDescription = "Learn what a Canadian home inspection can cover, how to choose an inspector, understand a report and plan follow-up checks before buying.";
@@ -418,6 +438,28 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.outline = ["Define the problem and renovation scope", "Check moisture, ventilation and existing conditions", "Plan layout, materials and future access", "Confirm local permits, trades and contract terms", "Document changes and close out the work"];
     brief.internalLinks = ["/search/article/home-maintenance-checklist-canada", "/search/article/home-heating-guide", "/search/article/home-insulation-guide", "/category/home-renovation"];
     brief.sources = ["https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html", "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/industry-innovation-and-leadership/industry-expertise/accessible-adaptable-housing/renovating-for-accessibility/bathrooms-en.pdf?rev=8b29be3c-4008-4cf9-b183-d50e6c8acedc"];
+  }
+  if (slug === "basement-finishing-waterproofing-canada") {
+    brief.seoTitle = "Finishing a Basement in Canada: Moisture and Code";
+    brief.metaDescription = "Plan a Canadian basement finish by screening slab moisture, checking drainage, comparing wall assemblies, confirming permits and code, and notifying your insurer.";
+    brief.questions = ["How can I check a basement slab for moisture before finishing it?", "Can fiberglass batts and polyethylene be installed against a concrete basement wall?", "What egress window and ceiling rules apply to a basement bedroom?", "Do I need a permit to finish a basement in Canada?", "Can a finished basement affect insurance or Ontario property assessment?"];
+    brief.outline = ["Screen for slab and foundation moisture before framing", "Compare basement wall assemblies and drying paths", "Check local permits, bedroom egress, headroom and alarms", "Review insurance, water endorsements and Ontario assessment questions", "Compare written scopes and project costs without relying on generic estimates"];
+    brief.internalLinks = [
+      "/search/article/bathroom-renovation-planning-canada",
+      "/search/article/home-insulation-guide",
+      "/search/article/home-insurance-canada",
+      "/search/article/property-taxes-canada",
+      "/category/home-renovation",
+    ];
+    brief.sources = [
+      "https://assets.cmhc-schl.gc.ca/sf/project/archive/publications/rht-penrt/63741.pdf",
+      "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada",
+      "https://www.ontario.ca/document/2024-building-code-compendium/part-9-housing-and-small-buildings",
+      "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water",
+      "https://www.mpac.ca/en/PropertyTypes/ResidentialPropertyAssessments/Howweassessresidentialproperties",
+      "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations",
+      "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html",
+    ];
   }
   if (slug === "debt-consolidation-canada") {
     brief.seoTitle = "Debt Consolidation in Canada: Options, Costs and Risks";

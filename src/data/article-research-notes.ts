@@ -106,6 +106,16 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
     holdWhen: "The quote uses different coverage or driver details, making a comparison unreliable.",
     actWhen: "The local mandatory requirements and written policy terms have been checked before coverage starts or changes.",
   },
+  "winter-tire-insurance-rules-canada": {
+    keyTakeaways: [
+      "Québec's four-tire winter requirement, B.C.'s designated-highway rules, and Ontario's insurer discount requirement are different rules.",
+      "M+S and the Three-Peak Mountain Snowflake symbol are not interchangeable, and an insurer may set its own discount eligibility terms.",
+      "Confirm wheel fitment, approved tire types, dates, and documentation with the insurer; a tire change does not automatically decide a claim.",
+    ],
+    canadianRealityCheck: "Winter-driving rules depend on the province and route; insurance discount conditions are policy-specific and can differ from road-law requirements.",
+    holdWhen: "The tire's sidewall marking, the relevant highway rule, or the insurer's written discount conditions have not been confirmed.",
+    actWhen: "The vehicle's registration jurisdiction, planned routes, tire fitment, and insurer requirements have been checked before winter conditions arrive.",
+  },
   "tenant-insurance-guide-canada": {
     keyTakeaways: [
       "A landlord's building policy does not automatically insure a tenant's belongings or personal liability.",
@@ -135,6 +145,16 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
     canadianRealityCheck: "Permits, code adoption, licensing, and project requirements vary by province and municipality.",
     holdWhen: "The quote omits critical scope, the source of moisture is unresolved, or required approvals are unknown.",
     actWhen: "The scope, approvals, qualified trades, and written terms are clear and any underlying moisture issue has been addressed.",
+  },
+  "basement-finishing-waterproofing-canada": {
+    keyTakeaways: [
+      "Treat a polyethylene patch as an initial slab-moisture screen, not proof that the whole basement is dry or ready to close in.",
+      "Resolve exterior water, foundation, drainage, and sump concerns before installing insulation and finishes.",
+      "Basement wall assemblies, bedroom egress, ceiling heights, alarms, permits, insurance, and assessment rules depend on the assembly and local jurisdiction.",
+    ],
+    canadianRealityCheck: "The National Building Code is a model code; provinces and territories adopt or amend it. Ontario's 2024 Building Code examples are not nationwide requirements.",
+    holdWhen: "Moisture indicators remain, drainage has not been checked, or the proposed wall assembly and local permit requirements are unclear.",
+    actWhen: "Water sources are addressed, the assembly has a documented moisture strategy, and the municipality and insurer have confirmed relevant project requirements.",
   },
   "debt-consolidation-canada": {
     keyTakeaways: [

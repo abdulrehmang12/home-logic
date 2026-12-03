@@ -1,11 +1,19 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function SiteHeader() {
   return (
     <header className="site-header border-b border-[#e8e5df] bg-white">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-5 py-4 md:px-8">
-        <Link href="/" aria-label="Home Logic home" className="text-2xl font-extrabold tracking-tight text-[#172b46]">
-          HOME<span className="text-[#8e6938]">LOGIC</span>
+        <Link href="/" aria-label="Home Logic Canada home" className="shrink-0">
+          <Image
+            src="/images/home-logic-canada-logo.png"
+            alt=""
+            width={476}
+            height={296}
+            preload
+            className="h-[68px] w-auto md:h-[78px]"
+          />
         </Link>
         <nav aria-label="Main navigation" className="order-last flex w-full flex-wrap items-center gap-x-3 gap-y-1 border-t border-[#ece9e3] pt-2 text-sm font-medium text-[#46515c] md:order-none md:w-auto md:gap-x-5 md:border-0 md:pt-0">
           <Link href="/" className="py-3 hover:text-[#172b46]">Home</Link>
