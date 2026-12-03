@@ -719,7 +719,9 @@ const articles: Record<string, Article> = {
 
 const introductionHeadings: Record<string, string> = {
   "window-roof-replacement": "Start with the failed component and scope",
+  "ice-damming-window-ratings-canada": "Address the roof heat path before comparing windows",
   "smart-home-repair": "Check compatibility before repair",
+  "smart-water-leak-shutoff-canada": "Match leak detection to the failure you want to limit",
   "home-heating-guide": "Match the system to the home and climate",
   "home-insulation-guide": "Treat the assembly, not R-value alone",
   "first-time-home-buyer-guide-canada": "Start with budget and conditions",
@@ -3324,6 +3326,269 @@ const expansionArticles: Record<string, Article> = {
       { title: "Home Inspection Guide in Canada: What Buyers Need to Know", slug: "home-inspection-guide-canada" },
       { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" },
       { title: "Closing Costs When Buying a House in Canada: A Complete Guide", slug: "closing-costs-buying-house-canada" },
+    ]
+  },
+  "ice-damming-window-ratings-canada": {
+    title: "Ice Damming and Window Energy Ratings in Canada",
+    category: "ROOFING, WINDOWS & HOME REPAIRS",
+    description: "Understand what contributes to roof ice dams, compare Canadian window performance ratings and plan safe, locally appropriate repairs and insurance questions.",
+    published: "December 3, 2026",
+    readTime: "10 min read",
+    introduction: "Ice at the eaves and cold or uncomfortable windows can be signs of different building-envelope issues. Before paying to replace shingles or glazing, identify the heat, air and water paths involved: an ice dam often starts with attic heat reaching the roof deck, while window performance depends on the complete unit, its orientation and the installation. This guide explains the checks to make and the documents to verify; it cannot diagnose a particular roof or window.",
+    sections: [
+      {
+        heading: "How attic heat creates an ice dam",
+        body: [
+          "A common ice-dam cycle begins when warm indoor air leaks through ceiling openings into a cold attic. That heat warms sections of the roof sheathing and melts snow touching the roof. Meltwater runs toward the colder roof edge and overhang, refreezes into an ice ridge, and can back water up beneath shingles. Roof shape, snow cover, outdoor temperatures and local air leaks affect whether this pattern occurs.",
+          "New shingles alone do not remove heat leaking into the attic or correct an insulation and ventilation problem. A compatible ice-and-water membrane may reduce water entry at vulnerable eaves when installed as part of the specified roof assembly, but it does not stop the melt-and-refreeze cycle. Repeated ice dams call for an assessment of the roof and attic together."
+        ],
+        sourceLinks: [
+          { label: "NRCan: Keeping the Heat In — roofs and attics", url: "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics" },
+          { label: "IBC: Water damage, ice dams and policy considerations", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }
+        ],
+        table: {
+          caption: "Use the symptom to guide an investigation, not to assume a diagnosis",
+          headers: ["Observation", "Possible question to investigate", "Practical next step"],
+          rows: [
+            ["Ice builds up at the eaves after snowfall and thawing", "Is heat escaping through the attic ceiling or is the roof-edge assembly unusually cold?", "Document where and when it forms; ask a qualified roofer or energy professional to assess the roof and attic."],
+            ["Frost, damp insulation or staining in the attic", "Are ceiling air leaks, bathroom exhaust routing, insulation gaps or ventilation details contributing?", "Do not cover the evidence; identify the moisture source and have the assembly assessed."],
+            ["Water appears at an interior ceiling or wall", "Is this an active roof leak, ice-dam backup, plumbing leak or another source?", "Protect people and belongings, document the damage and contact a qualified professional and insurer promptly."]
+          ]
+        }
+      },
+      {
+        heading: "Air-seal the attic plane and preserve its designed airflow",
+        body: [
+          "Start by locating common ceiling bypasses: an unsealed attic hatch, gaps around plumbing and wiring penetrations, open top plates and poorly sealed ceiling fixtures. Air-seal with materials suitable for the location and required fire clearances. Exhaust fans should discharge outdoors through an appropriate duct, not into the attic. Do not bury hot fixtures or block chimneys, combustion-air paths or other required clearances; follow the product instructions and get qualified help where the work is hazardous or unclear.",
+          "After air leakage is addressed, confirm that attic insulation is continuous and appropriate for the assembly and local requirements. At the eaves, baffles can help keep insulation from blocking the ventilation path designed between the soffit and higher roof vents. NRCan describes ventilation as a secondary defence after air sealing, not a substitute for it; roof assemblies differ, so do not add vents or change an unvented design without qualified assessment and local-code review."
+        ],
+        checklist: {
+          heading: "Attic details to check before approving roof work",
+          items: [
+            "Ask whether the attic hatch, ceiling penetrations and top-plate gaps were inspected for air leakage.",
+            "Confirm bathroom and kitchen exhaust ducts terminate outdoors and are insulated or sealed as required.",
+            "Check that insulation is continuous without blocking the roof assembly's intended eave airflow.",
+            "Ask what ventilation design applies to this roof and whether local code or permit review is needed.",
+            "Keep photos and written notes of the existing conditions and the proposed scope."
+          ]
+        },
+        sourceLinks: [
+          { label: "NRCan: air sealing, insulation and attic ventilation", url: "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics" },
+          { label: "NRC: how building-code adoption varies across Canada", url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/model-code-adoption-across-canada" }
+        ],
+        internalLinks: [
+          { label: "Home Insulation Guide for Canadian Homes", href: "/search/article/home-insulation-guide" },
+          { label: "Roofing, Windows & Home Repairs guides", href: "/category/roofing-windows" }
+        ]
+      },
+      {
+        heading: "Manage roof-edge snow and ice without unsafe access",
+        body: [
+          "Do not climb onto a snow-covered or icy roof or chip at a bonded ice ridge. Falling ice, ladders, overhead wires and hidden roof damage create serious hazards. If snow or ice needs removal, ask a qualified roofing professional about a safe method for the roof and site. A ground-level roof rake may be suitable for some accessible roofs when used according to its instructions, but it is not a substitute for repairing the heat and air-leakage path.",
+          "Keep gutters and downspouts maintained as part of ordinary exterior care, but do not assume that clearing a gutter will prevent an ice dam. Avoid improvised heat or chemical treatments that could damage roofing or create a hazard. For recurring buildup, prioritize diagnosis of the roof and attic rather than repeated emergency removal."
+        ],
+        internalLinks: [
+          { label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" },
+          { label: "Home Maintenance Checklist for Canadian Homeowners", href: "/search/article/home-maintenance-checklist-canada" }
+        ]
+      },
+      {
+        heading: "Decode Canadian window ER, U-factor and SHGC ratings",
+        body: [
+          "Canadian window labels may report Energy Rating (ER), U-factor and Solar Heat Gain Coefficient (SHGC). NRCan describes ER as a balance of heat loss, solar heat gain and air leakage: a higher ER generally indicates better performance within that rating system. U-factor measures heat transfer through the product, so a lower value generally means less heat loss. SHGC is the fraction of solar heat admitted through the window; a higher value means more solar gain.",
+          "ER and U-factor are different comparison measures, not interchangeable numbers. Compare products using the same rating basis and the whole-window data for the exact size and model. A label does not by itself establish installation quality, condensation risk, comfort in a particular room or suitability for every Canadian climate."
+        ],
+        table: {
+          caption: "What each window metric tells you",
+          headers: ["Metric", "What it describes", "How to read it"],
+          rows: [
+            ["Energy Rating (ER)", "A Canadian rating balancing U-factor, solar heat gain and air leakage.", "Higher is generally better within the ER system; compare the same product category and label basis."],
+            ["U-factor", "The rate of heat transfer through the window or door.", "Lower generally means less heat loss through the product."],
+            ["Solar Heat Gain Coefficient (SHGC)", "The share of solar heat that passes through the product.", "Higher admits more solar heat; the useful level depends on orientation, shading, climate and cooling needs."]
+          ]
+        },
+        sourceLinks: [
+          { label: "NRCan: window energy ratings and certification", url: "https://natural-resources.canada.ca/energy-efficiency/product-energy-ratings/ratings-certification" },
+          { label: "NRCan: ENERGY STAR windows, doors and skylights", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights" }
+        ]
+      },
+      {
+        heading: "Match window ratings to orientation and installation",
+        body: [
+          "Orientation is one input, not a universal product rule. South-facing glazing may collect useful winter sun when exposure and shading allow, while the same gain can contribute to summer overheating. East- and west-facing windows can receive lower-angle sun that creates glare or unwanted heat; exterior shading and room use matter. North-facing windows generally receive less direct solar gain, so limiting heat loss may be a higher priority. Compare the actual room, overhangs, trees, climate and cooling needs rather than selecting on orientation alone.",
+          "For a replacement, ask for the exact model's Canadian label, whole-window ratings, size, frame and glazing options, installation and air-sealing scope, flashing details and warranty. NRCan's ENERGY STAR criteria and product listing change over time; verify the model rather than relying on a logo or a generic catalogue description."
+        ],
+        table: {
+          caption: "Orientation prompts for comparing window choices",
+          headers: ["Exposure", "Potential trade-off", "What to verify"],
+          rows: [
+            ["South", "Winter solar gain may help, but sun and room conditions can also increase summer heat.", "SHGC, overhangs or shading, room use and cooling needs."],
+            ["East or west", "Low-angle sun can create glare and afternoon or morning heat, depending on exposure.", "Exterior shading, glass options, nearby obstructions and room use."],
+            ["North", "Less direct solar gain may make heat loss and comfort more prominent considerations.", "U-factor, air leakage, installation quality and the room's ventilation."]
+          ]
+        },
+        internalLinks: [
+          { label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" },
+          { label: "Home Insulation Guide for Canadian Homes", href: "/search/article/home-insulation-guide" }
+        ]
+      },
+      {
+        heading: "Check warranty and insurance wording before a claim",
+        body: [
+          "Shingle and roof-system warranties are product-specific. Before assuming a new covering resolves the problem, review the manufacturer's stated installation, ventilation, maintenance and exclusion terms, and ask the contractor to identify the applicable documents in writing. A warranty does not replace correct diagnosis or prove that an attic assembly meets local requirements.",
+          "IBC says home policies commonly cover sudden and accidental water damage from ice dams, while ongoing or repeated damage may be treated as a maintenance issue; coverage varies, and some basic policies may differ. Contact the insurer promptly about an active loss and ask which policy wording, exclusions, deductibles and notice steps apply. Do not assume that coverage of interior damage also means the roof itself is covered."
+        ],
+        sourceLinks: [
+          { label: "IBC: water damage, ice dams and home insurance", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }
+        ],
+        internalLinks: [
+          { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" },
+          { label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" }
+        ]
+      }
+    ],
+    faqs: [
+      { question: "What causes an ice dam on a Canadian roof?", answer: "A common cause is attic heat warming the roof deck and melting snow. Meltwater runs to the colder eaves, refreezes and can back up beneath shingles. Roof design, weather and air leakage affect the pattern." },
+      { question: "Will new shingles stop ice dams from returning?", answer: "Not if attic heat leakage and the roof-edge conditions remain. A new roof covering or ice-and-water membrane may be part of a repair, but repeated dams call for an assessment of air sealing, insulation and the roof's designed ventilation." },
+      { question: "What is the difference between ER, U-factor and SHGC?", answer: "ER balances heat loss, solar heat gain and air leakage under the Canadian rating system; U-factor measures heat transfer, where lower generally means less heat loss; SHGC describes solar heat admitted, where higher means more solar gain." },
+      { question: "Should every south-facing window have a high SHGC?", answer: "No. Solar gain may be useful in some rooms and seasons, but shading, overheating, orientation, climate and cooling needs matter. Compare the exact product and room conditions rather than applying a universal target." },
+      { question: "Can home insurance cover an ice-dam leak?", answer: "IBC says sudden and accidental water damage from ice dams is commonly covered, but policies vary and ongoing or repeated damage may be treated differently. The actual policy wording and loss circumstances control." }
+    ],
+    sources: [
+      { name: "Natural Resources Canada — Keeping the Heat In: Roofs and attics", url: "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics" },
+      { name: "Natural Resources Canada — Window ratings and certification", url: "https://natural-resources.canada.ca/energy-efficiency/product-energy-ratings/ratings-certification" },
+      { name: "Natural Resources Canada — ENERGY STAR windows, doors and skylights", url: "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights" },
+      { name: "National Research Council Canada — Model code adoption across Canada", url: "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/model-code-adoption-across-canada" },
+      { name: "Insurance Bureau of Canada — Water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }
+    ],
+    related: [
+      { title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" },
+      { title: "Home Insulation Guide for Canadian Homes", slug: "home-insulation-guide" },
+      { title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" }
+    ]
+  },
+  "smart-water-leak-shutoff-canada": {
+    title: "Smart Water Leak Shutoff Systems in Canada",
+    category: "SMART HOMES & SECURITY",
+    description: "Compare whole-home water shutoff systems with point-of-use leak sensors, check plumbing and backup needs, and verify winter and insurance requirements.",
+    published: "December 3, 2026",
+    readTime: "9 min read",
+    introduction: "A leak puck, a temperature sensor and an automatic main shutoff do different jobs. A sensor may warn only after water reaches one spot; a whole-home system may monitor flow and close a valve, but it can still miss some leaks or lose alerts during a power or network outage. Use this guide to match the device to the failure you want to limit, check installation and winter-readiness details, and confirm any insurance requirements before buying.",
+    sections: [
+      {
+        heading: "Understand where water damage can start",
+        body: [
+          "Common water-escape concerns include burst or frozen pipes, failed appliance or fixture supply lines, plumbing connections, and leaks from a hot-water tank or other equipment. A slow leak can remain hidden behind a cabinet or finish, while a failed supply line can release water until someone notices and stops it. The likely source and the time to detection matter when deciding where to place sensors or whether to monitor the main supply.",
+          "Insurance is not a promise that every water loss is covered. IBC says policies typically cover sudden or accidental water damage from indoor plumbing and appliances, but exclusions, deductibles, vacancy and maintenance conditions vary. Sewer backup and overland flooding may require optional coverage. Read the policy and ask the insurer about a specific water source before relying on a device or coverage summary."
+        ],
+        table: {
+          caption: "Match a water-risk concern to a detection question",
+          headers: ["Potential source", "What a sensor could do", "What it will not establish"],
+          rows: [
+            ["Washer, dishwasher or sink connection", "A nearby leak sensor can alert when water reaches its contact points.", "It cannot detect water that has not reached that sensor or guarantee that a valve will close."],
+            ["Pipe or fitting in a basement or utility space", "A nearby sensor may provide a local warning; a whole-home flow monitor may flag unusual use.", "Flow monitoring may not identify the leak location or distinguish every normal use from a leak."],
+            ["Freeze-prone pipe area", "A temperature sensor can warn that the local area is getting cold; a leak sensor can alert after water escapes.", "Neither sensor keeps the area warm or prevents a pipe from freezing."],
+            ["Sewer backup or surface flooding", "Water sensors may alert if water reaches a monitored floor area.", "A domestic shutoff valve does not stop sewer backup, groundwater or overland flooding."]
+          ]
+        },
+        sourceLinks: [
+          { label: "IBC: water damage, exclusions and insurance questions", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+        ],
+        internalLinks: [
+          { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" }
+        ],
+      },
+      {
+        heading: "Compare point sensors with whole-home shutoff systems",
+        body: [
+          "A point-of-use leak puck or cable detects water only where its contacts are placed. It can be a lower-complexity way to monitor a water heater, laundry area, dishwasher or basement low point, but it usually needs a person or a separately compatible valve system to stop the flow. Placement, battery condition, alert settings and the route to a phone or local alarm all affect whether a warning is useful.",
+          "A whole-home system may measure flow at or near the main supply and use software to flag patterns, then actuate a motorized valve. Some products use an ultrasonic sensor around a pipe; others use a flow meter or different sensing method. Flow sensing and valve actuation are separate functions and can be combined in one system. An abnormal-use algorithm can produce false alarms or miss a small or intermittent leak, so check the exact model's detection limits and manual override."
+        ],
+        table: {
+          caption: "What common water-monitoring approaches can and cannot do",
+          headers: ["Approach", "Typical role", "Questions to check"],
+          rows: [
+            ["Point-of-use leak sensor", "Detects water at one appliance, fixture or floor location and may send an alert.", "Does it sound locally, work without internet, notify multiple people and pair with a shutoff valve?"],
+            ["Whole-home flow monitor", "Observes water use at the main supply and may flag unusual or continuous flow.", "Which flow patterns are detectable, what is the false-alarm process and does sensing work during internet outages?"],
+            ["Motorized shutoff valve", "Physically opens or closes the supply when manually commanded or triggered by a compatible system.", "Can it be operated manually, what pipe sizes and materials fit, and what happens if power or communications fail?"],
+            ["Temperature sensor", "Measures temperature near a selected pipe or room and may warn before freezing conditions develop.", "Is the sensor beside the vulnerable pipe, is its alert threshold adjustable and can the alert reach someone during an outage?"]
+          ]
+        },
+        internalLinks: [
+          { label: "Smart Home Repair and Maintenance Guide", href: "/search/article/smart-home-repair" },
+          { label: "Smart Homes & Security guides", href: "/category/smart-home" }
+        ]
+      },
+      {
+        heading: "Check the main valve, plumbing fit and manual operation",
+        body: [
+          "Before choosing an inline valve, locate the home's main shutoff and confirm there is safe, serviceable access around it. Ask a licensed plumber to check pipe material, diameter, fittings, available straight-run length, flow direction, pressure, valve orientation and whether installation or permits are governed by local rules. Do not cut or alter plumbing based only on an online product chart.",
+          "Ask how the automatic valve is opened and closed manually, how often it should be exercised or inspected, and how the household will respond if it jams or loses power. CSA Group's ASME A112.4.14/CSA B125.14:22 covers specified manually or automatically operated plumbing shutoff valves; it does not by itself establish that every sensor, app or complete smart-home system is certified. Confirm what the product's listing or standard claim actually covers."
+        ],
+        checklist: {
+          heading: "Installation questions for the plumber and device maker",
+          items: [
+            "Does the exact valve fit the installed pipe material, size, pressure and available space?",
+            "Will it leave the manual main shutoff accessible and provide a clear way to override the actuator?",
+            "What happens to detection, alerts and valve operation during power, Wi-Fi or cloud-service outages?",
+            "Does the installation affect a fire-suppression system, boiler, humidifier or another water-fed appliance?",
+            "What commissioning, exercise, battery replacement and service schedule does the manufacturer require?"
+          ]
+        },
+        sourceLinks: [
+          { label: "CSA Group: ASME A112.4.14/CSA B125.14:22 shutoff-valve standard", url: "https://www.csagroup.org/store/product/ASME%20A112.4.14-2022-CSA%20B125.14%3A22/" }
+        ]
+      },
+      {
+        heading: "Plan for winter temperatures, travel and power outages",
+        body: [
+          "A leak sensor responds after water reaches it; a temperature sensor can provide an earlier warning in a cold mechanical room or near an exterior-wall pipe. If your device supports a local temperature threshold, an alert around 5°C–7°C can be treated as an illustrative early-warning setting to review—not a code requirement, insurer standard or guarantee against freezing. Put the sensor near the vulnerable pipe, follow its instructions and consider whether someone can respond to an alert.",
+          "Before winter travel, keep the heating system operating at a level appropriate for the home and check the insurer's vacancy wording. IBC notes that many insurers require plumbing to be drained or the home checked regularly or daily during the normal heating season; the exact condition and interval are policy-specific. A shutoff valve can limit some water escape, but it does not heat pipes or replace winterization. Confirm that any backup battery, local alarm and manual operation work as intended during a storm or internet outage."
+        ],
+        sourceLinks: [
+          { label: "IBC: extreme cold, frozen pipes and vacancy conditions", url: "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold" },
+          { label: "Government of Canada: preparing for extreme cold", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/extreme-cold/how-prepare.html" }
+        ],
+        internalLinks: [
+          { label: "Home Maintenance Checklist for Canadian Homeowners", href: "/search/article/home-maintenance-checklist-canada" },
+          { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" }
+        ]
+      },
+      {
+        heading: "Confirm insurance eligibility before buying hardware",
+        body: [
+          "IBC says loss-prevention devices may provide added protection and could help reduce premiums, and recommends asking the insurer about discounts when updating protective systems. That is not a promise that a particular smart shutoff device qualifies. Before buying, ask the insurer whether it recognizes the exact device and installation, what evidence it requires, whether a discount or endorsement applies, and whether the system changes any policy condition.",
+          "Also ask how the policy treats sudden water escape, gradual seepage, sewer backup, overland water, frozen pipes and unattended properties. Save the written answer, product model, installation invoice, commissioning notes and maintenance record. For connected products, check their offline functions, update-support period, privacy settings and account security before linking them to a home network."
+        ],
+        sourceLinks: [
+          { label: "IBC: ways to reduce home insurance rates and ask about protective devices", url: "https://www.ibc.ca/insurance-basics/home/how-to-drive-down-your-home-insurance-rates" },
+          { label: "Innovation, Science and Economic Development Canada: consumer IoT checklist", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/connected-consumer/internet-things-iot-checklist-consumers" }
+        ],
+        internalLinks: [
+          { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" },
+          { label: "Smart Home Repair and Maintenance Guide", href: "/search/article/smart-home-repair" }
+        ]
+      }
+    ],
+    faqs: [
+      { question: "What is the difference between a leak sensor and an automatic shutoff valve?", answer: "A leak sensor detects water at the spot where it is placed and sends an alert. A shutoff valve physically closes the water supply; it needs manual action or a compatible system to trigger it. Some systems combine flow monitoring, alerts and a motorized valve." },
+      { question: "Can a whole-home shutoff system detect every leak?", answer: "No. Flow systems can miss some small, intermittent or isolated leaks, and point sensors only detect water that reaches their contacts. Check the exact model's sensing limits, placement guidance, connectivity needs and backup behaviour." },
+      { question: "Will my insurer discount an automatic water shutoff device?", answer: "Possibly, but there is no universal discount. IBC advises homeowners to ask about protective-device discounts; confirm eligibility for the exact model and installation with your insurer before purchasing." },
+      { question: "What temperature should a pipe-freeze alert use?", answer: "There is no universal code or insurance threshold for connected sensors. A 5°C–7°C alert can be considered an illustrative early warning near a vulnerable pipe, but sensor placement, device instructions, home conditions and a response plan matter more than treating a number as a guarantee." },
+      { question: "Should I shut off water when leaving home in winter?", answer: "Check the policy and plumbing first. IBC says many insurers require plumbing to be drained or the home checked regularly or daily during the heating season, but conditions vary. A plumber can advise whether shutting the main supply is appropriate for systems such as fire sprinklers or hydronic heating." }
+    ],
+    sources: [
+      { name: "Insurance Bureau of Canada — Water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+      { name: "Insurance Bureau of Canada — Extreme cold and frozen-pipe coverage", url: "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold" },
+      { name: "Insurance Bureau of Canada — Home insurance rates and protective devices", url: "https://www.ibc.ca/insurance-basics/home/how-to-drive-down-your-home-insurance-rates" },
+      { name: "Government of Canada — Preparing for extreme cold", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/extreme-cold/how-prepare.html" },
+      { name: "CSA Group — ASME A112.4.14/CSA B125.14:22 shutoff-valve standard", url: "https://www.csagroup.org/store/product/ASME%20A112.4.14-2022-CSA%20B125.14%3A22/" },
+      { name: "Innovation, Science and Economic Development Canada — Consumer IoT checklist", url: "https://ised-isde.canada.ca/site/office-consumer-affairs/en/connected-consumer/internet-things-iot-checklist-consumers" }
+    ],
+    related: [
+      { title: "Smart Home Repair and Maintenance Guide", slug: "smart-home-repair" },
+      { title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" },
+      { title: "Home Maintenance Checklist for Canadian Homeowners", slug: "home-maintenance-checklist-canada" }
     ]
   },
 };

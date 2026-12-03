@@ -156,6 +156,26 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
     holdWhen: "Moisture indicators remain, drainage has not been checked, or the proposed wall assembly and local permit requirements are unclear.",
     actWhen: "Water sources are addressed, the assembly has a documented moisture strategy, and the municipality and insurer have confirmed relevant project requirements.",
   },
+  "ice-damming-window-ratings-canada": {
+    keyTakeaways: [
+      "Ice dams are often linked to heat and air leakage warming the roof deck; re-shingling alone may leave that cause untouched.",
+      "NRCan's Canadian Energy Rating combines U-factor, solar heat gain and air leakage; check each rating and window orientation for the intended use.",
+      "Roof warranties and insurance coverage depend on their specific wording, installation conditions and whether damage is sudden or repeated.",
+    ],
+    canadianRealityCheck: "Attic assemblies, adopted code requirements, window ratings and insurance terms vary by product, building and jurisdiction; verify the exact installation and policy.",
+    holdWhen: "Ice returns after roof work but attic air leakage, insulation and the designed ventilation path have not been assessed, or a proposed window lacks comparable rating details.",
+    actWhen: "Water is actively entering or roof access is unsafe; arrange qualified assessment, then compare the envelope repair and window options against written specifications.",
+  },
+  "smart-water-leak-shutoff-canada": {
+    keyTakeaways: [
+      "A point-of-use sensor alerts only when water reaches its location; whole-home flow monitoring and a motorized valve can detect or limit some other leaks, but neither approach catches every failure.",
+      "Confirm pipe compatibility, manual shutoff access, offline behaviour, backup power and maintenance before installing a connected valve.",
+      "A temperature alert and automatic shutoff do not replace freeze prevention or the vacancy and heating conditions in the insurance policy.",
+    ],
+    canadianRealityCheck: "There is no universal insurer discount or one-size-fits-all device requirement. Coverage, installation, plumbing standards and vacancy conditions depend on the exact product, property and policy.",
+    holdWhen: "The valve's compatibility, power-outage behaviour, manual operation or insurer eligibility is unclear, or closing the main supply could affect another required system.",
+    actWhen: "A licensed plumber has confirmed the installation details and the household has tested the device, alert path, backup plan and insurer's written requirements.",
+  },
   "debt-consolidation-canada": {
     keyTakeaways: [
       "Compare total repayment, fees, term, and interest—not only a lower monthly payment.",

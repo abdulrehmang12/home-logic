@@ -143,7 +143,9 @@ function buildBrief(title: string, category: Category, primary: string, related:
 
 const publishedRows: [string, string, string, string, string[]][] = [
   ["window-roof-replacement", "Window and Roof Replacement in Canada", "roofing-windows", "A practical overview of window and roof replacement choices, Canadian weather factors and contractor planning.", ["window and roof replacement Canada", "roof window replacement Canada", "roof financing Canada", "skylight replacement Canada"]],
+  ["ice-damming-window-ratings-canada", "Ice Damming and Window Energy Ratings in Canada", "roofing-windows", "Understand attic heat and ice dams, compare Canadian window ratings, and verify repair, insurance and warranty details.", ["ice dam prevention Canada", "window energy ratings Canada", "ER U-factor SHGC windows", "attic air sealing ice dams"]],
   ["smart-home-repair", "Smart Home Repair and Maintenance Guide", "smart-home", "Troubleshooting, device upkeep and account security for connected home devices.", ["smart home repair", "smart device troubleshooting", "connected home maintenance"]],
+  ["smart-water-leak-shutoff-canada", "Smart Water Leak Shutoff Systems in Canada", "smart-home", "Compare whole-home shutoff valves, point-of-use leak sensors and winter readiness before selecting connected water protection.", ["smart water shutoff Canada", "automatic water shutoff valve Canada", "water leak sensor insurance discount Canada", "freeze sensor pipes Canada"]],
   ["home-heating-guide", "Home Heating Guide for Canadian Homeowners", "heating-cooling", "An introduction to common Canadian home heating systems and efficiency considerations.", ["home heating Canada", "Canadian heating systems", "home heating efficiency"]],
   ["home-insulation-guide", "Home Insulation Guide for Canadian Homes", "heating-cooling", "Understand insulation, air sealing, ventilation and planning an energy retrofit.", ["house insulation Canada", "insulation types and R-values Canada", "attic wall foundation insulation"]],
   ["understanding-mortgages-canada", "Understanding Mortgages in Canada", "mortgages-home-loans", "Learn how mortgage terms, amortization, interest rates and lender qualification fit together in Canada.", ["mortgage Canada", "Canadian mortgage terms", "mortgage term vs amortization"]],
@@ -168,7 +170,9 @@ const publishedRows: [string, string, string, string, string[]][] = [
 
 const publishedReadTimes: Record<string, string> = {
   "window-roof-replacement": "10 min read",
+  "ice-damming-window-ratings-canada": "10 min read",
   "smart-home-repair": "9 min read",
+  "smart-water-leak-shutoff-canada": "9 min read",
   "home-heating-guide": "8 min read",
   "home-insulation-guide": "9 min read",
   "understanding-mortgages-canada": "9 min read",
@@ -193,7 +197,9 @@ const publishedReadTimes: Record<string, string> = {
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
   "window-roof-replacement": { src: "/images/articles/window-roof-replacement-photo.webp", alt: "Sunlit gable roof on a residential home", creditName: "Valentin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/the-gable-roof-of-a-house-basks-in-sunlight-mzkx33pU2go" },
+  "ice-damming-window-ratings-canada": { src: "/images/articles/window-roof-replacement-photo.webp", alt: "Sunlit gable roof on a residential home", creditName: "Valentin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/the-gable-roof-of-a-house-basks-in-sunlight-mzkx33pU2go" },
   "smart-home-repair": { src: "/images/articles/smart-home-repair-photo.webp", alt: "Modern black thermostat mounted on an interior wall", creditName: "HUUM", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-modern-black-thermostat-mounted-on-a-wall-j5UKEK7w8DQ" },
+  "smart-water-leak-shutoff-canada": { src: "/images/articles/smart-home-repair-photo.webp", alt: "Modern black thermostat mounted on an interior wall", creditName: "HUUM", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-modern-black-thermostat-mounted-on-a-wall-j5UKEK7w8DQ" },
   "home-heating-guide": { src: "/images/articles/home-heating-guide-photo.webp", alt: "Outdoor heat pump units installed beside a building", creditName: "alpha innotec", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/three-gray-air-conditioning-units-mounted-on-a-white-wall-VsjNRXO_c2w" },
   "home-insulation-guide": { src: "/images/articles/home-insulation-guide-photo.webp", alt: "Insulated attic interior with two skylights", creditName: "Brett Jordan", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/attic-insulation-with-two-skylights-1_l6uH9lcJ0" },
   "understanding-mortgages-canada": { src: "/images/articles/understanding-mortgages-canada-photo.webp", alt: "Brick detached house with a front porch", creditName: "Erin Minuskin", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/a-large-brick-house-with-a-large-front-porch-Hec8f6VU--Y" },
@@ -209,7 +215,7 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const publishedAt = ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada", "ice-damming-window-ratings-canada", "smart-water-leak-shutoff-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
   const updatedAt = "2026-12-03";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "window-roof-replacement") {
@@ -219,6 +225,35 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.outline = ["Assess the existing roof, windows and skylights", "Compare materials, ratings and installation scope", "Review contractor quotes, permits and project terms", "Compare renovation-financing costs and risks", "Document completed work and warranties"];
     brief.internalLinks = ["/search/article/home-inspection-guide-canada", "/search/article/home-insulation-guide", "/search/article/heloc-canada", "/search/article/personal-loans-canada", "/category/home-renovation"];
     brief.sources = [...sourceSets["roofing-windows"], "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html", "https://ised-isde.canada.ca/site/office-consumer-affairs/en/buying-and-leasing-big-ticket-items/home-renovations"];
+  }
+  if (slug === "ice-damming-window-ratings-canada") {
+    brief.seoTitle = "Ice Dams and Window Ratings in Canada";
+    brief.metaDescription = "Learn what drives ice dams, how attic air sealing helps, what ER, U-factor and SHGC mean, and what to confirm with your insurer before repairs.";
+    brief.questions = ["What causes an ice dam on a Canadian roof?", "Will new shingles stop ice dams from returning?", "What is the difference between window ER, U-factor and SHGC?", "How should window orientation affect solar-gain choices?", "Can an ice dam or gradual roof leak be covered by home insurance?"];
+    brief.outline = ["Trace ice dams to attic heat loss and roof-edge refreezing", "Air-seal the attic plane and preserve the designed ventilation path", "Manage snow and ice without unsafe roof access", "Compare ER, U-factor and SHGC for the window and orientation", "Check manufacturer warranty and insurance wording before work"];
+    brief.internalLinks = ["/search/article/window-roof-replacement", "/search/article/home-insulation-guide", "/search/article/home-insurance-canada", "/category/roofing-windows"];
+    brief.sources = [
+      "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/keeping-heat-section-5-roofs-attics",
+      "https://natural-resources.canada.ca/energy-efficiency/product-energy-ratings/ratings-certification",
+      "https://natural-resources.canada.ca/energy-efficiency/energy-star/products/list-certified-products/windows-doors-skylights",
+      "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/model-code-adoption-across-canada",
+      "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water",
+    ];
+  }
+  if (slug === "smart-water-leak-shutoff-canada") {
+    brief.seoTitle = "Smart Water Shutoff Valves in Canada";
+    brief.metaDescription = "Compare whole-home shutoff valves with leak sensors, check plumbing and backup needs, and verify winter and insurance requirements.";
+    brief.questions = ["What is the difference between a leak sensor and an automatic shutoff valve?", "Can a whole-home water monitor detect every leak?", "What should a plumber check before installing a shutoff valve?", "What should I check before leaving a Canadian home vacant in winter?", "Will an insurer discount a smart water shutoff system?"];
+    brief.outline = ["Understand common sources of water escape and policy limits", "Compare point-of-use sensors with whole-home flow monitoring and shutoff", "Check valve access, plumbing compatibility, power and manual operation", "Plan winter temperature alerts, vacancy checks and outage readiness", "Confirm device eligibility and coverage terms with the insurer"];
+    brief.internalLinks = ["/search/article/smart-home-repair", "/search/article/home-insurance-canada", "/search/article/home-maintenance-checklist-canada", "/category/smart-home"];
+    brief.sources = [
+      "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water",
+      "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold",
+      "https://www.ibc.ca/insurance-basics/home/how-to-drive-down-your-home-insurance-rates",
+      "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/extreme-cold/how-prepare.html",
+      "https://www.csagroup.org/store/product/ASME%20A112.4.14-2022-CSA%20B125.14%3A22/",
+      "https://ised-isde.canada.ca/site/office-consumer-affairs/en/connected-consumer/internet-things-iot-checklist-consumers",
+    ];
   }
   if (slug === "closing-costs-buying-house-canada") {
     brief.seoTitle = "Closing Costs When Buying a House in Canada: 2026 Guide";
