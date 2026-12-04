@@ -11,7 +11,6 @@ export function SiteHeader() {
             alt=""
             width={476}
             height={296}
-            preload
             className="h-[68px] w-auto md:h-[78px]"
           />
         </Link>
