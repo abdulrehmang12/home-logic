@@ -219,8 +219,8 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
   const updatedAt = "2026-12-03";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "window-roof-replacement") {
-    brief.seoTitle = "Roof, Window and Skylight Replacement in Canada";
-    brief.metaDescription = "Plan roof and window replacement in Canada: compare materials and quotes, know when repair may be enough, and assess financing options and project scope.";
+    brief.seoTitle = "Window, Roof and Skylight Replacement in Canada";
+    brief.metaDescription = "Plan a Canadian window, roof or skylight replacement. Compare repair with replacement, product ratings, quote scope, permits, warranties and financing.";
     brief.questions = ["When should I repair or replace a roof or window?", "What should a roof or window replacement quote include?", "How do roof windows and skylights differ from ordinary windows?", "How can I compare roof-replacement financing options?", "What should I check before using a HELOC for renovations?"];
     brief.outline = ["Assess the existing roof, windows and skylights", "Compare materials, ratings and installation scope", "Review contractor quotes, permits and project terms", "Compare renovation-financing costs and risks", "Document completed work and warranties"];
     brief.internalLinks = ["/search/article/home-inspection-guide-canada", "/search/article/home-insulation-guide", "/search/article/heloc-canada", "/search/article/personal-loans-canada", "/category/home-renovation"];
@@ -393,32 +393,40 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.metaDescription = "Compare house insulation types and R-values for attics, walls and foundations. Learn how climate, air sealing and moisture affect an upgrade in Canada.";
     brief.questions = ["What type of insulation is used in a house?", "Where should I start with attic, wall or foundation insulation?", "How do R-value and RSI help compare insulation?", "How do air sealing, moisture and ventilation affect an insulation upgrade?", "Do insulation requirements vary across Canada?"];
     brief.outline = ["Choose an insulation approach based on the location and existing assembly", "Compare materials, R-values and installation details", "Consider air sealing, moisture control and ventilation together", "Check climate guidance, local codes and current programs", "Plan and document a safe retrofit"];
-    brief.internalLinks = ["/search/article/home-heating-guide", "/search/article/window-roof-replacement", "/search/article/home-maintenance-checklist-canada", "/search/article/home-inspection-guide-canada", "/category/heating-cooling"];
+    brief.internalLinks = ["/search/article/home-heating-guide", "/search/article/window-roof-replacement", "/search/article/ice-damming-window-ratings-canada", "/search/article/home-maintenance-checklist-canada", "/search/article/home-inspection-guide-canada", "/category/heating-cooling"];
     brief.sources = ["https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system", "https://www.canada.ca/en/services/environment/energy/fuel-energy-efficiency/homes.html", "https://www.canada.ca/en/health-canada/services/publications/healthy-living/addressing-moisture-mould-your-home.html", "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html", "https://www.canada.ca/en/health-canada/services/home-safety/lead-based-paint.html"];
   }
   if (slug === "first-time-home-buyer-guide-canada") {
     brief.seoTitle = "First-Time Home Buyer Guide in Canada: Steps";
-    brief.metaDescription = "Plan your first home purchase in Canada: budget, compare mortgages, inspect a property, make an offer, complete due diligence and prepare for closing.";
+    brief.metaDescription = "Follow the steps to buy your first home in Canada: plan a budget and down payment, compare mortgages, review a property and offer, and prepare for closing.";
     brief.questions = ["What are the steps to buy a first home in Canada?", "How should I budget for a down payment and closing costs?", "What does mortgage pre-approval confirm?", "What should I review before making an offer?", "Which federal and provincial first-time buyer programs may apply?"];
     brief.outline = ["Decide whether homeownership fits your plans", "Budget for monthly ownership and cash to close", "Plan the down payment and financing", "Review federal and provincial programs", "Evaluate a property and offer", "Complete due diligence, closing and move-in"];
     brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/closing-costs-buying-house-canada", "/search/article/buying-a-condo-canada", "/search/article/property-taxes-canada", "/search/article/property-line-disputes-canada", "/search/article/home-inspection-guide-canada"];
     brief.sources = ["https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying", "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html", "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/who-can-apply.html"];
   }
+  if (slug === "understanding-mortgages-canada") {
+    brief.seoTitle = "Understanding Mortgages in Canada: Terms and Eligibility";
+    brief.metaDescription = "Learn Canadian mortgage basics: term, amortization, rates, payments and pre-approval, plus what lenders may review and which written costs to compare.";
+    brief.questions = ["What is the difference between a mortgage term and amortization?", "What do lenders consider for mortgage eligibility in Canada?", "Does mortgage pre-approval guarantee final approval?", "How do fixed and variable mortgage payments differ?", "What mortgage costs and contract terms should I compare?"];
+    brief.outline = ["Understand mortgage terms, amortization and payment structure", "Compare fixed and variable rates using contract details", "Review pre-approval and lender qualification", "Compare costs, fees, prepayment terms and renewal conditions", "Set a household budget beyond the lender's approval amount"];
+    brief.internalLinks = ["/search/article/first-time-home-buyer-guide-canada", "/search/article/mortgage-renewal-canada", "/search/article/closing-costs-buying-house-canada", "/category/mortgages-home-loans"];
+    brief.sources = [...sourceSets["mortgages-home-loans"], "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html"];
+  }
   if (slug === "personal-loans-canada") {
-    brief.seoTitle = "Personal Loans in Canada: Compare Terms and Costs";
-    brief.metaDescription = "Compare personal and consumer loans in Canada, including rates, fees, repayment terms and secured borrowing. See how a longer term affects total repayment.";
-    brief.questions = ["What is a personal or consumer loan?", "How do I compare personal loan costs and terms?", "How does a longer loan term affect total repayment?", "What should I compare before accepting a secured loan or line of credit?", "Which lender rules and complaint routes apply?"];
-    brief.outline = ["Identify the exact credit product and whether it is secured", "Compare interest, fees, payment schedule and total repayment", "Understand how longer terms affect cost", "Check lender disclosures and applicable protections", "Compare alternatives and plan repayment"];
-    brief.internalLinks = ["/search/article/heloc-canada", "/search/article/understanding-mortgages-canada", "/search/article/mortgage-renewal-canada", "/category/personal-loans"];
+    brief.seoTitle = "Personal Loans in Canada: Eligibility, Terms and Costs";
+    brief.metaDescription = "Compare personal-loan eligibility, rates, fees, repayment terms and secured borrowing in Canada. Learn what lenders may assess and how to compare total cost.";
+    brief.questions = ["What may a Canadian lender assess for personal-loan eligibility?", "What is the difference between a personal loan and a line of credit?", "How do I compare personal-loan costs and terms?", "How does a longer loan term affect total repayment?", "Which lender rules and complaint routes apply?"];
+    brief.outline = ["Identify the exact credit product and whether it is secured", "Understand what lenders may review without assuming a universal approval threshold", "Compare interest, fees, payment schedule and total repayment", "Check lender disclosures and applicable protections", "Compare alternatives and plan repayment"];
+    brief.internalLinks = ["/search/article/heloc-canada", "/search/article/understanding-mortgages-canada", "/search/article/debt-consolidation-canada", "/category/personal-loans"];
     brief.sources = [...sourceSets["personal-loans"], "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html"];
   }
   if (slug === "home-insurance-canada") {
-    brief.seoTitle = "Home Insurance in Canada: Dwelling Coverage";
-    brief.metaDescription = "Understand dwelling, contents, liability and water coverage in Canada. Compare policy limits, deductibles and exclusions, and know what to ask your insurer.";
-    brief.questions = ["What does dwelling coverage mean in home insurance?", "How is dwelling coverage different from market value and contents coverage?", "How do deductibles, limits and exclusions affect a claim?", "What should condo owners confirm about corporation and unit insurance?", "Which provincial rules and policy terms should I check?"];
-    brief.outline = ["Identify the policy type and insured people", "Understand dwelling, contents and liability coverage", "Compare covered causes, limits, exclusions and deductibles", "Review condo or strata insurance responsibilities", "Prepare a policy and claims checklist"];
-    brief.internalLinks = ["/search/article/buying-a-condo-canada", "/search/article/first-time-home-buyer-guide-canada", "/category/home-insurance"];
-    brief.sources = [...sourceSets["home-insurance"], "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html"];
+    brief.seoTitle = "Home Insurance in Canada: Home and Contents Coverage";
+    brief.metaDescription = "Understand Canadian home and contents insurance, dwelling limits, liability, deductibles, exclusions and water endorsements before reviewing a policy.";
+    brief.questions = ["What does home and contents insurance cover in Canada?", "How is dwelling coverage different from contents and market value?", "How do deductibles, limits and exclusions affect a claim?", "What should condo owners check about corporation and unit insurance?", "How can I review water coverage and contents limits?"];
+    brief.outline = ["Identify the policy type, insured people and property use", "Separate dwelling, contents, liability and additional living expense coverage", "Compare covered causes, limits, exclusions and deductibles", "Review condo or strata responsibilities and water endorsements", "Prepare a policy, inventory and claims checklist"];
+    brief.internalLinks = ["/search/article/buying-a-condo-canada", "/search/article/first-time-home-buyer-guide-canada", "/search/article/smart-water-leak-shutoff-canada", "/category/home-insurance"];
+    brief.sources = [...sourceSets["home-insurance"], "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html", "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage", "https://www.canada.ca/en/financial-consumer-agency/services/insurance/determining-insurance-needs.html"];
   }
   if (slug === "car-insurance-canada") {
     brief.seoTitle = "Car Insurance in Canada: Coverage and Deductibles";

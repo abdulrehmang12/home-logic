@@ -8,9 +8,9 @@ export type ArticleResearchNoteData = {
 export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
   "window-roof-replacement": {
     keyTakeaways: [
-      "A leak, draft, or condensation issue does not by itself identify which component needs repair.",
-      "Compare repair and replacement using the full assembly, installation scope, and written quote.",
-      "Treat a roof window or skylight as a roof opening, not as an ordinary wall window.",
+      "A leak, draft, or condensation issue does not by itself identify which component needs repair; assess the window, roof covering, flashing and surrounding assembly.",
+      "Compare repair and replacement using the same written scope, including installation details, permits, concealed-damage terms and warranty coverage.",
+      "Treat a roof window or skylight as part of the roof assembly, not as an ordinary wall window.",
     ],
     canadianRealityCheck: "Product ratings, permits, installation requirements, and weather exposure depend on the exact product, building, and location.",
     holdWhen: "The source of the problem or the proposed work scope is still unclear and there is no immediate safety concern.",
@@ -38,9 +38,9 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
   },
   "home-insulation-guide": {
     keyTakeaways: [
-      "Choose an insulation approach for the specific attic, wall, or foundation assembly rather than comparing R-values alone.",
-      "Air leakage, moisture control, and ventilation affect whether an insulation upgrade performs as intended.",
-      "Check local code requirements and program terms before choosing materials or scheduling work.",
+      "Choose insulation for the specific attic, wall or foundation assembly; a product R-value alone does not describe whole-assembly performance.",
+      "Assess air leakage, moisture, vapour control and required ventilation together before enclosing an assembly.",
+      "Check locally adopted code and permit requirements, product instructions and current program terms before work.",
     ],
     canadianRealityCheck: "Climate zones, adopted code provisions, existing assemblies, and incentive eligibility vary; confirm the rules for the property.",
     holdWhen: "There is unresolved moisture, mould, or air-quality concern in the assembly being considered.",
@@ -48,9 +48,9 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
   },
   "first-time-home-buyer-guide-canada": {
     keyTakeaways: [
-      "A pre-approval is an early assessment, not a guarantee of final mortgage approval.",
-      "Budget for cash to close and ongoing ownership costs alongside the purchase price.",
-      "Complete financing, inspection, legal, and property due diligence before removing relevant conditions.",
+      "Use a step-by-step plan from budget and financing to property review, offer conditions, closing and move-in.",
+      "Budget for the down payment, locally verified cash-to-close costs and ongoing ownership expenses separately.",
+      "A pre-approval is an early assessment; complete financing, inspection, legal and property due diligence before changing offer conditions.",
     ],
     canadianRealityCheck: "Transfer taxes, municipal charges, buyer programs, and transaction requirements depend on the province, municipality, property, and buyer.",
     holdWhen: "The budget, financing conditions, property information, or local closing costs remain uncertain.",
@@ -58,9 +58,9 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
   },
   "understanding-mortgages-canada": {
     keyTakeaways: [
-      "Compare the contract term, amortization, payment structure, fees, and prepayment privileges—not only the rate.",
-      "Fixed and variable products can respond differently to rate changes and payment adjustments.",
-      "A lender's approval amount is not necessarily a comfortable household budget.",
+      "Separate contract term from amortization, then compare rate and payment structure, fees, prepayment privileges and renewal conditions.",
+      "Lender qualification may consider borrower, debt, down-payment and property details; pre-approval does not guarantee final funding.",
+      "A lender's approval amount is not necessarily a comfortable household budget; account for ownership costs beyond principal and interest.",
     ],
     canadianRealityCheck: "Qualification and contract terms depend on the transaction, lender, borrower, and current federal or provincial requirements.",
     holdWhen: "The offer's payment-change rules, penalties, or total cost are not clear in the written documents.",
@@ -78,9 +78,9 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
   },
   "personal-loans-canada": {
     keyTakeaways: [
-      "Compare amount advanced, interest, fees, payment schedule, term, and total repayment.",
-      "A lower payment can result from a longer repayment period and may increase total cost.",
-      "Secured borrowing can put the pledged asset at risk if the agreement is not met.",
+      "Eligibility criteria vary by lender and product; there is no universal score or income threshold that guarantees personal-loan approval.",
+      "Compare amount advanced, interest, fees, payment schedule, term and total repayment—not just the monthly payment.",
+      "Check whether borrowing is secured, what disclosures and complaint route apply, and whether the payment fits your budget.",
     ],
     canadianRealityCheck: "Lender oversight and consumer protections depend on the lender, product, and province or territory.",
     holdWhen: "The lender, complete cost, collateral terms, or complaint route has not been verified.",
@@ -88,9 +88,9 @@ export const articleResearchNotes: Record<string, ArticleResearchNoteData> = {
   },
   "home-insurance-canada": {
     keyTakeaways: [
-      "The policy wording, limits, exclusions, deductibles, and endorsements determine coverage for a particular loss.",
-      "Dwelling replacement cost is different from market value and contents coverage.",
-      "Ask specifically how water damage, deductibles, and additional living expenses are treated.",
+      "Review the declarations, wording and endorsements for insured people, dwelling, contents, liability, limits and exclusions.",
+      "Dwelling replacement cost, market value and contents coverage are different measures; inventory belongings and check special-item limits.",
+      "Ask specifically about water endorsements, deductibles, additional living expenses and any conditions tied to occupancy or property use.",
     ],
     canadianRealityCheck: "Available coverage and policy terms vary by insurer, property, location, and the facts of a claim.",
     holdWhen: "A coverage summary leaves an important exclusion, limit, or endorsement unclear.",
