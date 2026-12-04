@@ -9,8 +9,9 @@ export function SiteHeader() {
           <Image
             src="/images/home-logic-canada-logo.png"
             alt=""
-            width={476}
-            height={296}
+            width={119}
+            height={74}
+            sizes="(min-width: 768px) 126px, 110px"
             className="h-[68px] w-auto md:h-[78px]"
           />
         </Link>

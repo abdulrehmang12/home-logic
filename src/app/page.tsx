@@ -26,7 +26,7 @@ export default function Home() {
       <SiteHeader />
       <section className="bg-[#172b46] text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-center">
-          <div className="motion-enter">
+          <div>
             <p className="text-sm font-semibold text-[#dfbd8b]">Canadian consumer and home information</p>
             <h1 className="mt-4 max-w-3xl text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
               Clear information for the decisions that shape home and everyday life.
