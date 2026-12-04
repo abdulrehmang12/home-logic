@@ -120,7 +120,7 @@ export default function Home() {
         <div className="divide-y divide-[#e5e0d7] border-y border-[#e5e0d7] bg-white px-5">
           {latest.map((article) => (
             <article key={article.slug} className="editorial-card motion-reveal flex flex-wrap items-center gap-4 py-5 sm:flex-nowrap">
-              {article.image && <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 160px" /></Link>}
+              {article.image && <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 639px) calc(100svw - 80px), 160px" /></Link>}
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-[#765a33]">{categories.find((item) => item.slug === article.category)?.shortName}</p>
                 <h3 className="mt-1 font-bold"><Link href={`/search/article/${article.slug}`} className="hover:text-[#765a33]">{article.title}</Link></h3>
