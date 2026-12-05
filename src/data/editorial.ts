@@ -225,6 +225,23 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
   "tenant-insurance-guide-canada": { src: "/images/articles/tenant-insurance-guide-canada-photo.webp", alt: "Bright, simply furnished rental living space", creditName: "Kari Shea", sourceName: "Unsplash", sourceUrl: "https://unsplash.com/photos/photo-of-white-painted-room-MfJ9g64-WxQ" },
 };
 
+const searchMetaOverrides: Record<string, { seoTitle: string; metaDescription: string }> = {
+  "first-time-home-buyer-guide-canada": { seoTitle: "First-Time Home Buyer Guide Canada: Steps & Checklist", metaDescription: "Follow Canadian home-buying steps, organize mortgage documents, compare pre-approval and closing costs, and use a practical first-home checklist." },
+  "home-insurance-canada": { seoTitle: "Home Insurance Canada: Coverage, Deductibles & Claims", metaDescription: "Understand dwelling, contents, liability and additional living expenses, compare deductibles, and check exclusions before choosing Canadian home insurance." },
+  "car-insurance-canada": { seoTitle: "Car Insurance in Canada: Mandatory Cover & Options", metaDescription: "Compare mandatory auto insurance by province, understand collision and comprehensive options, and check current policy terms before you drive." },
+  "tenant-insurance-guide-canada": { seoTitle: "Tenant Insurance Canada: Contents, Liability & Costs", metaDescription: "See what renters insurance can cover, including belongings, liability and additional living expenses, and compare limits, deductibles and exclusions." },
+  "personal-loans-canada": { seoTitle: "Personal Loans Canada: Rates, Fees & Repayment", metaDescription: "Compare Canadian personal loan types, interest, fees, security and total repayment with a checklist for reviewing a lender's offer." },
+  "debt-consolidation-canada": { seoTitle: "Debt Consolidation Canada: Costs, Options & Risks", metaDescription: "Compare Canadian consolidation loans, balance transfers and home-secured options by fees, total repayment, qualification and risk." },
+  "heloc-canada": { seoTitle: "HELOC Canada: Qualification, Fees & Repayment", metaDescription: "Understand Canadian HELOC equity and qualification rules, lender fees, interest-only minimums, repayment risk and alternatives before borrowing." },
+  "understanding-mortgages-canada": { seoTitle: "Canadian Mortgage Guide: Terms, Payments & Approval", metaDescription: "Learn how Canadian mortgage rates, terms, amortization and qualification fit together, then compare a lender's complete offer with a checklist." },
+  "home-insulation-guide": { seoTitle: "Home Insulation in Canada: R-Value & Safety", metaDescription: "Plan Canadian attic, wall and basement insulation by climate and assembly; check moisture, ventilation, fire safety and local code before work." },
+  "home-heating-guide": { seoTitle: "Home Heating in Canada: Furnaces & Heat Pumps", metaDescription: "Compare Canadian heating systems, fuel and operating costs, maintenance, ventilation and upgrade questions for your climate and home." },
+  "window-roof-replacement": { seoTitle: "Window, Roof & Skylight Replacement in Canada", metaDescription: "Compare repair and replacement, Canadian window ratings, roof quote scope, permits, warranties and financing before hiring a contractor." },
+  "home-inspection-guide-canada": { seoTitle: "Home Inspection Checklist for Canadian Buyers", metaDescription: "Prepare for a Canadian home inspection, understand what a visual report can and cannot confirm, and organize follow-up before closing." },
+  "home-maintenance-checklist-canada": { seoTitle: "Canadian Home Maintenance Checklist by Season", metaDescription: "Use a practical seasonal home maintenance checklist for water, heating, alarms and exterior upkeep, and know when to call a qualified pro." },
+  "smart-home-repair": { seoTitle: "Smart Home Troubleshooting in Canada: Setup & Security", metaDescription: "Troubleshoot Canadian smart-home connection, compatibility and power problems, update device security, and check safe reset and repair steps." },
+};
+
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
   const publishedAt = ["land-transfer-tax-rebates-canada", "home-insurance-coverage-canada", "winterize-canadian-home-before-freeze-up"].includes(slug) ? "2026-12-05" : ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada", "ice-damming-window-ratings-canada", "smart-water-leak-shutoff-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
@@ -569,6 +586,11 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.outline = ["List debts and define the problem to solve", "Compare consolidation products and a debt management plan", "Calculate total repayment and understand security", "Consider options when credit is poor", "Seek qualified help when payments are not manageable"];
     brief.internalLinks = ["/search/article/personal-loans-canada", "/search/article/understanding-mortgages-canada", "/category/personal-loans"];
     brief.sources = ["https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html", "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-help.html", "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html", "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/your-debts-are-getting-out-control", "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions"];
+  }
+  const searchMeta = searchMetaOverrides[slug];
+  if (searchMeta) {
+    brief.seoTitle = searchMeta.seoTitle;
+    brief.metaDescription = searchMeta.metaDescription;
   }
   return { slug, title, category: categorySlug, summary, image: publishedImages[slug], keywords, status: "published", publishedAt, updatedAt, readTime: publishedReadTimes[slug], brief };
 });
