@@ -166,6 +166,9 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["property-taxes-canada", "Property Taxes in Canada Explained: How They Are Calculated and What Homeowners Pay", "mortgages-home-loans", "Understand how Canadian property taxes are assessed and calculated, why bills differ by location, how to pay them and where to find relief or challenge an assessment.", ["property taxes in Canada", "how property taxes are calculated", "Canadian property tax rates", "property assessment Canada", "property tax bill Canada", "property tax appeal Canada"]],
   ["buying-a-condo-canada", "Buying a Condo in Canada: Condo Fees, Reserve Funds and Hidden Costs to Check", "property", "Compare condo fees, reserve planning, building records and recurring costs before buying a resale or pre-construction condo in Canada.", ["buying a condo in Canada", "condo fees Canada", "condo reserve fund", "condo status certificate", "Form B strata certificate", "special assessment condo", "condo buying checklist"]],
   ["property-line-disputes-canada", "Property Line Disputes in Canada: Boundary Issues, Fences and Neighbour Disagreements", "property", "Understand how to approach a Canadian boundary dispute, when to consult a land surveyor, how fence rules differ by jurisdiction and what buyers should verify.", ["property line dispute Canada", "property boundary dispute", "land survey Canada", "fence dispute Canada", "neighbour property line dispute", "boundary survey Canada", "fence encroachment Canada"]],
+  ["heat-pump-rebates-canada-2026-2027", "Heat Pump Rebates in Canada: 2026-2027 Programs and Deadlines", "heating-cooling", "A current guide to the announced National Heat Pump Rebate, closed Greener Homes programs, provincial supports and records homeowners should keep.", ["heat pump rebates", "heat pump rebate Canada", "National Heat Pump Rebate", "2027 heat pump rebate", "Canada Greener Homes Grant closed", "Canada Greener Homes Loan closed", "Canada Greener Homes Affordability Program"]],
+  ["cmhc-eco-plus-eco-improvement-canada", "CMHC Eco Plus and Eco Improvement: Who May Qualify for a 25% Refund", "mortgages-home-loans", "Compare CMHC Eco Plus for eligible efficient new homes with Eco Improvement for qualifying upgrades, including insurance, documents and application timing.", ["CMHC Eco Refund", "CMHC Eco Plus", "CMHC Eco Improvement", "CMHC 25% mortgage insurance premium refund", "energy efficient home Canada"]],
+  ["heloc-vs-refinance-canada", "HELOC vs. Mortgage Refinance in Canada: Compare Costs, Access and Risk", "mortgages-home-loans", "Compare a revolving home equity line of credit with refinancing a Canadian mortgage, including qualification, penalties, rates, repayment and total interest.", ["HELOC vs Refinance", "HELOC vs mortgage refinance Canada", "home equity line of credit or refinance", "home renovation financing Canada", "borrow against home equity"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -193,6 +196,9 @@ const publishedReadTimes: Record<string, string> = {
   "property-taxes-canada": "14 min read",
   "buying-a-condo-canada": "13 min read",
   "property-line-disputes-canada": "13 min read",
+  "heat-pump-rebates-canada-2026-2027": "10 min read",
+  "cmhc-eco-plus-eco-improvement-canada": "8 min read",
+  "heloc-vs-refinance-canada": "10 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -215,9 +221,28 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada", "ice-damming-window-ratings-canada", "smart-water-leak-shutoff-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = "2026-12-03";
+  const publishedAt = ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada", "ice-damming-window-ratings-canada", "smart-water-leak-shutoff-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : "2026-12-03";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
+  if (slug === "heat-pump-rebates-canada-2026-2027") {
+    brief.seoTitle = "Heat Pump Rebates in Canada (2026-2027): Programs and Deadlines";
+    brief.metaDescription = "Check Canada's announced 2027 National Heat Pump Rebate, Greener Homes program closures, provincial supports and required records before booking work.";
+    brief.questions = ["Is the National Heat Pump Rebate open yet?", "Can a heat pump installed in late 2026 qualify retroactively?", "Are Canada Greener Homes grants or loans still open?", "What is the Canada Greener Homes Affordability Program?"];
+    brief.internalLinks = ["/search/article/home-heating-guide", "/search/article/home-insulation-guide", "/search/article/cmhc-eco-plus-eco-improvement-canada"];
+    brief.sources = ["https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits/supplemental-eligibility-program-details.html", "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/closed-canada-greener-homes-grant-0.html", "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/canada-greener-homes-loan.html", "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/canada-greener-homes-initiative/canada-greener-homes-affordability-program.html"];
+  } else if (slug === "cmhc-eco-plus-eco-improvement-canada") {
+    brief.seoTitle = "CMHC Eco Plus and Eco Improvement Refund Guide";
+    brief.metaDescription = "Compare CMHC Eco Plus and Eco Improvement, the 25% premium refund, eligibility evidence and the two-year application window.";
+    brief.questions = ["What is the difference between CMHC Eco Plus and Eco Improvement?", "How much is the CMHC eco refund?", "Does Eco Improvement require $20,000 in upgrades?", "How long do I have to apply?"];
+    brief.internalLinks = ["/search/article/heat-pump-rebates-canada-2026-2027", "/search/article/understanding-mortgages-canada", "/search/article/heloc-vs-refinance-canada"];
+    brief.sources = ["https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-eco-products/cmhc-eco-plus", "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/eco-products-for-lenders", "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-eco-products/cmhc-eco-plus/cmhc-eco-plus-partial-premium-refund-application"];
+  } else if (slug === "heloc-vs-refinance-canada") {
+    brief.seoTitle = "HELOC vs. Mortgage Refinance in Canada: Costs and Trade-offs";
+    brief.metaDescription = "Compare a Canadian HELOC with mortgage refinancing by access, rates, qualification, penalties, fees and repayment risk.";
+    brief.questions = ["Is a HELOC cheaper than refinancing?", "What is the difference between a HELOC and refinancing?", "Will refinancing trigger a mortgage penalty?", "How should I compare home-equity borrowing?"];
+    brief.internalLinks = ["/search/article/heloc-canada", "/search/article/mortgage-renewal-canada", "/search/article/debt-consolidation-canada"];
+    brief.sources = ["https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html", "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html"];
+  }
   if (slug === "window-roof-replacement") {
     brief.seoTitle = "Window, Roof and Skylight Replacement in Canada";
     brief.metaDescription = "Plan a Canadian window, roof or skylight replacement. Compare repair with replacement, product ratings, quote scope, permits, warranties and financing.";

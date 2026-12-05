@@ -14,29 +14,10 @@ import { MortgageScenarioCalculator } from "@/components/interactive/mortgage-sc
 import { RenovationPaybackCalculator } from "@/components/interactive/renovation-payback-calculator";
 import { notFound } from "next/navigation";
 import { categories, publishedEntries } from "@/data/editorial";
+import type { Article } from "@/data/article-types";
+import { currentGuides } from "@/data/current-guides";
 import { articleResearchMethodology, articleResearchNotes } from "@/data/article-research-notes";
 import { articleJsonLd, breadcrumbJsonLd, canonicalMetadata, canonicalUrl, faqPageJsonLd, serializeJsonLd, siteBaseUrl } from "@/lib/seo";
-
-type Article = {
-  title: string;
-  category: string;
-  description: string;
-  published: string;
-  readTime: string;
-  introduction: string;
-  sections: {
-    heading: string;
-    body: string | string[];
-    sourceLinks?: { label: string; url: string }[];
-    internalLinks?: { label: string; href: string }[];
-    table?: { caption: string; headers: string[]; rows: string[][] };
-    checklist?: { heading: string; items: string[] };
-    image?: { src: string; alt: string; caption: string };
-  }[];
-  faqs: { question: string; answer: string }[];
-  sources: { name: string; url: string }[];
-  related: { title: string; slug: string }[];
-};
 
 const articles: Record<string, Article> = {
   "window-roof-replacement": {
@@ -852,7 +833,7 @@ type Props = {
   params: Promise<{ slug: string }>;
 };
 
-const expansionArticles: Record<string, Article> = {
+const legacyExpansionArticles: Record<string, Article> = {
   "first-time-home-buyer-guide-canada": {
     title: "First-Time Home Buyer Guide in Canada",
     category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
@@ -3758,6 +3739,8 @@ const expansionArticles: Record<string, Article> = {
     ]
   },
 };
+
+const expansionArticles: Record<string, Article> = { ...legacyExpansionArticles, ...currentGuides };
 
 export function generateStaticParams() {
   return publishedEntries.map(({ slug }) => ({ slug }));
