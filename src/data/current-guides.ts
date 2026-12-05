@@ -153,5 +153,143 @@ export const currentGuides: Record<string, Article> = {
       { name: "FCAC: Preparing to get a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html" }
     ],
     related: [{ title: "Home Equity Line of Credit in Canada", slug: "heloc-canada" }, { title: "Mortgage Renewal in Canada", slug: "mortgage-renewal-canada" }, { title: "Debt Consolidation in Canada", slug: "debt-consolidation-canada" }]
+  },
+  "land-transfer-tax-rebates-canada": {
+    title: "Land Transfer Tax in Canada: Provincial Rates and First-Time Buyer Relief",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "A province-by-province guide to property transfer taxes, title registration charges and first-time buyer relief checked against official 2026 sources.",
+    published: checked,
+    readTime: "13 min read",
+    introduction: "Canada has no single national land transfer tax. A buyer's closing bill depends on the province, municipality, assessed value, title system, residency and buyer eligibility. Several provinces and some municipalities charge a tax when a deed or title transfers; other jurisdictions charge registration and assurance fees without a general property transfer tax. First-time buyer relief is not uniform and can take the form of an exemption, refund or income tax credit. Information below was checked December 5, 2026; rates, eligibility and local bylaws can change, so have the closing professional confirm the amount for the specific property and closing date.",
+    sections: [
+      {
+        heading: "First identify whether the cost is a tax or a registry fee",
+        body: "A transfer tax is imposed by a government on a property conveyance, usually using consideration, purchase price or fair market value. A land-title or registry fee pays to register a document or issue a title; some fees are also calculated by value, but that does not make them a transfer tax. A municipality can levy a separate deed tax even where the province has no broad provincial tax. Ask your lawyer or notary to itemize each amount by authority and legal basis.",
+        table: { caption: "General property transfer charges by province or territory", headers: ["Jurisdiction", "General buyer charge to check"], rows: [["British Columbia", "Provincial Property Transfer Tax; exemptions may apply"], ["Alberta", "Land-title registration fees and the value-based registration levy; no general property transfer tax"], ["Saskatchewan", "ISC Land Registry transfer fees; no general provincial property transfer tax"], ["Manitoba", "Provincial Land Transfer Tax plus title registration fee"], ["Ontario", "Provincial Land Transfer Tax; Toronto also charges a municipal land transfer tax"], ["Quebec", "Municipal transfer duties, commonly called welcome tax"], ["New Brunswick", "Real Property Transfer Tax, generally 1% of the greater of consideration or assessed value"], ["Nova Scotia", "Municipal deed transfer tax where a municipality has enacted one; separate provincial rules can apply to non-resident purchasers"], ["Prince Edward Island", "Real Property Transfer Tax; check the rate and first-time exemption conditions"], ["Newfoundland and Labrador", "Deed registration fees; confirm current fee schedule"], ["Yukon", "Land Titles registration and assurance fund fees"], ["Northwest Territories", "Land Titles registration fees, including value-based transfer fees"], ["Nunavut", "Land registry fees; verify the current fee schedule"]] },
+        sourceLinks: [
+          { label: "Manitoba Finance: Land Transfer Tax", url: "https://www.gov.mb.ca/finance/other/landtransfertax.html" },
+          { label: "Nova Scotia: Municipal Deed Transfer Tax", url: "https://www.novascotia.ca/municipal-deed-transfer-and-property-tax" },
+          { label: "PEI: Real Property Transfer Tax", url: "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction" },
+          { label: "Alberta: Land Titles registration fees", url: "https://www.alberta.ca/register-land-title-document-plan" },
+          { label: "Saskatchewan ISC: Land Titles fees", url: "https://www.saskregistries.ca/Fees/LandTitlesFees" },
+          { label: "Northwest Territories: Land Titles fee schedule", url: "https://www.justice.gov.nt.ca/en/files/land-titles/Notices%20and%20Practice%20Directions/2025%20User%20Guide%20-%20Land%20Titles%20Office%20Fee%20Schedule.pdf" },
+          { label: "Yukon: Land Titles fees", url: "https://yukon.ca/en/find-out-about-land-titles-fees" }
+        ]
+      },
+      {
+        heading: "Where current first-time buyer relief is documented",
+        body: "British Columbia provides a qualifying first-time buyer exemption: the current threshold is a fair market value up to $835,000, with the exemption applying to the first $500,000 and phasing out to $860,000. Occupancy, prior ownership, citizenship or permanent-resident status and other conditions apply. Ontario's provincial first-time buyer refund is up to $4,000. Toronto's separate municipal rebate can be up to $4,475 for eligible buyers, so an eligible Toronto purchase may involve both programs. Review the definitions carefully; prior ownership, a spouse's ownership and ownership shares can affect eligibility.",
+        sourceLinks: [
+          { label: "BC: First Time Home Buyers' Program", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers" },
+          { label: "Ontario: First-time homebuyer refund", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" },
+          { label: "Toronto: Municipal Land Transfer Tax rebate", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/" }
+        ]
+      },
+      {
+        heading: "PEI, Nova Scotia and Quebec use distinct forms of relief",
+        body: [
+          "Prince Edward Island's Real Property Transfer Tax is generally 1% of the greater of purchase price or assessed value. Its published first-time home buyer exemption may waive the tax, subject to citizenship or permanent-resident status, age, principal-residence and prior-ownership tests, as well as the applicable value rules. PEI's 2026 Closing Cost Support Program is a separate assistance program, with its own residency and household-income criteria; do not treat it as automatic tax relief.",
+          "Nova Scotia municipalities set their own deed transfer tax bylaws and rates. Separately, Nova Scotia offers a first-time home buyer rebate of up to $3,000 on qualifying newly built homes; the program calculates it from the provincial HST portion, so it is not a general deed-tax refund. In Quebec, municipalities charge transfer duties, or welcome tax. For qualifying homes acquired in 2026, Revenu Québec describes a new refundable access-to-homeownership credit of up to $5,875 for eligible first-home or accessibility situations, subject to residency, price and other rules."
+        ],
+        sourceLinks: [
+          { label: "PEI: First-time home buyer transfer-tax exemption", url: "https://www.princeedwardisland.ca/en/information/finance/real-property-transfer-tax-first-time-home-buyers-exemption" },
+          { label: "PEI: Closing Cost Support Program", url: "https://www.princeedwardisland.ca/en/service/closing-cost-support-program" },
+          { label: "Nova Scotia: First-time buyer rebate for newly built homes", url: "https://www.novascotia.ca/apply-first-time-home-buyers-rebate-newly-built-home" },
+          { label: "Revenu Québec: 2026 access-to-homeownership credit eligibility", url: "https://www.revenuquebec.ca/en/citizens/tax-credits/tax-credit-for-access-to-homeownership/are-you-eligible-for-the-tax-credit-for-access-to-homeownership/" },
+          { label: "Revenu Québec: Credit amount and calculation", url: "https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-04-21/introduction-of-a-refundable-tax-credit-for-access-to-homeownership/" }
+        ]
+      },
+      {
+        heading: "Other provincial relief and local rules need separate checks",
+        body: [
+          "Manitoba charges provincial Land Transfer Tax on a graduated scale and a registration fee. The current provincial tax page describes the tax and ordinary exceptions; it does not list a general first-time homebuyer refund. Budget for the tax unless the title professional confirms a specific statutory exemption or targeted assistance applies. New Brunswick's Real Property Transfer Tax Act sets a general rate of 1% of the greater of consideration or assessed value; check current legislation and closing advice for any specific exemption.",
+          "Across Alberta, Saskatchewan and Newfoundland and Labrador, buyers still pay document, registration or title fees even though they do not have the same general provincial transfer-tax structure described above. The territories also have registration charges. Fees can be value-based and schedules can change, so 'no land transfer tax' does not mean 'no land-registration cost.'"
+        ],
+        sourceLinks: [
+          { label: "New Brunswick: Real Property Transfer Tax Act", url: "https://laws.gnb.ca/en/ShowPdf/cs/R-2.1.pdf" },
+          { label: "Newfoundland and Labrador: deed registration", url: "https://www.gov.nl.ca/gs/registries/deeds/deed-reg/" },
+          { label: "Nunavut: registry fee schedule", url: "https://www.gov.nu.ca/en/media/7749" }
+        ],
+        internalLinks: [{ label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" }, { label: "First-Time Home Buyer Guide", href: "/search/article/first-time-home-buyer-guide-canada" }]
+      },
+      {
+        heading: "Build the tax and rebate into your closing checklist",
+        body: "Before waiving conditions or finalizing a budget, ask the lawyer or notary for a written estimate that separates provincial tax, municipal tax, registry fees and application or legal costs. Confirm the taxable value, buyer eligibility, ownership shares, residency and occupancy rules, required forms, claim deadline and whether a rebate can be claimed at registration or only afterward. First-time homebuyer definitions differ among programs and do not automatically match federal tax-credit or savings-plan definitions. Keep the purchase agreement, statement of adjustments, registration statement and proof of occupancy for any claim.",
+        internalLinks: [{ label: "CMHC Eco Plus and Eco Improvement", href: "/search/article/cmhc-eco-plus-eco-improvement-canada" }, { label: "Home Insurance Coverage in Canada", href: "/search/article/home-insurance-coverage-canada" }]
+      }
+    ],
+    faqs: [
+      { question: "Which provinces have a general property transfer tax?", answer: "Provincial transfer taxes apply in British Columbia, Manitoba, Ontario, New Brunswick and Prince Edward Island. Quebec municipalities impose transfer duties. Nova Scotia municipalities may impose deed transfer tax. Toronto charges an additional municipal land transfer tax. Other provinces and territories still charge land-title or deed registration fees." },
+      { question: "Does every first-time buyer get a land transfer tax rebate?", answer: "No. Relief is program-specific. BC, Ontario, PEI and Toronto have defined programs, Quebec has a 2026 refundable credit for qualifying situations, and Nova Scotia has a rebate for some newly built homes. Eligibility, limits and application timing differ." },
+      { question: "Is Quebec's 2026 homeownership credit an automatic exemption from welcome tax?", answer: "No. Municipal transfer duties are generally paid, then eligible individuals may claim a refundable provincial tax credit subject to the 2026 rules. Check Revenu Québec's current eligibility and application instructions." },
+      { question: "Do Alberta and Saskatchewan have no closing fees when property changes hands?", answer: "No. Although they do not use the same general property transfer tax structure, land-title registration fees still apply and may depend on value or document type." }
+    ],
+    sources: [
+      { name: "British Columbia: First Time Home Buyers' Program", url: "https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax/exemptions/first-time-home-buyers" },
+      { name: "Ontario: First-time homebuyer land transfer tax refund", url: "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers" },
+      { name: "City of Toronto: Municipal LTT rebate", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/" },
+      { name: "Manitoba Finance: Land Transfer Tax", url: "https://www.gov.mb.ca/finance/other/landtransfertax.html" },
+      { name: "New Brunswick: Real Property Transfer Tax Act", url: "https://laws.gnb.ca/en/ShowPdf/cs/R-2.1.pdf" },
+      { name: "Nova Scotia: municipal deed tax", url: "https://www.novascotia.ca/municipal-deed-transfer-and-property-tax" },
+      { name: "Nova Scotia: new-build first-time homebuyer rebate", url: "https://www.novascotia.ca/apply-first-time-home-buyers-rebate-newly-built-home" },
+      { name: "Prince Edward Island: Real Property Transfer Tax", url: "https://www.princeedwardisland.ca/en/information/finance-and-affordability/real-property-transfer-tax-introduction" },
+      { name: "Revenu Québec: access-to-homeownership credit", url: "https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-04-21/introduction-of-a-refundable-tax-credit-for-access-to-homeownership/" },
+      { name: "Alberta: Land Titles fees", url: "https://www.alberta.ca/register-land-title-document-plan" },
+      { name: "Saskatchewan: Land Registry fees", url: "https://www.saskregistries.ca/Fees/LandTitlesFees" },
+      { name: "Newfoundland and Labrador: deed registration fees", url: "https://www.gov.nl.ca/gs/registries/deeds/deed-reg/" },
+      { name: "Yukon: Land Titles fees", url: "https://yukon.ca/en/find-out-about-land-titles-fees" }
+    ],
+    related: [{ title: "Closing Costs When Buying a House in Canada", slug: "closing-costs-buying-house-canada" }, { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" }, { title: "CMHC Eco Plus and Eco Improvement", slug: "cmhc-eco-plus-eco-improvement-canada" }, { title: "Home Insurance Coverage in Canada", slug: "home-insurance-coverage-canada" }]
+  },
+  "home-insurance-coverage-canada": {
+    title: "Home Insurance Coverage in Canada: Water, Roofs, Deductibles and Claims",
+    category: "HOME INSURANCE",
+    description: "Review Canadian home insurance essentials, water endorsements, roof-age questions, deductibles and practical claim records with official consumer guidance.",
+    published: checked,
+    readTime: "11 min read",
+    introduction: "Home insurance is a contract with limits, exclusions, conditions and optional endorsements; the policy wording and facts of a loss determine coverage. A declarations page gives a useful summary, but it cannot answer every claim question. This guide explains key items Canadian homeowners can check with their insurer or licensed representative, with consumer sources reviewed December 5, 2026. It is general information, not a coverage opinion about a particular home or claim.",
+    sections: [
+      {
+        heading: "Start with the main coverage blocks and policy form",
+        body: "A homeowner policy commonly addresses the dwelling, detached structures, personal belongings and personal liability. Many policies also include additional living expenses when an insured loss makes the home temporarily unliveable, subject to conditions, limits and time periods. Coverage forms differ: named-perils coverage lists the covered causes of loss, while comprehensive or broad forms cover a wider set of risks subject to exclusions. Ask for the policy wording and a plain-language explanation of what is not covered.",
+        table: { caption: "Coverage areas to review at purchase and renewal", headers: ["Area", "Questions for the insurer"], rows: [["Dwelling", "Does the limit reflect current rebuild cost, not resale value? What upgrades should be reported?"], ["Detached structures", "Are garages, sheds, fences and other structures included, and under what limit?"], ["Contents", "Are there special limits for jewellery, collections, tools or home-business equipment?"], ["Liability", "What limit applies and what activities or properties are excluded?"], ["Additional living expenses", "What expenses qualify, what limit applies, and how long can benefits continue?"], ["Policy form and exclusions", "Is this named perils, broad or comprehensive coverage? Which key exclusions and conditions apply?"]] },
+        sourceLinks: [{ label: "IBC: types of home insurance coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }, { label: "FSRA: questions to ask about property insurance", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance" }]
+      },
+      {
+        heading: "Ask specifically about sewer backup and overland water",
+        body: ["Sudden and accidental water escaping from indoor plumbing or an appliance is commonly covered, subject to the policy. Sewer or drain backup and overland flooding are typically not part of a standard policy and may require optional coverage. Many insurers offer optional overland water protection, sometimes combined with sewer-backup coverage, but availability, limits, deductibles and definitions vary by property and insurer.", "Do not assume that 'flood coverage' includes every kind of water entry. Ask whether the policy distinguishes sewer backup, groundwater, surface water from heavy rain or snowmelt, freshwater overflow, storm surge and roof leaks. Ask for the coverage limit and deductible for each endorsement, whether basement contents are covered, and whether an exclusion applies to your address or prior claims. Get the answer in writing and compare it with the actual policy wording."],
+        sourceLinks: [{ label: "IBC: water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }, { label: "FSRA: overland water and sewer-backup questions", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance" }]
+      },
+      {
+        heading: "Report roof age and understand what a roof limitation means",
+        body: ["Insurers may ask about roof age, materials, installation, leaks and maintenance because these affect risk and replacement cost. IBC says insurers generally prefer roofs updated within 20 years, but that is a broad industry observation, not a universal eligibility rule or guaranteed cutoff. An insurer may set different requirements based on the roof type, location and condition. Tell the insurer about a replacement and keep the invoice, permit or warranty documents when available.", "Coverage for a leak also depends on the cause. IBC notes that resulting interior water damage from a roof leak may be covered while roof damage from wear and tear or poor maintenance may not be. Some policies or endorsements may settle older roof damage at actual cash value or apply a separate roof or hail deductible. Ask whether depreciation, a roof-age limitation, matching restriction or separate wind/hail deductible applies before a storm or claim occurs."],
+        sourceLinks: [{ label: "IBC: how home insurance rates are set, including roof age", url: "https://www.ibc.ca/insurance-basics/home/how-home-insurance-rates-are-set" }, { label: "IBC: replacement cost and actual cash value", url: "https://www.ibc.ca/news-insights/in-focus/actual-cash-value-vs-replacement-cost" }]
+      },
+      {
+        heading: "Choose deductibles you can afford after a loss",
+        body: ["A deductible is the part of an insured loss you pay under the policy before the insurer pays the covered amount. There may be separate deductibles for water, sewer backup, overland flood, wind or hail, and they may be fixed amounts or percentages. A higher deductible can lower premiums, but it also means keeping enough accessible savings to handle a covered claim. Compare premium savings with the deductible amount and ask which deductible applies to each major peril.", "Confirm whether the deductible applies once per occurrence, separately by coverage or as a percentage of an insured value. Ask how the claim limit interacts with the deductible and whether any special waiting period or minimum applies. FSRA recommends asking the broker or agent directly about deductible amounts, exclusions and coverage limits; review these again at renewal."],
+        sourceLinks: [{ label: "FSRA: deductibles and property policy questions", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance" }]
+      },
+      {
+        heading: "Keep a practical claim file before you need it",
+        body: ["Maintain a home inventory with room-by-room photos, model or serial numbers for major items, receipts and appraisals for valuables. Store a copy somewhere separate from the home. After a loss, protect people first and take reasonable steps to prevent additional damage if it is safe. Contact the insurer promptly, photograph the damage before cleanup where possible, and keep receipts for emergency work, cleanup, temporary accommodation and other extra expenses.", "IBC advises keeping damaged items unless they are dangerous, documenting the damage, and checking with the insurer before disposal. Follow the adjuster's instructions, retain contractor estimates and invoices, and provide complete and accurate information in a proof-of-loss form. Ask the insurer what deadlines and documents apply to your specific policy; do not assume one province's guidance or a general deadline controls every claim."],
+        checklist: { heading: "Claim records to save", items: ["Photos or video of rooms, damaged items and the cause if it is visible", "A dated inventory, receipts, warranties, serial numbers and appraisals", "The claim number and a log of insurer, adjuster and contractor conversations", "Emergency repair, cleanup, lodging and other additional-expense receipts", "Estimates, invoices, proof of payment and written insurer approvals"] },
+        sourceLinks: [{ label: "IBC: how to file a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }]
+      }
+    ],
+    faqs: [
+      { question: "Does standard home insurance cover sewer backup?", answer: "Usually not. Sewer-backup coverage is commonly optional. Ask whether it is included, what limit and deductible apply, and whether groundwater or surface water is treated separately." },
+      { question: "Is overland water coverage standard in Canada?", answer: "It is generally an optional coverage, and availability and wording vary. Ask about heavy rain, snowmelt, river overflow and any address-specific restrictions." },
+      { question: "Does a 20-year-old roof make a home uninsurable?", answer: "Not as a universal rule. IBC says insurers generally prefer roofs updated within 20 years, but underwriting depends on the insurer, material, condition, location and policy. Ask the insurer about the specific roof." },
+      { question: "What should I document after damage?", answer: "When safe, photograph the damage, make an itemized list, contact the insurer, keep cleanup and emergency-repair receipts, and preserve damaged items unless they are hazardous. Follow the insurer's instructions and proof-of-loss deadline." }
+    ],
+    sources: [
+      { name: "Insurance Bureau of Canada: types of home insurance coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" },
+      { name: "IBC: water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
+      { name: "IBC: home insurance rates and roof age", url: "https://www.ibc.ca/insurance-basics/home/how-home-insurance-rates-are-set" },
+      { name: "IBC: filing a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" },
+      { name: "Financial Services Regulatory Authority of Ontario: navigating property insurance", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance" }
+    ],
+    related: [{ title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" }, { title: "Tenant Insurance in Canada", slug: "tenant-insurance-guide-canada" }, { title: "Land Transfer Tax in Canada", slug: "land-transfer-tax-rebates-canada" }, { title: "HELOC vs. Mortgage Refinance", slug: "heloc-vs-refinance-canada" }]
   }
 };

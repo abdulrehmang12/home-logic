@@ -3742,6 +3742,14 @@ const legacyExpansionArticles: Record<string, Article> = {
 
 const expansionArticles: Record<string, Article> = { ...legacyExpansionArticles, ...currentGuides };
 
+const relatedGuideClusters: Record<string, string[]> = {
+  "heat-pump-rebates-canada-2026-2027": ["cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada", "home-insurance-coverage-canada"],
+  "cmhc-eco-plus-eco-improvement-canada": ["heat-pump-rebates-canada-2026-2027", "heloc-vs-refinance-canada", "land-transfer-tax-rebates-canada"],
+  "heloc-vs-refinance-canada": ["cmhc-eco-plus-eco-improvement-canada", "land-transfer-tax-rebates-canada", "home-insurance-coverage-canada"],
+  "land-transfer-tax-rebates-canada": ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada", "home-insurance-coverage-canada"],
+  "home-insurance-coverage-canada": ["heloc-vs-refinance-canada", "land-transfer-tax-rebates-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada"],
+};
+
 export function generateStaticParams() {
   return publishedEntries.map(({ slug }) => ({ slug }));
 }
@@ -3785,7 +3793,13 @@ export default async function ArticlePage({ params }: Props) {
   const entry = publishedEntries.find((item) => item.slug === slug);
   const category = entry ? categories.find((item) => item.slug === entry.category) : undefined;
   const categoryLabel = category?.name ?? article.category;
-  const relatedArticles = article.related.filter((item) => articles[item.slug] || expansionArticles[item.slug]);
+  const relatedSlugs = [...(relatedGuideClusters[slug] ?? []), ...article.related.map((item) => item.slug)];
+  const relatedArticles = [...new Set(relatedSlugs)]
+    .filter((relatedSlug) => relatedSlug !== slug)
+    .map((relatedSlug) => ({ slug: relatedSlug, article: articles[relatedSlug] ?? expansionArticles[relatedSlug] }))
+    .filter((item): item is { slug: string; article: Article } => Boolean(item.article))
+    .slice(0, 4)
+    .map(({ slug: relatedSlug, article: relatedArticle }) => ({ slug: relatedSlug, title: relatedArticle.title }));
   const introductionHeading = introductionHeadings[slug] ?? "Start with the decision";
   const researchNotes = articleResearchNotes[slug];
   const calculatorType = calculatorTypes[slug];
@@ -3860,7 +3874,7 @@ export default async function ArticlePage({ params }: Props) {
             />
           )}
           <section id="faqs" className="scroll-mt-8 mt-10 rounded-xl border border-[#e8e3da] bg-white p-6 md:p-8"><h2 className="mt-2 text-2xl font-bold">Frequently asked questions</h2><div className="mt-4 divide-y divide-[#eeeae3]">{article.faqs.map((faq) => <div key={faq.question} className="py-5"><h3 className="font-bold leading-6 text-[#26394c]">{faq.question}</h3><p className="mt-2 text-[15px] leading-7 text-[#5b6670]">{faq.answer}</p></div>)}</div></section>
-          {relatedArticles.length > 0 && <section className="mt-10"><p className="text-sm font-semibold text-[#765a33]">Keep exploring</p><h2 className="mt-2 text-2xl font-bold">Related home topics</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Continue with practical guides connected to this topic.</p><div className="mt-5 grid gap-4 sm:grid-cols-2">{relatedArticles.map((item) => <Link key={item.slug} href={`/search/article/${item.slug}`} className="editorial-card motion-reveal group overflow-hidden rounded-xl border border-[#e4dfd6] bg-white transition-colors hover:border-[#bd9860]"><ArticleImage slug={item.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 50vw" /><span className="block p-5"><span className="text-[11px] font-bold text-[#765a33]">Home Logic Guide</span><span className="mt-2 block text-lg font-bold leading-6 text-[#20374d] group-hover:text-[#8e6938]">{item.title}</span><span className="mt-4 block text-sm font-semibold text-[#315c80]">Read guide</span></span></Link>)}</div></section>}
+          {relatedArticles.length > 0 && <section aria-labelledby="related-guides-heading" className="mt-10 rounded-xl border border-[#e8e3da] bg-white p-6 md:p-8"><p className="text-sm font-semibold text-[#765a33]">Next steps</p><h2 id="related-guides-heading" className="mt-2 text-2xl font-bold">Related Guides</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Continue with practical guides connected to this topic.</p><div className="mt-5 grid gap-4 sm:grid-cols-2">{relatedArticles.map((item) => <Link key={item.slug} href={`/search/article/${item.slug}`} className="editorial-card motion-reveal group overflow-hidden rounded-xl border border-[#e4dfd6] bg-[#faf9f6] transition-colors hover:border-[#bd9860]"><ArticleImage slug={item.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 50vw" /><span className="block p-5"><span className="text-[11px] font-bold text-[#765a33]">Home Logic Guide</span><span className="mt-2 block text-lg font-bold leading-6 text-[#20374d] group-hover:text-[#8e6938]">{item.title}</span><span className="mt-4 block text-sm font-semibold text-[#315c80]">Read guide</span></span></Link>)}</div></section>}
           <AuthorBioBox />
           <section className="mt-10 border-t border-[#e5e0d7] py-7"><h2 className="text-lg font-bold">Editorial disclaimer</h2><p className="mt-3 text-sm leading-7 text-[#536170]">Home Logic provides general educational information. This article is not a substitute for individualized financial, insurance, legal, engineering, safety or contractor advice. Products, policies, rules and requirements vary by provider and jurisdiction and may change. Verify important decisions with qualified professionals and relevant authorities. <Link href="/disclaimer" className="font-semibold text-[#315c80] underline underline-offset-4">Read our full disclaimer</Link>.</p></section>
         </article>
