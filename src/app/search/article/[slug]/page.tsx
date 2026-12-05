@@ -2424,7 +2424,7 @@ const legacyExpansionArticles: Record<string, Article> = {
         heading: "Example — Calculating Closing Costs on a Canadian Home Purchase",
         body: [
           "For a hypothetical $600,000 resale outside Toronto, Ontario provincial LTT is $8,475: $275 + $1,950 + $2,250 + $4,000 across the marginal brackets. An eligible first-time buyer may receive up to $4,000 back, leaving $4,475 if the full refund is confirmed. The assumed $60,000 down payment is separate.",
-          "Other figures below are hypothetical worksheet inputs, not quotes, market averages or recommended prices. Replace them with written estimates. This assumes no GST/HST, Toronto MLTT, condo charge or unusual title cost. If this $60,000 down payment is financed with an eligible high-ratio mortgage, mortgage loan insurance will typically apply. Its premium may be paid upfront or added to the mortgage, but Ontario sales tax on the premium is due separately and cannot be added to the loan. The subtotal excludes any premium and tax; ask the lender for a property-specific estimate."
+          "Other figures below are hypothetical worksheet inputs, not quotes, market averages or recommended prices. Replace them with written estimates. This assumes no GST/HST, Toronto MLTT, condo charge or unusual title cost. If this $60,000 down payment is financed with an eligible high-ratio mortgage, mortgage loan insurance will typically apply. Its premium may be paid upfront or added to the mortgage. Ontario, Manitoba and Quebec apply provincial sales tax to mortgage loan insurance premiums; the lender cannot add that tax to the mortgage, so include it in cash due at closing. The subtotal excludes any premium and tax; ask the lender for a property-specific estimate."
         ],
         table: {
           caption: "Illustrative worksheet for a $600,000 Ontario resale outside Toronto",
@@ -3743,11 +3743,13 @@ const legacyExpansionArticles: Record<string, Article> = {
 const expansionArticles: Record<string, Article> = { ...legacyExpansionArticles, ...currentGuides };
 
 const relatedGuideClusters: Record<string, string[]> = {
-  "heat-pump-rebates-canada-2026-2027": ["cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada", "home-insurance-coverage-canada"],
-  "cmhc-eco-plus-eco-improvement-canada": ["heat-pump-rebates-canada-2026-2027", "heloc-vs-refinance-canada", "land-transfer-tax-rebates-canada"],
-  "heloc-vs-refinance-canada": ["cmhc-eco-plus-eco-improvement-canada", "land-transfer-tax-rebates-canada", "home-insurance-coverage-canada"],
-  "land-transfer-tax-rebates-canada": ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada", "home-insurance-coverage-canada"],
-  "home-insurance-coverage-canada": ["heloc-vs-refinance-canada", "land-transfer-tax-rebates-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada"],
+  "heat-pump-rebates-canada-2026-2027": ["cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada", "home-insurance-coverage-canada", "winterize-canadian-home-before-freeze-up"],
+  "cmhc-eco-plus-eco-improvement-canada": ["heat-pump-rebates-canada-2026-2027", "heloc-vs-refinance-canada", "land-transfer-tax-rebates-canada", "closing-costs-buying-house-canada"],
+  "heloc-vs-refinance-canada": ["cmhc-eco-plus-eco-improvement-canada", "land-transfer-tax-rebates-canada", "home-insurance-coverage-canada", "closing-costs-buying-house-canada"],
+  "land-transfer-tax-rebates-canada": ["closing-costs-buying-house-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada", "home-insurance-coverage-canada"],
+  "home-insurance-coverage-canada": ["winterize-canadian-home-before-freeze-up", "heloc-vs-refinance-canada", "land-transfer-tax-rebates-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada"],
+  "closing-costs-buying-house-canada": ["land-transfer-tax-rebates-canada", "home-insurance-coverage-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"],
+  "winterize-canadian-home-before-freeze-up": ["home-insurance-coverage-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "closing-costs-buying-house-canada", "land-transfer-tax-rebates-canada"],
 };
 
 export function generateStaticParams() {
@@ -3798,7 +3800,7 @@ export default async function ArticlePage({ params }: Props) {
     .filter((relatedSlug) => relatedSlug !== slug)
     .map((relatedSlug) => ({ slug: relatedSlug, article: articles[relatedSlug] ?? expansionArticles[relatedSlug] }))
     .filter((item): item is { slug: string; article: Article } => Boolean(item.article))
-    .slice(0, 4)
+    .slice(0, 5)
     .map(({ slug: relatedSlug, article: relatedArticle }) => ({ slug: relatedSlug, title: relatedArticle.title }));
   const introductionHeading = introductionHeadings[slug] ?? "Start with the decision";
   const researchNotes = articleResearchNotes[slug];

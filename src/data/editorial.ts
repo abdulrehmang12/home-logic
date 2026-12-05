@@ -171,6 +171,7 @@ const publishedRows: [string, string, string, string, string[]][] = [
   ["heloc-vs-refinance-canada", "HELOC vs. Mortgage Refinance in Canada: Compare Costs, Access and Risk", "mortgages-home-loans", "Compare a revolving home equity line of credit with refinancing a Canadian mortgage, including qualification, penalties, rates, repayment and total interest.", ["HELOC vs Refinance", "HELOC vs mortgage refinance Canada", "home equity line of credit or refinance", "home renovation financing Canada", "borrow against home equity"]],
   ["land-transfer-tax-rebates-canada", "Land Transfer Tax in Canada: Provincial Rates and First-Time Buyer Relief", "property", "Compare provincial and municipal property transfer taxes, registration charges and current first-time homebuyer relief across Canada.", ["land transfer tax Canada", "land transfer tax rebate first time home buyer", "property transfer tax by province", "first time buyer land transfer tax exemption", "welcome tax Quebec", "deed transfer tax Nova Scotia"]],
   ["home-insurance-coverage-canada", "Home Insurance Coverage in Canada: Water, Roofs, Deductibles and Claims", "home-insurance", "Review Canadian home insurance essentials, sewer backup and overland water options, roof-age questions, deductibles and claim records.", ["home insurance coverage Canada", "sewer backup insurance Canada", "overland water coverage Canada", "home insurance roof age", "home insurance deductible Canada", "home insurance claim documentation"]],
+  ["winterize-canadian-home-before-freeze-up", "Winterize a Canadian Home Before Freeze-Up: A Practical Checklist", "property", "Prepare plumbing, heating, alarms, drainage and insurance records before freezing weather reaches your Canadian home.", ["winterize home Canada", "winterizing a Canadian home", "prepare house for winter Canada", "prevent frozen pipes", "winter home maintenance checklist", "winter home insurance checklist"]],
 ];
 
 const publishedReadTimes: Record<string, string> = {
@@ -203,6 +204,7 @@ const publishedReadTimes: Record<string, string> = {
   "heloc-vs-refinance-canada": "10 min read",
   "land-transfer-tax-rebates-canada": "13 min read",
   "home-insurance-coverage-canada": "11 min read",
+  "winterize-canadian-home-before-freeze-up": "12 min read",
 };
 
 const publishedImages: Record<string, EditorialEntry["image"]> = {
@@ -225,8 +227,8 @@ const publishedImages: Record<string, EditorialEntry["image"]> = {
 
 export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, title, categorySlug, summary, keywords]) => {
   const category = categories.find((entry) => entry.slug === categorySlug)!;
-  const publishedAt = ["land-transfer-tax-rebates-canada", "home-insurance-coverage-canada"].includes(slug) ? "2026-12-05" : ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada", "ice-damming-window-ratings-canada", "smart-water-leak-shutoff-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
-  const updatedAt = ["land-transfer-tax-rebates-canada", "home-insurance-coverage-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : "2026-12-03";
+  const publishedAt = ["land-transfer-tax-rebates-canada", "home-insurance-coverage-canada", "winterize-canadian-home-before-freeze-up"].includes(slug) ? "2026-12-05" : ["heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : ["winter-tire-insurance-rules-canada", "basement-finishing-waterproofing-canada", "ice-damming-window-ratings-canada", "smart-water-leak-shutoff-canada"].includes(slug) ? "2026-12-03" : ["buying-a-condo-canada", "property-line-disputes-canada"].includes(slug) ? "2026-12-02" : slug === "property-taxes-canada" ? "2026-12-02" : ["mortgage-renewal-canada", "heloc-canada"].includes(slug) ? "2026-12-01" : slug === "closing-costs-buying-house-canada" ? "2026-11-30" : ["home-maintenance-checklist-canada", "bathroom-renovation-planning-canada", "debt-consolidation-canada"].includes(slug) ? "2026-11-27" : ["first-time-home-buyer-guide-canada", "home-inspection-guide-canada", "tenant-insurance-guide-canada"].includes(slug) ? "2026-11-17" : ["understanding-mortgages-canada", "personal-loans-canada", "home-insurance-canada", "car-insurance-canada"].includes(slug) ? "2026-11-13" : "2026-11-12";
+  const updatedAt = ["land-transfer-tax-rebates-canada", "home-insurance-coverage-canada", "winterize-canadian-home-before-freeze-up", "closing-costs-buying-house-canada", "heat-pump-rebates-canada-2026-2027", "cmhc-eco-plus-eco-improvement-canada", "heloc-vs-refinance-canada"].includes(slug) ? "2026-12-05" : "2026-12-03";
   const brief = buildBrief(title, category, keywords[0], keywords.slice(1));
   if (slug === "heat-pump-rebates-canada-2026-2027") {
     brief.seoTitle = "Heat Pump Rebates in Canada (2026-2027): Programs and Deadlines";
@@ -301,11 +303,12 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     brief.metaDescription = "Plan Canadian home-buying closing costs, from provincial transfer taxes and legal fees to tax adjustments, new-home GST/HST and buyer rebates.";
     brief.questions = ["How much money do I need for closing costs in Canada?", "Are closing costs included in a down payment?", "Which transfer taxes apply in each province?", "Can first-time homebuyer rebates reduce closing costs?", "When must a buyer provide closing funds?"];
     brief.outline = ["Define cash-to-close and budget with a property-specific estimate", "Compare provincial and municipal transfer taxes", "Plan legal, inspection, appraisal and title costs", "Understand tax adjustments and new-home GST/HST", "Check first-time buyer rebates and funding programs", "Prepare for closing day with a buyer checklist"];
-    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/home-inspection-guide-canada", "/search/article/first-time-home-buyer-guide-canada", "/search/article/home-insurance-canada"];
+    brief.internalLinks = ["/search/article/land-transfer-tax-rebates-canada", "/search/article/home-insurance-coverage-canada", "/search/article/heat-pump-rebates-canada-2026-2027", "/search/article/cmhc-eco-plus-eco-improvement-canada", "/search/article/heloc-vs-refinance-canada"];
     brief.sources = [
       "https://www.canada.ca/en/financial-consumer-agency/services/buying-home.html",
       "https://www.cmhc-schl.gc.ca/consumers/home-buying/buying-guides/home-buying",
       "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html",
+      "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-10/first-time-home-buyers-gst-hst-rebate.html",
       "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost",
       "https://www.ontario.ca/document/land-transfer-tax/calculating-land-transfer-tax",
       "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
@@ -331,6 +334,14 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
       "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-housing-rebate.html",
       "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html"
     ];
+  }
+  if (slug === "winterize-canadian-home-before-freeze-up") {
+    brief.seoTitle = "Winterize a Canadian Home Before Freeze-Up: Checklist";
+    brief.metaDescription = "Use a Canadian winterizing checklist for hose bibs, vulnerable pipes, heating, smoke and CO alarms, drainage and seasonal insurance conditions.";
+    brief.questions = ["How do I prepare a Canadian home before freeze-up?", "Should I disconnect garden hoses before winter?", "How can I help prevent frozen pipes?", "What heating and carbon monoxide checks should I make?", "What insurance conditions should I check before leaving home in winter?"];
+    brief.outline = ["Disconnect and drain exterior water lines", "Insulate exposed pipes and reduce drafts safely", "Service heating systems and test alarms", "Clear drainage and prepare rooflines safely", "Review winter insurance conditions and claim records"];
+    brief.internalLinks = ["/search/article/home-insurance-coverage-canada", "/search/article/heat-pump-rebates-canada-2026-2027", "/search/article/cmhc-eco-plus-eco-improvement-canada", "/search/article/heloc-vs-refinance-canada", "/search/article/closing-costs-buying-house-canada"];
+    brief.sources = ["https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/extreme-cold/how-prepare.html", "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html", "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide.html", "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold", "https://www.ibc.ca/news-insights/in-focus/what-to-know-about-seasonal-property-insurance", "https://www.ibc.ca/news-insights/in-focus/stay-protected-understanding-and-helping-prevent-ice-dams", "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim"];
   }
   if (slug === "mortgage-renewal-canada") {
     brief.seoTitle = "Mortgage Renewal in Canada: A Homeowner Guide";

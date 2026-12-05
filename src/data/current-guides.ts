@@ -291,5 +291,76 @@ export const currentGuides: Record<string, Article> = {
       { name: "Financial Services Regulatory Authority of Ontario: navigating property insurance", url: "https://www.fsrao.ca/consumers/property-and-other-insurance/helping-you-navigate-property-insurance" }
     ],
     related: [{ title: "Home Insurance in Canada: Complete Guide", slug: "home-insurance-canada" }, { title: "Tenant Insurance in Canada", slug: "tenant-insurance-guide-canada" }, { title: "Land Transfer Tax in Canada", slug: "land-transfer-tax-rebates-canada" }, { title: "HELOC vs. Mortgage Refinance", slug: "heloc-vs-refinance-canada" }]
+  },
+  "winterize-canadian-home-before-freeze-up": {
+    title: "Winterize a Canadian Home Before Freeze-Up: A Practical Checklist",
+    category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
+    description: "Prepare exterior plumbing, vulnerable pipes, heating, alarms, drainage and insurance records before freezing weather reaches your Canadian home.",
+    published: checked,
+    readTime: "12 min read",
+    introduction: "Freeze-up preparation is a short sequence of checks that can reduce preventable water, heating and safety problems. Climate, building design and insurer requirements vary, so use this as a starting checklist and follow equipment instructions, local fire and building guidance, and your policy wording. Do outdoor work from stable ground where possible; use qualified trades for roof, fuel-burning equipment and electrical work.",
+    sections: [
+      {
+        heading: "Disconnect and drain exterior hoses and fixtures",
+        body: [
+          "Before sustained freezing temperatures, remove garden hoses from outdoor taps, drain them and store them where they will not freeze. If the home has an interior shutoff for an exterior hose bib, close it and open the exterior tap to drain the section between the valve and the wall. Follow the fixture manufacturer's instructions: frost-free hose bibs can still freeze and split if a hose is left attached or the fixture cannot drain properly.",
+          "If you cannot locate the shutoff or are unsure how a seasonal irrigation line, pool, outdoor kitchen or other water-fed fixture should be winterized, ask a plumber or service provider. Do not force a stuck valve. Label shutoffs and confirm which fixtures share a line so an emergency response is quicker."
+        ],
+        sourceLinks: [{ label: "Government of Canada: preparing for extreme cold", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/extreme-cold/how-prepare.html" }],
+        checklist: { heading: "Exterior water checklist", items: ["Disconnect and drain hoses; store them indoors or in a protected location.", "Close the indoor hose-bib shutoff if installed, then drain the exterior line as instructed.", "Follow manufacturer or contractor instructions for irrigation, pools and specialty fixtures.", "Locate and label the main water shutoff; keep access clear."] }
+      },
+      {
+        heading: "Protect vulnerable pipes and reduce drafts",
+        body: [
+          "Check exposed plumbing in unheated basements, crawl spaces, garages, cabinets on exterior walls and other cold areas. Insulate pipes with products suitable for the location and keep insulation dry. Insulation slows heat loss; it does not replace a reliable heat source, air sealing or required access for inspection and service.",
+          "Look for cold drafts at rim joists, utility penetrations, doors and windows, and seal appropriate gaps without blocking combustion-air openings, ventilation paths or drainage. Know how to shut off the water and where a plumber can reach vulnerable piping. If a line freezes, avoid open flames and contact a qualified plumber; a cracked pipe can leak as it thaws."
+        ],
+        internalLinks: [{ label: "Home Insulation Guide", href: "/search/article/home-insulation-guide" }, { label: "Smart Water Leak Shutoff Systems", href: "/search/article/smart-water-leak-shutoff-canada" }],
+        sourceLinks: [{ label: "IBC: preventing frozen and burst pipes", url: "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold" }, { label: "NRCan: keeping heat in your home", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" }]
+      },
+      {
+        heading: "Service heating equipment and test alarms",
+        body: [
+          "Book recommended maintenance for a furnace, boiler, heat pump or other primary heating equipment before peak cold. Follow the manufacturer's maintenance schedule, replace or clean filters as directed, keep supply and return vents clear, and check that thermostats and backup heat work. A qualified technician should inspect fuel-burning equipment, venting and chimneys; never use an outdoor generator, barbecue or camping stove indoors or in an attached garage.",
+          "Test smoke and carbon monoxide alarms, replace batteries or units according to their instructions, and confirm alarms are placed as required by your local code and fire service. Health Canada notes that CO risk rises in colder months because fuel-burning appliances operate more often. If a CO alarm sounds, leave the building and call emergency services from outside."
+        ],
+        sourceLinks: [{ label: "NRCan: homeowner heating-system maintenance and CO detectors", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" }, { label: "Health Canada: carbon monoxide overview", url: "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide.html" }, { label: "Government of Canada: power outage preparation and alarms", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/power-outages/how-prepare.html" }],
+        checklist: { heading: "Heating and alarm checks", items: ["Schedule qualified maintenance for fuel-burning equipment and verify vents are unobstructed.", "Replace or clean filters as the equipment maker directs.", "Test smoke and CO alarms and confirm placement with local requirements.", "Keep heating controls accessible and identify the backup plan for a power outage."] }
+      },
+      {
+        heading: "Clear drainage routes and prepare the roofline safely",
+        body: [
+          "Remove leaves and debris from eavestroughs and downspouts where they can be reached safely from the ground or a stable platform. Confirm downspouts discharge away from the foundation and that surface grading, window wells and storm drains are not obstructed. Check for loose brackets or visible damage from the ground and arrange repairs before snow and ice make access harder.",
+          "Do not climb onto a snowy, icy or wet roof to clear gutters or inspect a roof. Repeated ice dams can be associated with heat loss, ventilation and drainage conditions; an insulation or roofing professional can assess those issues. Avoid chipping ice or using chemicals that may damage roofing or drainage materials."
+        ],
+        internalLinks: [{ label: "Ice Dams and Window Ratings in Canada", href: "/search/article/ice-damming-window-ratings-canada" }, { label: "Home Maintenance Checklist", href: "/search/article/home-maintenance-checklist-canada" }],
+        sourceLinks: [{ label: "IBC: understanding and helping prevent ice dams", url: "https://www.ibc.ca/news-insights/in-focus/stay-protected-understanding-and-helping-prevent-ice-dams" }]
+      },
+      {
+        heading: "Review seasonal insurance conditions and claim readiness",
+        body: [
+          "Before travel or leaving a property vacant, read the policy's heating, inspection, vacancy and plumbing conditions and ask the insurer to explain any uncertainty. Some policies require heat to be maintained, water to be shut off or plumbing to be drained, or someone to inspect the home at stated intervals. Requirements vary by policy and property; do not assume a neighbour check or smart sensor satisfies the wording.",
+          "Save current photos or video of rooms and major belongings, an inventory with receipts or serial numbers where available, heating-service records and the insurer's claims contact. After damage, protect people first, contact the insurer promptly, document the loss when safe and keep emergency-repair and accommodation receipts. Keep damaged items unless unsafe and follow the adjuster's instructions."
+        ],
+        internalLinks: [{ label: "Home Insurance Coverage in Canada", href: "/search/article/home-insurance-coverage-canada" }, { label: "Home Insurance in Canada", href: "/search/article/home-insurance-canada" }],
+        sourceLinks: [{ label: "IBC: seasonal property insurance and winterization", url: "https://www.ibc.ca/news-insights/in-focus/what-to-know-about-seasonal-property-insurance" }, { label: "IBC: extreme cold and frozen pipe claims", url: "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold" }, { label: "IBC: filing a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }]
+      }
+    ],
+    faqs: [
+      { question: "Should I shut off the main water before winter?", answer: "Not automatically. Follow your plumbing setup and insurer's requirements; shutting water off may not suit every system, including some fire-sprinkler or hydronic arrangements. Ask a plumber and insurer for property-specific instructions." },
+      { question: "Are frost-free outdoor taps safe if a hose is attached?", answer: "A hose can prevent proper drainage, so disconnect it before freezing weather and follow the fixture maker's instructions. A frost-free design can still freeze if installed or used incorrectly." },
+      { question: "Does home insurance always cover frozen pipes?", answer: "Coverage depends on policy wording and whether required precautions were followed. IBC says many policies require heat to be maintained or the plumbing drained or checked during an absence; confirm your own policy conditions." },
+      { question: "What should I do if a carbon monoxide alarm sounds?", answer: "Leave the building immediately and call emergency services from outside. Do not re-enter until responders say it is safe." }
+    ],
+    sources: [
+      { name: "Government of Canada: preparing for extreme cold", url: "https://www.canada.ca/en/services/policing/emergencies/preparedness/get-prepared/hazards-emergencies/extreme-cold/how-prepare.html" },
+      { name: "Natural Resources Canada: Keeping the Heat In", url: "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html" },
+      { name: "Health Canada: carbon monoxide overview", url: "https://www.canada.ca/en/health-canada/services/air-quality/pollutants/carbon-monoxide.html" },
+      { name: "Insurance Bureau of Canada: frozen pipes and extreme cold", url: "https://www.ibc.ca/news-insights/in-focus/does-my-insurance-cover-damage-caused-by-extreme-cold" },
+      { name: "IBC: seasonal property insurance", url: "https://www.ibc.ca/news-insights/in-focus/what-to-know-about-seasonal-property-insurance" },
+      { name: "IBC: preventing ice dams", url: "https://www.ibc.ca/news-insights/in-focus/stay-protected-understanding-and-helping-prevent-ice-dams" },
+      { name: "IBC: filing a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }
+    ],
+    related: [{ title: "Home Insurance Coverage in Canada", slug: "home-insurance-coverage-canada" }, { title: "Heat Pump Rebates in Canada", slug: "heat-pump-rebates-canada-2026-2027" }, { title: "CMHC Eco Plus and Eco Improvement", slug: "cmhc-eco-plus-eco-improvement-canada" }, { title: "Home Maintenance Checklist", slug: "home-maintenance-checklist-canada" }]
   }
 };
