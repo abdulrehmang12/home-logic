@@ -40,8 +40,8 @@ export default function ContactPage() {
             </p>
             <p className="border-l-2 border-[#bd9860] pl-4 leading-7 text-[#536170]">
               <strong>Email:</strong>{" "}
-              <a href="mailto:contacthomelogic@gmail.com" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">
-                contacthomelogic@gmail.com
+              <a href="mailto:contact@homelogiccanada.com" className="font-semibold text-[#315c80] underline decoration-[#bd9860] underline-offset-4 hover:text-[#8e6938]">
+                contact@homelogiccanada.com
               </a>
             </p>
             <p className="mt-4 text-sm leading-6 text-[#536170]">We aim to respond to inquiries as soon as possible.</p>

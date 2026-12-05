@@ -56,7 +56,7 @@ No confirmed critical source-level breakage was found in this initial audit. Pro
 
 - Existing publisher ID and Google AdSense bootstrap are present once in the root layout. Preserve both. No ad placements are configured in the source inspected, and no ad is being enabled by this work.
 - The About page describes Home Logic as an independent publication personally managed and operated by an individual publisher; no invented editor, expert team, credential or company registration was found.
-- The Contact page uses `contacthomelogic@gmail.com`; no invented phone number or address was found.
+- The Contact page uses `contact@homelogiccanada.com`; no invented phone number or address was found.
 - Terms and Disclaimer make the educational scope clear. The Privacy Policy is the confirmed trust issue because it describes a pre-advertising state despite the installed script.
 - `public/ads.txt` is absent. Owner action: check AdSense for its exact authorized-seller line; add only that exact line if supplied.
 - Owner action: review AdSense Privacy & Messaging and ad-personalization configuration, geographic traffic, and certified CMP requirements before serving personalized ads in the EEA, UK or Switzerland.

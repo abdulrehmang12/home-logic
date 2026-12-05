@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
+import { ArticleTrustHeader, AuthorBioBox } from "@/components/article-trust";
+import { editorialLead } from "@/lib/authors";
 import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
 import { ArticleResearchNotes } from "@/components/article-research-notes";
@@ -3821,6 +3823,7 @@ export default async function ArticlePage({ params }: Props) {
     image: entry?.image ? new URL(entry.image.src, siteBaseUrl).toString() : undefined,
     url: articleUrl ?? canonicalUrl(`/search/article/${slug}`),
     citations: article.sources.map((source) => source.url),
+    author: { name: editorialLead.name, url: editorialLead.url },
   });
 
   return (
@@ -3834,7 +3837,7 @@ export default async function ArticlePage({ params }: Props) {
           <p className="inline-flex rounded-md bg-[#f4ecdf] px-3 py-2 text-sm font-semibold text-[#765a33]">{categoryLabel}</p>
           <h1 className="mt-5 max-w-4xl text-4xl font-extrabold leading-[1.12] tracking-tight md:text-6xl">{article.title}</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-[#5c6670] md:text-xl">{article.description}</p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#ece9e3] pt-5 text-sm text-[#536170]"><span className="font-semibold text-[#34485b]">Home Logic</span><span>Published {article.published}</span>{entry?.updatedAt && <span>Last updated {new Date(`${entry.updatedAt}T00:00:00.000Z`).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" })}</span>}<span>{article.readTime}</span></div>
+          <ArticleTrustHeader updatedAt={entry?.updatedAt} published={article.published} readTime={article.readTime} />
           {entry?.image && <ArticleImage slug={slug} className="mt-8 rounded-xl" sizes="(max-width: 768px) calc(100vw - 40px), 960px" preload showCredit />}
         </div>
       </section>
@@ -3875,6 +3878,7 @@ export default async function ArticlePage({ params }: Props) {
           )}
           <section id="faqs" className="scroll-mt-8 mt-10 rounded-xl border border-[#e8e3da] bg-white p-6 md:p-8"><h2 className="mt-2 text-2xl font-bold">Frequently asked questions</h2><div className="mt-4 divide-y divide-[#eeeae3]">{article.faqs.map((faq) => <div key={faq.question} className="py-5"><h3 className="font-bold leading-6 text-[#26394c]">{faq.question}</h3><p className="mt-2 text-[15px] leading-7 text-[#5b6670]">{faq.answer}</p></div>)}</div></section>
           {relatedArticles.length > 0 && <section className="mt-10"><p className="text-sm font-semibold text-[#765a33]">Keep exploring</p><h2 className="mt-2 text-2xl font-bold">Related home topics</h2><p className="mt-2 text-sm leading-6 text-[#536170]">Continue with practical guides connected to this topic.</p><div className="mt-5 grid gap-4 sm:grid-cols-2">{relatedArticles.map((item) => <Link key={item.slug} href={`/search/article/${item.slug}`} className="editorial-card motion-reveal group overflow-hidden rounded-xl border border-[#e4dfd6] bg-white transition-colors hover:border-[#bd9860]"><ArticleImage slug={item.slug} className="rounded-none" sizes="(max-width: 640px) 100vw, 50vw" /><span className="block p-5"><span className="text-[11px] font-bold text-[#765a33]">Home Logic Guide</span><span className="mt-2 block text-lg font-bold leading-6 text-[#20374d] group-hover:text-[#8e6938]">{item.title}</span><span className="mt-4 block text-sm font-semibold text-[#315c80]">Read guide</span></span></Link>)}</div></section>}
+          <AuthorBioBox />
           <section className="mt-10 border-t border-[#e5e0d7] py-7"><h2 className="text-lg font-bold">Editorial disclaimer</h2><p className="mt-3 text-sm leading-7 text-[#536170]">Home Logic provides general educational information. This article is not a substitute for individualized financial, insurance, legal, engineering, safety or contractor advice. Products, policies, rules and requirements vary by provider and jurisdiction and may change. Verify important decisions with qualified professionals and relevant authorities. <Link href="/disclaimer" className="font-semibold text-[#315c80] underline underline-offset-4">Read our full disclaimer</Link>.</p></section>
         </article>
       </div>

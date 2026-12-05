@@ -4,6 +4,8 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { canonicalMetadata } from "@/lib/seo";
 
+export const dynamic = "force-static";
+
 export const metadata = {
   title: "Privacy Policy",
   description: "Learn how Home Logic handles website information, cookies and privacy.",
@@ -46,6 +48,18 @@ export default function PrivacyPolicyPage() {
 
           <section>
             <h2 className="mb-3 text-2xl font-bold text-[#172b46]">
+              Canadian privacy principles
+            </h2>
+            <p>
+              We aim to handle personal information in line with applicable Canadian privacy laws, including the Personal Information Protection and Electronic Documents Act (PIPEDA) where it applies, and relevant provincial laws. Our approach reflects principles of accountability, identified purposes, meaningful consent where required, limiting collection and retention, safeguards, openness, individual access and correction, and a way to raise concerns. You can ask about or request access to personal information by contacting us at{" "}
+              <a href="mailto:contact@homelogiccanada.com" className="font-semibold text-[#315c80] underline">contact@homelogiccanada.com</a>.
+              You may also raise a concern with the privacy regulator with jurisdiction, including the{" "}
+              <a href="https://www.priv.gc.ca/en/report-a-concern/guide/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#315c80] underline">Office of the Privacy Commissioner of Canada</a>.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-3 text-2xl font-bold text-[#172b46]">
               2. Information We May Collect
             </h2>
             <p>
@@ -57,7 +71,7 @@ export default function PrivacyPolicyPage() {
             <p className="mt-3">
               The Contact page does not have a message form. Its email link
               opens your email application. If you choose to send a message
-              to contacthomelogic@gmail.com, Home Logic receives the
+              to contact@homelogiccanada.com, Home Logic receives the
               information you include, such as your email address and
               message. Do not send passwords, payment details, policy numbers
               or other sensitive information.
@@ -193,6 +207,11 @@ export default function PrivacyPolicyPage() {
               to certain processing. You can manage or clear cookies through
               your browser, though blocking them may affect website or ad
               features.
+            </p>
+            <p className="mt-3">
+              Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to homelogiccanada.com or other websites. Google&apos;s advertising cookies help recognize a browser, remember ad-related settings and support the selection, measurement and limitation of ads; depending on your settings and location, ads may be personalized using prior browsing activity. Learn more or opt out through{" "}
+              <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#315c80] underline">Google Ads Settings</a> and{" "}
+              <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#315c80] underline">YourAdChoices at aboutads.info</a>.
             </p>
             <p className="mt-3">
               You can review or change Google advertising preferences through{" "}

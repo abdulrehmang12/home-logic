@@ -19,6 +19,7 @@ export function SiteFooter() {
         <Link className="py-2 hover:text-white" href="/contact">Contact</Link>
         <Link className="py-2 hover:text-white" href="/resources">Resources</Link>
         <Link className="py-2 hover:text-white" href="/privacy-policy">Privacy Policy</Link>
+        <Link className="py-2 hover:text-white" href="/cookie-policy">Cookie Policy</Link>
         <Link className="py-2 hover:text-white" href="/terms">Terms</Link>
         <Link className="py-2 hover:text-white" href="/disclaimer">Disclaimer</Link>
       </nav>

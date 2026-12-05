@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /search/article/
+
+User-agent: Mediapartners-Google
+Allow: /search/article/
+
+Sitemap: https://www.homelogiccanada.com/sitemap.xml

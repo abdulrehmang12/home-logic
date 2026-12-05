@@ -5,7 +5,7 @@ import { siteBaseUrl } from "@/lib/seo";
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!siteBaseUrl) return [];
 
-  const staticPaths = ["/", "/about", "/contact", "/resources", "/privacy-policy", "/terms", "/disclaimer"];
+  const staticPaths = ["/", "/about", "/contact", "/resources", "/privacy-policy", "/cookie-policy", "/terms", "/disclaimer"];
   const urls: MetadataRoute.Sitemap = [
     ...staticPaths.map((path) => ({ url: new URL(path, siteBaseUrl).toString() })),
     ...categories.map((category) => ({ url: new URL(`/category/${category.slug}`, siteBaseUrl).toString() })),

@@ -39,8 +39,7 @@ export default function AboutPage() {
             Home Logic is an independent informational publication focused on Canadian homes,
             property, mortgages, insurance, renovations and homeownership. Home Logic is the
             publisher named on its guides and is responsible for the editorial process described
-            below. The site does not currently publish individual author bylines or claim review
-            by a licensed professional. Home Logic is not a financial institution, lender, insurer,
+            below. Articles are attributed to our Canadian Home & Finance Editorial Lead. Research notes and citations are provided so readers can check important claims against primary sources; we do not claim independent professional review. Home Logic is not a financial institution, lender, insurer,
             brokerage or licensed professional service. Its purpose is to make practical
             information easier to understand so readers can research their options, compare
             considerations and make more informed decisions.
@@ -80,6 +79,7 @@ export default function AboutPage() {
         </section>
 
         <section aria-labelledby="editorial-standards" className="border-b border-[#e5e0d7] py-10 md:py-12">
+          <h2 id="editorial-lead" className="sr-only">About the editorial lead</h2>
           <h2 id="editorial-standards" className="text-2xl font-bold md:text-3xl">Editorial Standards</h2>
           <p className="mt-4 max-w-3xl leading-7 text-[#46515c]">
             Home Logic publishes general educational guides. The standards below describe the

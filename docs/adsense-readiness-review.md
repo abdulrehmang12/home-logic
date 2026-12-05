@@ -9,7 +9,7 @@
 - Confirmed the root layout contains one site-wide Google AdSense loader with the existing publisher ID `ca-pub-2409034003486588`. The script was not changed or duplicated. Source code alone cannot establish whether ads are being served, whether Auto ads are enabled in the account, or what regional ad-personalization settings are active.
 - Scanned source and public assets for other AdSense loaders, ad units, AFS/RSOC, analytics, tracking, or artificial traffic/click behavior. No such implementation was added in this phase.
 - Confirmed the existing privacy policy now explains the installed AdSense code and possible use of cookies or similar technologies, while distinguishing script presence from confirmed ad serving. It also says the reviewed source contains no separate analytics product.
-- Confirmed Home Logic is described as an independent informational publication and the Contact page displays `contacthomelogic@gmail.com`. The Terms and Disclaimer distinguish general educational material from individualized financial, insurance, legal and technical advice.
+- Confirmed Home Logic is described as an independent informational publication and the Contact page displays `contact@homelogiccanada.com`. The Terms and Disclaimer distinguish general educational material from individualized financial, insurance, legal and technical advice.
 - Confirmed the new tenant guide is recorded as published in the editorial registry, which feeds the existing category, search, metadata and sitemap systems. Planned topics remain separate from published records.
 - Confirmed the single site-wide loader and existing editorial structure were preserved; no new ad placements or misleading ad-like navigation were added.
 

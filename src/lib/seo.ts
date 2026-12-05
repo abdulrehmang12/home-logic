@@ -76,6 +76,7 @@ export function articleJsonLd(article: {
   dateModified?: string;
   image?: string;
   citations?: string[];
+  author?: { name: string; url: string };
 }) {
   return {
     "@context": "https://schema.org",
@@ -83,7 +84,7 @@ export function articleJsonLd(article: {
     headline: article.headline,
     description: article.description,
     mainEntityOfPage: article.url,
-    author: { "@id": organizationId },
+    author: article.author ? { "@type": "Person", name: article.author.name, url: article.author.url } : { "@id": organizationId },
     publisher: { "@id": organizationId },
     ...(article.datePublished ? { datePublished: article.datePublished } : {}),
     ...(article.dateModified ? { dateModified: article.dateModified } : {}),
