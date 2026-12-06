@@ -2526,9 +2526,9 @@ const legacyExpansionArticles: Record<string, Article> = {
     ]
   },
   "mortgage-renewal-canada": {
-    title: "Mortgage Renewal in Canada: A Complete Guide for Homeowners",
+    title: "Mortgage Renewal in Canada: 120-Day Plan and Checklist",
     category: "MORTGAGES & HOME LOANS",
-    description: "Learn how mortgage renewal works in Canada, when to prepare, how to compare and negotiate offers, and when switching or refinancing may be worth considering.",
+    description: "Prepare for your Canadian mortgage renewal with a 120-day action plan to review your statement, hold a rate, compare lenders and confirm switch costs and rules.",
     published: "December 1, 2026",
     readTime: "13 min read",
     introduction: "A mortgage renewal is a decision point, not just a form to sign. When a mortgage term ends, the rate, payment, flexibility and lender you choose can affect the next several years of homeownership. Preparing before maturity gives you time to understand the offer, test your budget and compare alternatives without turning a time-sensitive contract into a rushed choice.",
