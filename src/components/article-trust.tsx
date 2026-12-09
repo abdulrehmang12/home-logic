@@ -7,7 +7,7 @@ export function ArticleTrustHeader({ updatedAt, published, readTime }: { updated
   return <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#ece9e3] pt-5 text-sm text-[#536170]">
     <Link href={editorialLead.url} className="font-semibold text-[#34485b] underline decoration-[#bd9860] underline-offset-4">{editorialLead.name}</Link>
     <span>Published {published}</span><span>Last Updated {formattedDate}</span><span>{readTime}</span>
-    <Link href="/about" className="rounded-full border border-[#dfd4c2] bg-[#f8f3ea] px-3 py-1 text-xs font-semibold text-[#765a33]">Editorial Standards</Link>
+    <Link href="/editorial-policy" className="rounded-full border border-[#dfd4c2] bg-[#f8f3ea] px-3 py-1 text-xs font-semibold text-[#765a33]">Editorial Policy</Link>
   </div>;
 }
 

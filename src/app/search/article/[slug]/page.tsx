@@ -8,6 +8,7 @@ import { editorialLead } from "@/lib/authors";
 import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
 import { ArticleResearchNotes } from "@/components/article-research-notes";
+import { AdSenseScript } from "@/components/adsense-script";
 import { CashToCloseCalculator } from "@/components/interactive/cash-to-close-calculator";
 import { LoanComparisonCalculator } from "@/components/interactive/loan-comparison-calculator";
 import { MortgageScenarioCalculator } from "@/components/interactive/mortgage-scenario-calculator";
@@ -4257,6 +4258,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description: article ? description : undefined,
+    robots: article ? { index: true, follow: true } : { index: false, follow: false },
     ...canonical,
     ...(article && canonical.openGraph
       ? {
@@ -4318,6 +4320,7 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
       <SiteHeader />
+      <AdSenseScript />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 py-5 text-xs text-[#536170]"><Link href="/" className="hover:text-[#8e6938]">Home</Link><span>/</span>{category ? <Link href={`/category/${category.slug}`} className="hover:text-[#8e6938]">{category.name}</Link> : <Link href="/#categories" className="hover:text-[#8e6938]">Home &amp; Property Guides</Link>}<span>/</span><span className="text-[#172b46]">{article.title}</span></nav>
       </div>

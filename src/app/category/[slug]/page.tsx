@@ -68,7 +68,7 @@ export default async function CategoryPage({ params }: Props) {
         <div className="motion-enter mx-auto max-w-5xl px-5 py-12 md:px-8 md:py-16">
           <p className="text-sm font-semibold text-[#765a33]">Home Logic Topics</p>
           <h1 className="mt-3 text-4xl font-bold tracking-tight md:text-5xl">{category.name}</h1>
-          <p className="mt-5 max-w-3xl text-lg leading-8 text-[#46515c]">{guide.introduction}</p>
+          <div className="mt-5 max-w-3xl space-y-4 text-lg leading-8 text-[#46515c]">{guide.introduction.split("\n\n").map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
         </div>
       </header>
 

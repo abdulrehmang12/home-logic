@@ -48,6 +48,54 @@ export const currentGuides: Record<string, Article> = {
         heading: "Compare the project cost without assuming an unapproved rebate",
         body: "Compare the installed price after only confirmed incentives. Ask contractors to itemize equipment, electrical or duct changes, old-equipment removal, permits, commissioning and taxes. Check sizing, cold-weather performance, backup heat, warranty and local service. Plan for an incentive to be delayed, reduced or unavailable. A qualified HVAC professional can assess whether a proposed system suits the home's heating load and climate.",
         internalLinks: [{ label: "CMHC Eco Plus and Eco Improvement", href: "/search/article/cmhc-eco-plus-eco-improvement-canada" }]
+      },
+      {
+        "heading": "Compare an installed quote before estimating a rebate",
+        "body": [
+          "Heat-pump proposals can describe different scopes, so compare the same work before applying any incentive. Ask whether the price includes the indoor and outdoor equipment, electrical service changes, duct or hydronic changes, removal of old equipment, permits, commissioning, taxes and warranty. Confirm who will size the system, whether backup heat is needed, which cold-weather performance figures apply, and what happens if the existing distribution system needs work. A written quote should name the model and installation conditions, not only a brand or capacity.",
+          "The figures below are invented Canadian-dollar planning examples, not market averages, contractor quotes or rebate estimates. Suppose Quote A is $11,800 for a straightforward installation and Quote B is $15,200 because it includes a $2,000 electrical allowance and $1,400 of additional duct work. The $3,400 difference may reflect real scope rather than a more expensive version of the same job. Compare what is included and request itemized amounts before deciding.",
+          "Only subtract an incentive after the program confirms that the household, product, contractor, installation date and expenses qualify. For example, a $2,000 confirmed incentive would reduce a qualifying $11,800 quote to $9,800 before other financing or project costs; it would not make the full $15,200 quote a $13,200 eligible project automatically. Keep the original invoice and check whether the program limits eligible expenses or requires approval before work begins."
+        ],
+        "table": {
+          "caption": "Illustrative heat-pump quote comparison in CAD (not market pricing)",
+          "headers": [
+            "Quote item",
+            "Quote A",
+            "Quote B"
+          ],
+          "rows": [
+            [
+              "Installed amount before incentives",
+              "$11,800",
+              "$15,200"
+            ],
+            [
+              "Electrical allowance",
+              "Included in base scope",
+              "$2,000 listed separately"
+            ],
+            [
+              "Duct changes",
+              "No additional duct work",
+              "$1,400 listed separately"
+            ],
+            [
+              "What to verify",
+              "Equipment, tax, permits and commissioning",
+              "Same items plus allowance limits and any excluded upgrades"
+            ]
+          ]
+        },
+        "sourceLinks": [
+          {
+            "label": "ECCC: National Heat Pump Rebate details",
+            "url": "https://www.canada.ca/en/environment-climate-change/campaigns/one-million-home-energy-retrofits/supplemental-eligibility-program-details.html"
+          },
+          {
+            "label": "NRCan: financial incentives by location",
+            "url": "https://natural-resources.canada.ca/energy-efficiency/home-energy-efficiency/financial-incentives"
+          }
+        ]
       }
     ],
     faqs: [
@@ -94,6 +142,44 @@ export const currentGuides: Record<string, Article> = {
         body: ["CMHC's application materials say to submit within 24 months of the mortgage closing date and that supporting documents must be no more than five years old as of that closing date. Confirm that the mortgage is CMHC-insured, obtain the loan number from the lender, and assemble the signed application plus the certificate, rating, invoices or reports required for the program path. The exact checklist depends on the route and may change.", "This is a partial premium refund, not guaranteed eligibility or instant rebate funding. CMHC's Eco Plus page currently estimates processing at about 8 to 10 weeks, but processing time can change. Follow the current CMHC application page for submission instructions."],
         sourceLinks: [{ label: "CMHC: partial premium refund application", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-eco-products/cmhc-eco-plus/cmhc-eco-plus-partial-premium-refund-application" }],
         internalLinks: [{ label: "Heat Pump Rebates in Canada", href: "/search/article/heat-pump-rebates-canada-2026-2027" }, { label: "HELOC vs. Mortgage Refinance", href: "/search/article/heloc-vs-refinance-canada" }]
+      },
+      {
+        "heading": "Estimate the refund from the premium, not the renovation bill",
+        "body": [
+          "A simple calculation can help set expectations: multiply the eligible CMHC mortgage loan insurance premium actually paid by 25%, then treat that amount as a possible partial refund only if CMHC confirms the program criteria. The calculation does not use the home price, mortgage balance or renovation invoice. Eligibility depends on the program route, insured financing, property evidence, documents and current application rules.",
+          "For example, if the premium shown in the mortgage documents was $10,000, 25% would be $2,500. If the premium paid was $16,000, 25% would be $4,000. These are arithmetic examples, not promised refunds or a way to predict the premium; the lender and CMHC determine the amount under the applicable program. If an application is incomplete or the home does not meet the criteria, the borrower should not budget around receiving the example amount.",
+          "Before closing or starting improvements, ask the lender which CMHC insurance premium was charged and whether the property and planned work fit a current refund pathway. Keep the certificate or energy rating, work descriptions, itemized paid invoices and proof of payment. Check the current CMHC form for submission timing and accepted evidence, and save a copy of what was sent. Do not treat the refund as a general retrofit grant or assume that provincial incentives can be combined without checking each program."
+        ],
+        "table": {
+          "caption": "Illustrative 25% partial-premium refund arithmetic (eligibility not implied)",
+          "headers": [
+            "CMHC premium paid in example",
+            "25% calculation",
+            "Illustrative amount only"
+          ],
+          "rows": [
+            [
+              "$10,000",
+              "$10,000 x 0.25",
+              "$2,500"
+            ],
+            [
+              "$16,000",
+              "$16,000 x 0.25",
+              "$4,000"
+            ]
+          ]
+        },
+        "sourceLinks": [
+          {
+            "label": "CMHC: Eco Plus eligibility and refund application",
+            "url": "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-eco-products/cmhc-eco-plus"
+          },
+          {
+            "label": "CMHC: partial premium refund application",
+            "url": "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-eco-products/cmhc-eco-plus/cmhc-eco-plus-partial-premium-refund-application"
+          }
+        ]
       }
     ],
     faqs: [
@@ -138,6 +224,68 @@ export const currentGuides: Record<string, Article> = {
         body: "A HELOC may suit staged expenses when flexible access is useful and the borrower has a repayment plan. A refinance may suit a defined lump sum and scheduled mortgage repayment if the costs of changing the existing contract are acceptable. Near mortgage renewal, compare options then and ask about switching, discharge and setup costs. These are comparison points, not personalized advice; a lender or qualified mortgage professional can explain the actual offer.",
         sourceLinks: [{ label: "FCAC: preparing to get a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html" }, { label: "FCAC: renewing or switching a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }],
         internalLinks: [{ label: "Home Equity Line of Credit in Canada", href: "/search/article/heloc-canada" }, { label: "Mortgage Renewal in Canada", href: "/search/article/mortgage-renewal-canada" }, { label: "Debt Consolidation in Canada", href: "/search/article/debt-consolidation-canada" }]
+      },
+      {
+        "heading": "A same-amount comparison can reveal the effect of fees",
+        "body": [
+          "Compare the same amount borrowed over the same time horizon, then show one-time costs separately. The table is an invented $25,000 illustration with monthly payments over five years, no additional borrowing and no tax deduction. It assumes an 8% annual HELOC rate stays unchanged and the borrower chooses a payment that clears the balance in five years; actual HELOC minimum payments may be lower and rates are usually variable. The refinance example assumes a 6% annual rate for that period and $1,500 in hypothetical setup and transaction costs. These are not current rates or quotes.",
+          "Under those assumptions, the HELOC payment is about $506.91 per month and scheduled payments total about $30,414.59. The refinance payment is about $483.32 per month and scheduled payments total about $28,999.20; adding the example $1,500 costs gives about $30,499.20. The simplified totals are close, but a rate change, actual prepayment penalty, legal costs, different term, remaining mortgage balance or repayment behaviour can materially change the result.",
+          "Ask the lender to show the existing mortgage separately from new borrowing and list every penalty, discharge, appraisal, legal and registration charge. For the HELOC, stress-test your own plan at a higher rate and do not compare an interest-only minimum with a fully amortized refinance payment. For either option, calculate the balance still owed at the comparison date and keep a plan to repay principal; a lower required payment does not mean a lower total cost."
+        ],
+        "table": {
+          "caption": "Illustrative $25,000 borrowing comparison over 60 months (not a quote)",
+          "headers": [
+            "Assumption",
+            "HELOC example",
+            "Mortgage refinance example"
+          ],
+          "rows": [
+            [
+              "Rate used for illustration",
+              "8% variable rate assumed unchanged",
+              "6% rate assumed unchanged"
+            ],
+            [
+              "Repayment illustration",
+              "Borrower pays enough to clear in 60 months",
+              "60-month repayment schedule"
+            ],
+            [
+              "Approximate monthly payment",
+              "$506.91",
+              "$483.32"
+            ],
+            [
+              "Scheduled payments",
+              "$30,414.59",
+              "$28,999.20"
+            ],
+            [
+              "Example one-time costs",
+              "Not included",
+              "$1,500"
+            ],
+            [
+              "Simplified total",
+              "$30,414.59",
+              "$30,499.20"
+            ]
+          ]
+        },
+        "sourceLinks": [
+          {
+            "label": "FCAC: HELOC features and costs",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html"
+          },
+          {
+            "label": "FCAC: breaking a mortgage contract",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/break-mortgage-contract.html"
+          },
+          {
+            "label": "FCAC: mortgage prepayment penalties",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html"
+          }
+        ]
       }
     ],
     faqs: [
@@ -284,6 +432,7 @@ export const currentGuides: Record<string, Article> = {
       { question: "What should I document after damage?", answer: "When safe, photograph the damage, make an itemized list, contact the insurer, keep cleanup and emergency-repair receipts, and preserve damaged items unless they are hazardous. Follow the insurer's instructions and proof-of-loss deadline." }
     ],
     sources: [
+      { name: "Financial Consumer Agency of Canada: home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" },
       { name: "Insurance Bureau of Canada: types of home insurance coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" },
       { name: "IBC: water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" },
       { name: "IBC: home insurance rates and roof age", url: "https://www.ibc.ca/insurance-basics/home/how-home-insurance-rates-are-set" },

@@ -21,6 +21,7 @@ export function SiteHeader() {
           <Link href="/#latest" className="py-3 hover:text-[#172b46]">Latest guides</Link>
           <Link href="/resources" className="py-3 hover:text-[#172b46]">Resources</Link>
           <Link href="/about" className="py-3 hover:text-[#172b46]">About</Link>
+          <Link href="/editorial-policy" className="py-3 hover:text-[#172b46]">Editorial Policy</Link>
         </nav>
         <Link href="/search" className="motion-button rounded-md bg-[#172b46] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#294765]">Search guides</Link>
       </div>

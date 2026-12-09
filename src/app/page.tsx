@@ -4,6 +4,7 @@ import { canonicalMetadata, serializeJsonLd, websiteJsonLd } from "@/lib/seo";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ArticleImage } from "@/components/article-image";
+import { AdSenseScript } from "@/components/adsense-script";
 
 export const metadata = {
   title: "Canadian Consumer & Home Guides",
@@ -24,6 +25,7 @@ export default function Home() {
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
       <SiteHeader />
+      <AdSenseScript />
       <section className="bg-[#172b46] text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-center">
           <div>
