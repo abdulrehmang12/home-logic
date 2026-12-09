@@ -611,7 +611,7 @@ const articles: Record<string, Article> = {
   },
 
   "home-insulation-guide": {
-    title: "Home Insulation Guide for Canadian Homes",
+    title: "How to Insulate Your House in Canada: R-Values, Building Codes & Fire Safety",
     category: "ENERGY EFFICIENCY",
     description:
       "Compare insulation materials and R-values, plan attic, wall or foundation upgrades, and consider climate, moisture and ventilation in a Canadian home.",
@@ -620,6 +620,69 @@ const articles: Record<string, Article> = {
     introduction:
       "In a Canadian home, the right insulation upgrade depends on the specific attic, wall or foundation assembly—not a material label alone. Start by identifying the existing construction and any moisture or air-leakage concerns, then consider thermal resistance, air sealing, ventilation, climate and local code requirements together. This guide compares common insulation types and gives a practical sequence for planning work.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: How do I insulate my house in Canada effectively?' ,
+          'A: First address air leaks and attic insulation, which are common priorities. Then assess basement walls, rim joists and drafts in light of your climate zone, moisture conditions and the home assemblies; air sealing, ventilation and moisture control work together.',
+          'Q: What are the regulations and building codes regarding fire protection insulation in residential homes?' ,
+          'A: The National Building Code is a model code adopted or adapted by provinces and territories. It includes energy-efficiency provisions and fire-safety rules for foamed plastics. Depending on the code edition and assembly, protection may use a prescribed finish such as gypsum board or an evaluated alternative. Do not assume a single 15-minute thermal-barrier rule applies to every home; confirm the locally adopted code and assembly with the building authority.',
+          'Q: How do building codes in Canada address fire safety and insulation requirements for new builds?' ,
+          'A: Requirements depend on the locally adopted code edition, climate zone and assembly. Energy provisions set thermal-performance requirements, while fire rules address protection of combustible foam plastics and fireblocking where applicable. Confirm the effective RSI/R-value calculation and tested or prescribed fire-protection detail with the designer and local building department.'
+        ],
+      },
+{
+    "heading": "How Canadian Building Codes Address Fire Safety and Insulation Requirements for New Builds",
+    "body": [
+        "There is no single insulation number for every new Canadian home in 2026. The National Building Code is a model code; provinces and territories adopt or adapt it. The locally adopted edition and climate zone determine legal requirements. Applicable Part 9, Section 9.36 paths use effective thermal resistance of the assembly, not just the R-value printed on one batt.",
+        "Attic R-50 to R-60, wall R-20 to R-24+, and basement R-12 to R-20 are broad planning examples seen in some cold-climate designs, not nationwide 2026 code minimums. Exact effective RSI/R-values depend on climate zone, assembly, thermal bridging and code path. Ask for the adopted-code table and assembly calculation.",
+        "Foamed plastics in walls or ceilings generally require code-prescribed protection from occupied space. A common prescriptive finish is 12.7 mm gypsum board; tested alternatives, including coatings, must be evaluated for the exact foam and assembly and accepted by the local authority. The NBC does not set one blanket 15-minute rule for every foam installation. Fireblocking is required where the adopted code specifies it in concealed cavities; it does not replace foam protection.",
+        "For a new build, confirm the code edition, climate zone, effective RSI calculation, foam product, fire-protection detail, fireblocking and inspection requirements with the designer and building department."
+    ],
+    "table": {
+        "caption": "2026 new-build insulation and fire-protection items to confirm",
+        "headers": [
+            "Design item",
+            "What to verify"
+        ],
+        "rows": [
+            [
+                "Energy code",
+                "Adopted provincial or territorial code edition and applicable Part 9 / Section 9.36 path."
+            ],
+            [
+                "Thermal performance",
+                "Effective RSI/R-value for climate zone and full assembly, including thermal bridging."
+            ],
+            [
+                "Foam plastic",
+                "Exact product and the code provision or evaluated assembly protecting it from interior space."
+            ],
+            [
+                "Fireblocking",
+                "Cavity locations requiring fireblocking and how the work will be inspected."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "NRC: how model building codes are adopted",
+            "url": "https://nrc.canada.ca/en/certifications-evaluations-standards/codes-canada/how-nrc-supports-codes-development-system"
+        },
+        {
+            "label": "National Building Code of Canada 2020, Part 9 and Section 9.36",
+            "url": "https://publications.gc.ca/collections/collection_2022/cnrc-nrc/NR24-28-2020-eng.pdf"
+        },
+        {
+            "label": "NRCan: insulation and climate zones",
+            "url": "https://www.canada.ca/en/environment-climate-change/services/energy-efficiency/home-energy-efficiency/keeping-heat.html"
+        },
+        {
+            "label": "NRC: CCMC product evaluations",
+            "url": "https://nrc.canada.ca/en/certifications-evaluations-standards/canadian-construction-materials-centre/ccmc-publications"
+        }
+    ]
+},
       {
         heading: "House insulation types by location: attic, wall and foundation",
         body: [
@@ -728,6 +791,9 @@ const articles: Record<string, Article> = {
       },
     ],
     faqs: [
+      { question: 'How do I insulate my house in Canada effectively?', answer: 'First address air leaks and attic insulation, which are common priorities. Then assess basement walls, rim joists and drafts in light of your climate zone, moisture conditions and the home assemblies; air sealing, ventilation and moisture control work together.' },
+      { question: 'What are the regulations and building codes regarding fire protection insulation in residential homes?', answer: 'The National Building Code is a model code adopted or adapted by provinces and territories. It includes energy-efficiency provisions and fire-safety rules for foamed plastics. Depending on the code edition and assembly, protection may use a prescribed finish such as gypsum board or an evaluated alternative. Do not assume a single 15-minute thermal-barrier rule applies to every home; confirm the locally adopted code and assembly with the building authority.' },
+      { question: 'How do building codes in Canada address fire safety and insulation requirements for new builds?', answer: 'Requirements depend on the locally adopted code edition, climate zone and assembly. Energy provisions set thermal-performance requirements, while fire rules address protection of combustible foam plastics and fireblocking where applicable. Confirm the effective RSI/R-value calculation and tested or prescribed fire-protection detail with the designer and local building department.' },
       {
         question: "Which insulation material should I choose?",
         answer:
@@ -753,6 +819,7 @@ const articles: Record<string, Article> = {
         answer:
           "The National Building Code is a model code; provinces and territories adopt or adapt it, so the rules in force depend on the property's jurisdiction and project. Foamed-plastic insulation may need an approved thermal barrier between it and occupied space. In some code provisions, 12.7 mm gypsum board is one specified option, but it is not a universal detail for every product, assembly or location; approved alternatives and exceptions may apply. Maintain the clearances required by the adopted code and the equipment or insulation manufacturer's instructions around chimneys, flues and heat-producing fixtures, including recessed lights. Ask the local building authority or a qualified professional to confirm the applicable assembly before covering insulation.",
       },
+      {"question": "How do building codes in Canada address fire safety and insulation requirements for new builds?", "answer": "The adopted provincial or territorial code edition and climate zone govern. Applicable Part 9 energy rules use effective RSI/R-values for the assembly, so there is no single R-value minimum for every Canadian new build. Foamed plastics generally need code-prescribed protection, commonly an allowed finish such as 12.7 mm gypsum board or a compliant tested alternative. Fireblocking is required where applicable. Confirm the assembly with the local building department."}
     ],
     sources: [
       {
@@ -1096,6 +1163,50 @@ const legacyExpansionArticles: Record<string, Article> = {
     title: "Understanding Mortgages in Canada", category: "MORTGAGES & HOME LOANS", description: "Understand Canadian mortgage terms, rates, payments and qualification, and compare the written costs and conditions before choosing a lender.", published: "November 13, 2026", readTime: "9 min read",
     introduction: "Canadian mortgage offers combine several decisions: the contract term, amortization, rate and payment structure, qualification, fees and conditions for changing or ending the agreement. A pre-approval is an early assessment, not a promise to finance a particular property. This guide explains the core terms and what lenders may review so you can compare written offers against your household budget and verify the rules that apply to your transaction.",
     sections: [
+{
+    "heading": "Canadian House Mortgage Quick-Reference Table",
+    "body": "Starting summary for an owner-occupied purchase. Lender, insurer, property and current eligibility rules still matter; verify your application and closing date.",
+    "table": {
+        "caption": "Canadian house mortgage quick reference (2026)",
+        "headers": [
+            "Purchase price / rule",
+            "Minimum down payment and insurance guide",
+            "What to remember"
+        ],
+        "rows": [
+            [
+                "Up to $500,000",
+                "At least 5% down. Below 20% down typically requires mortgage default insurance.",
+                "Insured mortgage and borrower eligibility conditions apply."
+            ],
+            [
+                "Above $500,000 and below $1.5 million",
+                "5% of first $500,000 plus 10% of the portion above $500,000. Below 20% down typically requires insurance.",
+                "The 10% applies only to the portion above $500,000."
+            ],
+            [
+                "$1.5 million or more",
+                "At least 20% down under federal minimum rules.",
+                "Mortgage default insurance is generally unavailable at or above this price."
+            ],
+            [
+                "Bank stress test",
+                "Qualify at the higher of 5.25% or contract rate plus 2 percentage points.",
+                "This qualifying rate is not your actual mortgage rate; confirm current rules."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "FCAC: minimum down payment",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/down-payment.html"
+        },
+        {
+            "label": "FCAC: mortgage stress test",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html"
+        }
+    ]
+},
       { heading: "Mortgage basics: term, amortization and payment", body: ["The term is the period the current mortgage contract is in effect. The amortization period is the projected time to repay the full balance if the scheduled payments and assumptions continue. Many borrowers have several terms during one amortization period, so renewal is a decision point rather than the end of the original repayment plan.", "A longer amortization generally spreads repayment over more time and can lower scheduled payments, while increasing the time interest accrues. Your actual payment also depends on the balance, rate, payment frequency and contract terms. Ask the lender to show how much of a sample payment goes to principal and interest and how the balance changes under the offered schedule.", "Hypothetical payment illustration (not a current market quote): assume a $400,000 mortgage principal, a fixed nominal annual rate of 5.00% compounded semi-annually, a 25-year amortization and monthly payments. Using the Canadian semi-annual compounding convention converted to a monthly rate, the estimated principal-and-interest payment is about $2,326.42 per month. If that same rate and payment continued for all 25 years with no prepayments, total payments would be about $697,925.98, including about $297,925.98 in interest. This excludes property tax, utilities, home insurance, mortgage loan insurance, lender or legal fees and any renewal-rate changes; a lender's calculation and contract may differ. Use the FCAC calculator with your own assumptions before relying on a payment estimate."],
         table: { caption: "Mortgage terms to understand before comparing offers", headers: ["Term", "What it describes", "What to confirm in writing"], rows: [["Contract term", "How long the current mortgage agreement and its terms apply.", "Renewal date, rate, payment rules, portability and early payout costs."], ["Amortization", "The planned repayment horizon under stated payment and rate assumptions.", "Remaining amortization and how payment changes affect the balance and total interest."], ["Rate and payment structure", "Whether the rate is fixed or variable and how the scheduled payment is set.", "How often the rate or payment can change and what happens at any contract threshold."], ["Pre-approval", "An early assessment based on information available at the time.", "Expiry, rate-hold conditions and what remains before final approval and funding."]] },
         sourceLinks: [{ label: "FCAC mortgage calculator", url: "https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MC-CH-eng.aspx" }] },
@@ -1121,18 +1232,30 @@ const legacyExpansionArticles: Record<string, Article> = {
       { question: "How do mortgage repayment schedules and amortization work in Canada?", answer: "Amortization is the projected time to repay the mortgage under stated balance, rate and payment assumptions; the term is how long the current contract applies. Monthly payments are made 12 times a year, while bi-weekly payments are made every two weeks; ask whether the lender's non-accelerated schedule is calculated to match the same annual amount. With accelerated bi-weekly payments, the amount is commonly half the monthly payment every two weeks, which FCAC says is equivalent to one extra monthly payment each year and can reduce interest over time. Your contract may also allow lump-sum or increased regular payments, subject to stated limits; exceeding a prepayment privilege may trigger a charge. Compare the written schedule, how extra amounts are applied and the lender's terms rather than assuming every bi-weekly option is accelerated." },
       { question: "What should I ask about a variable-rate mortgage?", answer: "Ask what reference rate it follows, how often it can change, how your payment and principal repayment respond, and which thresholds or payment changes are described in the contract." },
       { question: "Is mortgage loan insurance the same as creditor mortgage insurance?", answer: "No. Mortgage loan insurance protects the lender against certain default losses, while optional creditor insurance is a separate product that may pay under specified life, illness or disability terms. Confirm the purpose and conditions of each product." },
+      {"question": "How does a house mortgage work in Canada for first-time vs. repeat buyers?", "answer": "The basic mortgage works the same way: a lender advances funds secured against the property and you repay principal and interest under the term and amortization. Minimum down-payment and mortgage-insurance rules do not depend solely on whether you bought before. First-time buyers may qualify for separate programs under their own rules; all borrowers must meet lender qualification."}
     ],
     sources: [{ name: "Financial Consumer Agency of Canada — Choosing a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/choose-mortgage.html" }, { name: "Financial Consumer Agency of Canada — Paying off your mortgage faster and prepayment privileges", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/pay-mortgage-faster.html" }, { name: "Financial Consumer Agency of Canada — Getting preapproved for a mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preapproval-qualify-mortgage.html" }, { name: "Financial Consumer Agency of Canada — Renewing your mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" }, { name: "Canada Mortgage and Housing Corporation — Home buying", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying" }, { name: "Canada Mortgage and Housing Corporation — Home-purchase costs and mortgage loan insurance", url: "https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/what-are-the-general-requirements-to-qualify-for-homeowner-mortgage-loan-insurance" }],
     related: [{ title: "Personal Loans in Canada", slug: "personal-loans-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }, { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" }],
   },
   "home-inspection-guide-canada": {
-    title: "Home Inspection Guide in Canada: What Buyers Need to Know",
+    title: "Steps to Buying a House in Canada for First-Time Buyers: Inspection & Homebuying Guide",
     category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
     description: "Prepare for a Canadian home inspection, choose an inspector, understand what a visual report can and cannot tell you, and plan sensible follow-up steps.",
     published: "November 17, 2026",
     readTime: "17 min read",
     introduction: "A pre-purchase home inspection is one way to learn more about a property's visible condition before you commit to buying it. It can help you identify questions, maintenance needs and areas that may warrant specialist attention. It is not an exhaustive investigation, a code-compliance certificate or a guarantee that hidden defects will be found. Inspection scope, professional requirements and real-estate procedures differ across Canada, so agree on the work in writing and confirm local rules before relying on a report or making an offer.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: What is the first step to buying a home for the first time in Canada?' ,
+          'A: Check your credit and budget, get mortgage pre-approval, save both the down payment and closing cash, and line up a real estate agent and real estate lawyer or notary.',
+          'Q: What are the main steps to buying a house for a first-time buyer in Canada?' ,
+          'A: Start with pre-approval, then house-hunt and make an offer with suitable financing and inspection conditions. Complete the inspection and lender appraisal, satisfy the lender requirements, and work with your lawyer or notary to close.',
+          'Q: Why is a home inspection critical in the Canadian homebuying process?' ,
+          'A: A visual inspection can flag structural, roof, moisture, electrical or heating concerns before an inspection condition expires. Use the findings to seek specialist advice and, where your agreement allows, discuss repairs or a price adjustment. It is not a guarantee against hidden defects.'
+        ],
+      },
       {
         heading: "Quick Canadian home inspection checklist",
         body: "Use this room-by-room and systems checklist to organize observations during a general visual inspection. It is a prompt for the agreed scope, not a required national standard or a substitute for specialist tests. The inspector may not be able to access every area or operate every system.",
@@ -1344,6 +1467,9 @@ const legacyExpansionArticles: Record<string, Article> = {
       }
     ],
     faqs: [
+      { question: 'What is the first step to buying a home for the first time in Canada?', answer: 'Check your credit and budget, get mortgage pre-approval, save both the down payment and closing cash, and line up a real estate agent and real estate lawyer or notary.' },
+      { question: 'What are the main steps to buying a house for a first-time buyer in Canada?', answer: 'Start with pre-approval, then house-hunt and make an offer with suitable financing and inspection conditions. Complete the inspection and lender appraisal, satisfy the lender requirements, and work with your lawyer or notary to close.' },
+      { question: 'Why is a home inspection critical in the Canadian homebuying process?', answer: 'A visual inspection can flag structural, roof, moisture, electrical or heating concerns before an inspection condition expires. Use the findings to seek specialist advice and, where your agreement allows, discuss repairs or a price adjustment. It is not a guarantee against hidden defects.' },
       { question: "Is a home inspection required to buy a home in Canada?", answer: "There is no single Canada-wide requirement that every buyer obtain a general inspection. Purchase conditions, lender or insurer requests, property type and local transaction rules may matter. Decide what due diligence you need and get advice before signing or waiving a condition." },
       { question: "Does a home inspection guarantee that there are no hidden defects?", answer: "No. It is generally a visual, non-invasive assessment of accessible areas within the agreed scope. Concealed, inaccessible or specialized conditions may not be identified, and a report cannot guarantee future performance." },
       { question: "Are home inspectors licensed everywhere in Canada?", answer: "No. Licensing and professional requirements vary by province and territory. Check the authority responsible for the property location and verify a current licence where one is required." },
@@ -1373,9 +1499,64 @@ const legacyExpansionArticles: Record<string, Article> = {
     ]
   },
   "personal-loans-canada": {
-    title: "Personal Loans in Canada: A Complete Guide", category: "PERSONAL LOANS & FINANCING", description: "Compare personal-loan eligibility, terms, fees and total repayment in Canada, and understand what to verify before accepting an offer.", published: "November 13, 2026", readTime: "9 min read",
+    title: "Personal Loans in Canada: How to Get Approved, Compare Rates & Typical Fees", category: "PERSONAL LOANS & FINANCING", description: "Compare personal-loan eligibility, terms, fees and total repayment in Canada, and understand what to verify before accepting an offer.", published: "November 13, 2026", readTime: "9 min read",
     introduction: "A personal loan's product name does not tell you whether you qualify, what you will pay or what happens if you miss a payment. Canadian lenders set criteria that depend on the product and borrower; compare the amount advanced, rate, fees, schedule, total repayment and any security in the written agreement. This guide explains what lenders may assess, how to compare terms and where protections can differ between federally regulated banks and other lenders. It is general education, not a recommendation to borrow.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: How do you get a personal loan in Canada step by step?' ,
+          'A: Check your credit and debt load, compare lender APRs and repayment terms, and ask whether pre-qualification uses a soft credit check. Apply through a verified lender with requested identity and income documents, review the agreement, fees and total repayment, then confirm when approved funds will be released.',
+          'Q: What are the typical fees for a personal loan in Canada?' ,
+          'A: Depending on the lender and agreement, costs may include origination or administration fees, late or NSF payment fees, and charges for optional creditor insurance. APR reflects interest and certain fees; compare it with the stated interest rate and total repayment. Check prepayment terms and whether federal criminal-interest rules apply to the agreement, including any statutory exceptions.',
+          'Q: What is the easiest way to get a personal loan in Canada, including with bad credit?' ,
+          'A: Start with your bank or credit union and compare verified online or alternative lenders; approval is never guaranteed. A co-applicant or secured loan may affect eligibility, but security puts the pledged asset at risk. If consolidating debt, compare the full APR, fees and repayment total rather than focusing only on approval or a lower monthly payment.'
+        ],
+      },
+{
+    "heading": "How to Get a Personal Loan in Canada (Step-by-Step)",
+    "body": [
+        "1. Check your credit reports and score. A score around 660+ is only a rough planning marker for prime bank offers, not a lender rule or approval guarantee. Lenders also assess income, debts, employment and requested loan details.",
+        "2. Use pre-qualification if available, and ask whether it uses a soft inquiry. A full application may trigger a hard inquiry; pre-qualification is not final approval or a guaranteed rate.",
+        "3. Compare debt payments with verified income and your budget. Lenders may assess debt-to-income or debt-service measures, but there is no universal cutoff for every personal loan.",
+        "4. Compare APR, fees, schedule, total repayment, term, early-payment rules and security. Check the lender and read the agreement before signing.",
+        "5. Ask when funds are released after final approval. Verification, signing, bank cutoffs and lender processes mean funding may be same day or several business days; confirm timing directly.",
+        "Payment examples assume a fixed 12% annual rate, monthly payments and no fees. They illustrate the term trade-off, not a quote."
+    ],
+    "table": {
+        "caption": "Short-term vs. long-term personal loans in Canada: illustrative comparison",
+        "headers": [
+            "Term category",
+            "Common term",
+            "Illustrative APR range",
+            "Payment on $10,000 at 12% APR"
+        ],
+        "rows": [
+            [
+                "Short-term personal loan",
+                "12–36 months",
+                "6.99%–29.99% advertised examples; actual offers vary.",
+                "36 months: about $332/month; about $11,957 total repayment."
+            ],
+            [
+                "Long-term personal loan",
+                "36–60 months",
+                "6.99%–29.99% advertised examples; actual offers vary.",
+                "60 months: about $222/month; about $13,346 total repayment."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "FCAC: personal loans",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html"
+        },
+        {
+            "label": "FCAC: credit reports and scores",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score.html"
+        }
+    ]
+},
       { heading: "Choose the product type you are actually comparing", body: ["FCAC notes that lenders may also call a personal loan a long-term financing plan, instalment loan or consumer loan. These labels do not tell you every contract term: check whether the offer is a fixed-amount instalment loan, a revolving line of credit or another product, then review its repayment rules. A line of credit is reusable up to an approved limit; interest is generally charged on the amount borrowed, and the rate is commonly variable. Credit cards, retail financing, overdraft protection and payday loans have different pricing and legal rules.", "Secured credit is backed by an asset, such as a vehicle or home; unsecured credit is not secured by a specific asset. Security can affect the lender's remedies and the borrower's risk if payments stop. It does not guarantee a lower cost, and pledging a home or vehicle can put that property at risk."], sourceLinks: [{ label: "FCAC: personal loans and common product names", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" }], checklist: { heading: "Quick check before comparing or applying", items: ["Identify whether the offer is an instalment loan, revolving line of credit or another product.", "Confirm the amount actually advanced, payment schedule, term and total repayment.", "Check whether an asset secures the debt and what the agreement says if payments stop.", "Verify the lender and ask which eligibility documents and written disclosures apply."] }, internalLinks: [{ label: "Home Equity Line of Credit in Canada", href: "/search/article/heloc-canada" }] },
       {
         heading: "Compare borrowing options in Canada",
@@ -1447,6 +1628,9 @@ const legacyExpansionArticles: Record<string, Article> = {
         { heading: "What to compare before accepting a loan", body: "Use this checklist with the written disclosure and agreement. A lower monthly payment can still mean a higher total borrowing cost when repayment takes longer.", checklist: { heading: "Loan offer comparison checklist", items: ["Confirm the lender's legal name and the regulator or complaint route that applies.", "Annual percentage rate (APR) or disclosed borrowing cost, including what the quoted measure covers.", "Whether the interest rate and payment are fixed or variable, and how a variable rate can change.", "The loan term and payment frequency.", "Origination, administration and all other required fees.", "Early repayment conditions and any applicable penalties or fees.", "The total amount repayable over the scheduled term.", "What the agreement says happens after a missed or late payment.", "Whether a home, vehicle or other asset secures the debt, and the consequence if payments stop.", "Whether creditor insurance is optional, what it costs and what exclusions apply.", "Whether the payment fits my budget alongside essential expenses and a reasonable contingency.", "At least one realistic alternative and the time needed to repay it."] } },
     ],
     faqs: [
+      { question: 'How do you get a personal loan in Canada step by step?', answer: 'Check your credit and debt load, compare lender APRs and repayment terms, and ask whether pre-qualification uses a soft credit check. Apply through a verified lender with requested identity and income documents, review the agreement, fees and total repayment, then confirm when approved funds will be released.' },
+      { question: 'What are the typical fees for a personal loan in Canada?', answer: 'Depending on the lender and agreement, costs may include origination or administration fees, late or NSF payment fees, and charges for optional creditor insurance. APR reflects interest and certain fees; compare it with the stated interest rate and total repayment. Check prepayment terms and whether federal criminal-interest rules apply to the agreement, including any statutory exceptions.' },
+      { question: 'What is the easiest way to get a personal loan in Canada, including with bad credit?', answer: 'Start with your bank or credit union and compare verified online or alternative lenders; approval is never guaranteed. A co-applicant or secured loan may affect eligibility, but security puts the pledged asset at risk. If consolidating debt, compare the full APR, fees and repayment total rather than focusing only on approval or a lower monthly payment.' },
       { question: "What should I compare when shopping for a personal loan?", answer: "Compare the amount advanced, rate and rate-change terms, fees, total repayment, payment schedule, security, optional add-ons, early-repayment rules and default terms." },
       { question: "What do I need to qualify for a personal loan in Canada?", answer: "Requirements vary by lender and product. A provider may assess income, employment, credit history, existing debts, requested amount and any collateral, but there is no universal threshold that guarantees approval. Ask the lender what it will review and compare the written payment with your budget." },
       { question: "What fees should I check before taking out a personal loan in Canada?", answer: "Read the agreement and any cost-of-borrowing disclosure for applicable application, origination or administration charges, late or returned-payment fees, optional creditor-insurance costs, and any charge for paying early. Ask whether the loan is open or closed and what partial or full prepayment terms apply: some loans allow early repayment without a penalty, while others may charge under their terms. Fees and disclosure requirements depend on the lender, product and applicable law." },
@@ -1456,6 +1640,7 @@ const legacyExpansionArticles: Record<string, Article> = {
       { question: "Are personal-loan rules the same across Canada?", answer: "No. Federal rules apply to federally regulated institutions, while other lenders and products may be governed by provincial or territorial laws. Check the regulator for the specific lender and agreement." },
       { question: "Can a lender guarantee approval before checking my details?", answer: "A claim of guaranteed approval should prompt careful verification. Do not provide sensitive information or pay a fee until you have independently confirmed the lender and reviewed the written terms." },
       { question: "Does a lender have to offer credit insurance?", answer: "Creditor insurance is a separate product and is optional for a personal loan under FCAC guidance. Review its coverage, exclusions and cost independently before deciding." },
+      {"question": "How do you qualify for a long-term personal loan in Canada?", "answer": "There is no universal credit-score or debt-to-income cutoff. Lenders may assess credit history, income, debts, employment, requested amount and term. A score around 660+ is only a rough planning marker for prime bank offers, not a guarantee. Compare APR, fees and total repayment, and ask if pre-qualification uses a soft inquiry."}
     ],
     sources: [
       { name: "Financial Consumer Agency of Canada — Personal loans", url: "https://www.canada.ca/en/financial-consumer-agency/services/loans/personal-loans.html" },
@@ -1472,9 +1657,72 @@ const legacyExpansionArticles: Record<string, Article> = {
     related: [{ title: "Understanding Mortgages in Canada", slug: "understanding-mortgages-canada" }, { title: "Home Equity Line of Credit in Canada", slug: "heloc-canada" }, { title: "Home Insurance in Canada", slug: "home-insurance-canada" }],
   },
   "home-insurance-canada": {
-    title: "Home Insurance in Canada: Home and Contents Coverage", category: "HOME INSURANCE", description: "Understand Canadian home and contents insurance, dwelling limits, liability, deductibles, exclusions and water endorsements before reviewing a policy.", published: "November 13, 2026", readTime: "10 min read",
+    title: "What Does Homeowners Insurance Cover in Canada? Coverage Guide & FAQs", category: "HOME INSURANCE", description: "Understand Canadian home and contents insurance, dwelling limits, liability, deductibles, exclusions and water endorsements before reviewing a policy.", published: "November 13, 2026", readTime: "10 min read",
     introduction: "Canadian home insurance is a contract, not one standard package. The policy wording and declarations identify the insured people and property, covered causes of loss, limits, deductibles, exclusions and endorsements. Homeowners, condo owners and tenants may need different protection for the building, improvements, belongings and liability. Use this guide to review the documents and ask the insurer or licensed representative about the exact risks and terms for your property; a general guide cannot determine whether a specific claim will be paid.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: What does standard homeowners insurance cover in Canada?' ,
+          'A: Depending on the policy, it may cover the dwelling, detached structures, personal belongings, personal liability and additional living expenses if an insured loss makes the home unlivable. Coverage limits, deductibles and exclusions apply; read the policy wording.',
+          'Q: What is typically excluded or requires extra coverage on Canadian home insurance?' ,
+          'A: Wear and tear and maintenance issues are commonly excluded. Sewer backup, overland flood, earthquake and high-value belongings may be excluded, limited or available only through an endorsement, depending on the insurer and policy. Ask about the specific risk and limit in writing.'
+        ],
+      },
+{
+    "heading": "What Does Homeowners Insurance Cover in Canada?",
+    "body": "Coverage labels and limits vary. These common sections are a guide to policy wording; condo and tenant policies cover different interests from a house policy.",
+    "table": {
+        "caption": "What home insurance may cover in Canada: common policy sections",
+        "headers": [
+            "Coverage area",
+            "What it may insure",
+            "Limits and exclusions to check"
+        ],
+        "rows": [
+            [
+                "Dwelling (sometimes Coverage A)",
+                "The insured house and attached structures against covered causes.",
+                "Rebuilding limit, exclusions, replacement-cost conditions and renovations."
+            ],
+            [
+                "Detached structures (sometimes Coverage B)",
+                "Detached garage, shed or fence, subject to policy definitions.",
+                "Separate or shared limits and use exclusions."
+            ],
+            [
+                "Personal property / contents (sometimes Coverage C)",
+                "Belongings after a covered loss.",
+                "Special-item limits, replacement cost vs. actual cash value and property away from home."
+            ],
+            [
+                "Additional living expenses (sometimes Coverage D)",
+                "Some extra costs if a covered loss makes the home unfit during repairs.",
+                "Covered cause, time and dollar limits."
+            ],
+            [
+                "Personal liability",
+                "Certain legal liability for injury to others or accidental property damage.",
+                "Limit, business or rental use and other exclusions."
+            ],
+            [
+                "Optional water endorsements",
+                "Depending on policy: sewer-backup, overland-water or other specified coverage.",
+                "These risks differ; check coverage, deductible and sub-limit for each."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "FCAC: home insurance coverage, exclusions and deductibles",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html"
+        },
+        {
+            "label": "FCAC: unexpected events and water risks",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/insurance/unexpected-events-disasters.html"
+        }
+    ]
+},
         { heading: "Home and contents insurance in Canada: start with the policy type", body: ["Home insurance is not one standard package. Owner-occupied houses, condominium units, rented homes, tenant contents and seasonal properties can involve different forms of coverage. A condo corporation's insurance and an individual unit owner's policy serve different purposes; tenants generally insure belongings and liability rather than the building itself. Landlords and people who rent out a home should tell the insurer about the use of the property because an unreported change can affect coverage.", "On the declarations page, confirm the insured address, named insureds, occupancy, policy period and limits. Then check whether detached structures, improvements, storage areas or belongings temporarily away from home are included and subject to separate limits. The insurer's current policy wording and endorsements take priority over any general summary."], sourceLinks: [{ label: "FCAC home, condominium and tenant insurance overview", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }],
           table: { caption: "Home and contents policy review: first checks", headers: ["Situation or coverage", "Questions to check in the policy"], rows: [["Homeowner", "Is the dwelling, contents, outbuildings and liability shown with limits that reflect the property?"], ["Personal contents", "What belongings are insured, what special-item or off-premises limits apply, and is settlement replacement cost or actual cash value?"], ["Condo or strata unit owner", "What does the corporation insure, and what unit improvements, contents, liability or assessments require your own policy?"], ["Tenant", "Are belongings, personal liability and additional living expenses included, and what limits or exclusions apply?"], ["Landlord or short-term rental host", "Has the insurer been told about rental use, occupancy changes and any business activity?"]] },
           checklist: { heading: "Quick policy-review sequence", items: ["Confirm the insured address, people, occupancy and policy period.", "Separate dwelling or unit improvements from personal contents and detached structures.", "Record each relevant limit, deductible, exclusion and endorsement.", "Ask the insurer about water risks, temporary living costs and any changed property use.", "Keep the declarations, wording and written answers together for review."] },
@@ -1495,6 +1743,8 @@ const legacyExpansionArticles: Record<string, Article> = {
           table: { caption: "Questions Maya could ask during her fictional policy review", headers: ["What changed or appears in the policy", "What to check", "Question for the insurer"], rows: [["Finished basement renovation", "Whether the dwelling estimate and policy information reflect the changed space and materials", "Does my current dwelling limit account for this work, and what records would help you review it?"], ["Sewer-backup endorsement", "Its limit, deductible, exclusions and any conditions", "What events does this endorsement cover, and how are overland water, groundwater and seepage treated separately?"], ["New belongings", "Contents limit, special-item sub-limits and settlement basis", "Are these items within the general limit, or do any need to be listed or insured separately?"], ["Temporary relocation and liability", "Additional-living-expense and personal-liability limits and conditions", "What limits and covered circumstances apply, and where are they stated in my policy?"]] } },
     ],
     faqs: [
+      { question: 'What does standard homeowners insurance cover in Canada?', answer: 'Depending on the policy, it may cover the dwelling, detached structures, personal belongings, personal liability and additional living expenses if an insured loss makes the home unlivable. Coverage limits, deductibles and exclusions apply; read the policy wording.' },
+      { question: 'What is typically excluded or requires extra coverage on Canadian home insurance?', answer: 'Wear and tear and maintenance issues are commonly excluded. Sewer backup, overland flood, earthquake and high-value belongings may be excluded, limited or available only through an endorsement, depending on the insurer and policy. Ask about the specific risk and limit in writing.' },
       { question: "What does dwelling coverage mean in home insurance?", answer: "Dwelling coverage generally protects the insured residence structure against covered losses, subject to the policy's definitions, exclusions and limit. Its rebuilding estimate is not necessarily the home's market value, and belongings and detached structures may have separate coverage." },
       { question: "How do I check whether my contents are adequately insured?", answer: "Review the contents limit, settlement basis, special-item sub-limits and exclusions in the wording. A room-by-room inventory with descriptions, photos and receipts for higher-value items can help you discuss the limits with your insurer; only the insurer can confirm how the policy applies." },
       { question: "Does every home policy cover flooding?", answer: "No. Water coverage depends on the policy and endorsements. Ask separately about sewer backup, overland water, surface runoff and any special deductible or limit." },
@@ -1504,6 +1754,8 @@ const legacyExpansionArticles: Record<string, Article> = {
       { question: "Is home insurance mandatory in Canada, and how do dwelling coverage and deductibles work?", answer: "Home insurance is not generally required by law for every homeowner, but mortgage lenders commonly make coverage and proof of insurance a condition of lending. Condo or strata governing documents may also require unit-owner coverage; check the declaration, bylaws and local rules. Dwelling coverage is intended to insure the residence structure for covered losses, usually using a rebuilding estimate rather than market value; contents are a separate coverage category. “Accidental damage” is not a promise that every mishap is covered: check the policy form, exclusions and any endorsement for the specific cause. A deductible is the amount you bear on an eligible claim before the insurer calculates payment, subject to the policy limit, settlement method and exclusions; separate deductibles may apply to particular losses." },
       { question: "Does a condo corporation's policy cover everything in my unit?", answer: "No. The corporation's policy and a unit owner's policy cover different interests. Check the corporation's insurance summary and ask a licensed representative about unit improvements, contents, liability and loss assessments." },
       { question: "Will making a claim raise my premium?", answer: "Pricing and renewal decisions depend on the insurer, jurisdiction, policy and circumstances. Ask your insurer how claims history may affect your contract." },
+      {"question": "What does homeowners insurance cover vs. exclude in Canada?", "answer": "A policy may cover the dwelling, detached structures, contents, additional living expenses and personal liability for specified insured events. Exclusions and endorsements vary. Flood, sewer backup, gradual damage, maintenance problems and business use may be excluded or limited; check the wording and ask about the exact risk."},
+      {"question": "How does a home insurance deductible affect my premium?", "answer": "The deductible is the amount you pay on a covered claim before the insurer pays the eligible balance. A higher deductible may lower the premium, but the effect is insurer-specific. Choose an amount you can afford and check for separate water or wind deductibles."}
     ],
     sources: [{ name: "Financial Consumer Agency of Canada — Home insurance", url: "https://www.canada.ca/en/financial-consumer-agency/services/insurance/home.html" }, { name: "Insurance Bureau of Canada — Water damage and flood protection", url: "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water" }, { name: "Insurance Bureau of Canada — Types of home coverage", url: "https://www.ibc.ca/insurance-basics/home/types-of-home-insurance-coverage" }, { name: "Insurance Bureau of Canada — How to buy home insurance (legal and lender requirements)", url: "https://www.ibc.ca/insurance-basics/home/how-to-buy-home-insurance" }, { name: "Condominium Authority of Ontario — Condo insurance (Ontario-specific)", url: "https://www.condoauthorityontario.ca/before-you-buy-or-rent-a-condo/fees-and-finances/insurance/" }, { name: "Insurance Bureau of Canada — How to file a home insurance claim", url: "https://www.ibc.ca/insurance-basics/home/how-to-file-a-home-insurance-claim" }],
     related: [{ title: "Window and Roof Replacement in Canada", slug: "window-roof-replacement" }, { title: "Smart Water Leak Shutoff Systems in Canada", slug: "smart-water-leak-shutoff-canada" }, { title: "First-Time Home Buyer Guide in Canada", slug: "first-time-home-buyer-guide-canada" }],
@@ -2199,6 +2451,67 @@ const legacyExpansionArticles: Record<string, Article> = {
     readTime: "6 min read",
     introduction: "Debt consolidation combines multiple debts into one account or payment. It can make payments easier to manage, and a lower-cost product may reduce interest, but the change does not erase what you owe. A longer repayment period, fees, a higher rate or new borrowing can increase the total cost. This educational guide explains common Canadian options and comparison questions; it cannot determine whether a product is right for your finances.",
     sections: [
+{
+    "heading": "Best Debt Consolidation Options in Canada (2026 Comparison)",
+    "body": "The best option depends on your debts, budget, eligibility and whether home-secured borrowing is suitable. There is no single Canadian APR or credit-score cutoff; compare current written terms. A consumer proposal is a formal insolvency process, not an APR loan.",
+    "table": {
+        "caption": "Best debt consolidation options in Canada (2026 comparison)",
+        "headers": [
+            "Option",
+            "Rate or cost basis",
+            "Credit / eligibility",
+            "Potential advantage",
+            "Trade-off to check"
+        ],
+        "rows": [
+            [
+                "Debt consolidation loan",
+                "Lender-quoted APR and fees vary by borrower and provider.",
+                "Lender assesses income, credit history, debts and amount; no universal score cutoff.",
+                "One scheduled payment and defined payoff term.",
+                "Fees or a longer term can raise total cost."
+            ],
+            [
+                "HELOC",
+                "Usually variable interest on amount drawn, plus setup and legal costs.",
+                "Requires home equity, income and lender approval.",
+                "Flexible staged draws for planned costs.",
+                "Home is collateral; rates can change and interest-only payments leave principal unpaid."
+            ],
+            [
+                "0% balance transfer card",
+                "Promotional rate and transfer fee in offer; post-promotion rate may apply.",
+                "Card approval and sufficient credit limit required.",
+                "Can reduce interest temporarily if paid before promotion ends.",
+                "Fees or unpaid balance after promotion may be costly."
+            ],
+            [
+                "Debt management plan",
+                "Agency fees and creditor-approved payments; not an APR loan.",
+                "Counsellor reviews budget; creditors may accept or decline.",
+                "May coordinate payments on eligible unsecured debts.",
+                "Not all debts or creditors may be included; check fees and credit impact."
+            ],
+            [
+                "Consumer proposal",
+                "Payments and administrator fees follow proposal terms; not an APR loan.",
+                "A Licensed Insolvency Trustee assesses whether appropriate.",
+                "Formal insolvency alternative for eligible debtors.",
+                "Legal process with credit consequences; obtain trustee advice."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "FCAC: debt consolidation options",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/debt/debt-consolidation.html"
+        },
+        {
+            "label": "OSB: compare debt solutions",
+            "url": "https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/compare-debt-solutions"
+        }
+    ]
+},
       {
         heading: "List the debts and define what needs to change",
         body: [
@@ -2526,13 +2839,38 @@ const legacyExpansionArticles: Record<string, Article> = {
     ]
   },
   "mortgage-renewal-canada": {
-    title: "Mortgage Renewal in Canada: 120-Day Plan and Checklist",
+    title: "Mortgage Renewal in Canada: What to Do Before Your Maturity Date",
     category: "MORTGAGES & HOME LOANS",
     description: "Prepare for your Canadian mortgage renewal with a 120-day action plan to review your statement, hold a rate, compare lenders and confirm switch costs and rules.",
     published: "December 1, 2026",
     readTime: "13 min read",
     introduction: "A mortgage renewal is a decision point, not just a form to sign. When a mortgage term ends, the rate, payment, flexibility and lender you choose can affect the next several years of homeownership. Preparing before maturity gives you time to understand the offer, test your budget and compare alternatives without turning a time-sensitive contract into a rushed choice.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: What does maturity date mean on a mortgage?' ,
+          'A: It is the final day of the current mortgage term, when the rate and term under that contract end. It is not the end of the full amortization: the remaining balance is usually renewed, switched to another lender or paid off.',
+          'Q: How early can you renew your mortgage in Canada?' ,
+          'A: Many lenders let borrowers discuss renewal or hold a rate roughly 120 to 180 days before maturity, but the window and conditions vary by lender and contract. Check directly with your lender and compare offers before the deadline.',
+          'Q: My mortgage is up for renewal - what should I do?' ,
+          'A: Review your balance, remaining amortization, payment comfort and plans early. Compare written offers from your lender and other lenders or a broker, negotiate the rate and terms, and check any fees or qualification steps before signing. Do not assume an automatic renewal is your best offer.'
+        ],
+      },
+{
+    "heading": "What Does Maturity Date Mean on a Mortgage in Canada?",
+    "body": [
+        "The maturity date is the final date of your current mortgage term; it is not the end of the amortization. A mortgage can have a five-year term and a 25-year amortization. At maturity, a balance usually remains to renew, switch lenders or pay off.",
+        "At maturity, the balance is due under the current contract. Renewing or switching as the term expires normally avoids a prepayment charge for ending the old term early; paying out before maturity may trigger one. Confirm notice, discharge and renewal steps in your agreement.",
+        "Start comparing several months ahead. Some lenders offer rate holds around 120 days before maturity, but timing varies. A switch may involve qualification, legal, appraisal or registration requirements."
+    ],
+    "sourceLinks": [
+        {
+            "label": "FCAC: renewing your mortgage",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html"
+        }
+    ]
+},
       {
         heading: "What Is Mortgage Renewal in Canada?",
         body: [
@@ -2675,12 +3013,16 @@ const legacyExpansionArticles: Record<string, Article> = {
       }
     ],
     faqs: [
+      { question: 'What does maturity date mean on a mortgage?', answer: 'It is the final day of the current mortgage term, when the rate and term under that contract end. It is not the end of the full amortization: the remaining balance is usually renewed, switched to another lender or paid off.' },
+      { question: 'How early can you renew your mortgage in Canada?', answer: 'Many lenders let borrowers discuss renewal or hold a rate roughly 120 to 180 days before maturity, but the window and conditions vary by lender and contract. Check directly with your lender and compare offers before the deadline.' },
+      { question: 'My mortgage is up for renewal - what should I do?', answer: 'Review your balance, remaining amortization, payment comfort and plans early. Compare written offers from your lender and other lenders or a broker, negotiate the rate and terms, and check any fees or qualification steps before signing. Do not assume an automatic renewal is your best offer.' },
       { question: "How early should I renew my mortgage in Canada?", answer: "FCAC suggests shopping around a few months before the end of the term. That is a planning recommendation, not a universal legal deadline. A federally regulated lender must provide a renewal statement at least 21 days before the existing term ends, but starting earlier gives you more time to compare options." },
       { question: "Can I negotiate my mortgage renewal rate?", answer: "You can ask your current lender whether it can improve the renewal offer and compare written offers from other lenders or a mortgage broker. A discounted or negotiated rate may be available, but it is not guaranteed. Compare the whole contract, including term, prepayment privileges, portability and fees." },
       { question: "Can I switch lenders when my mortgage is up for renewal?", answer: "Often, yes. A new lender must approve the application and may use different criteria from the current lender. Ask about appraisal, legal, discharge, registration, transfer or administration costs, and allow enough time to complete the new lender's process before maturity." },
       { question: "Do I need to pass the mortgage stress test when switching lenders?", answer: "It depends on the transaction and lender. OSFI no longer requires a prescribed minimum qualifying rate for an uninsured straight switch at renewal between federally regulated lenders when the loan amount and amortization do not increase. Lenders still apply their own underwriting, and a refinance or other change may require a different qualification assessment." },
       { question: "What happens if I do not renew my mortgage on time?", answer: "Contact the lender before maturity. At the end of the term, you need to pay the remaining balance or renew under an agreement. Some lenders may describe automatic renewal in the renewal statement, but do not assume this applies to your mortgage or that the terms are suitable. A federally regulated lender must give notice if it does not intend to renew." },
       { question: "Is mortgage renewal the same as refinancing?", answer: "No. A renewal usually starts a new term for the remaining balance at maturity. Refinancing changes the financing arrangement, such as increasing the loan, changing the amortization or consolidating debt. Refinancing can involve different qualification requirements, costs and long-term borrowing consequences." },
+      {"question": "What does maturity date mean on a mortgage in Canada?", "answer": "It is the last date of your current mortgage term, not the end of the amortization. The remaining balance is due to renew, switch lenders or be paid off. Renewing or switching as the term expires normally avoids a prepayment charge for ending the old term early; paying out before maturity may trigger one."}
     ],
     sources: [
       { name: "Financial Consumer Agency of Canada — Renewing your mortgage", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html" },
@@ -2700,13 +3042,78 @@ const legacyExpansionArticles: Record<string, Article> = {
     ]
   },
   "heloc-canada": {
-    title: "Home Equity Line of Credit in Canada: A Complete Guide for Homeowners",
+    title: "Home Equity Line of Credit (HELOC) in Canada: Limits, Qualification & How It Works",
     category: "MORTGAGES & HOME LOANS",
     description: "Understand how a home equity line of credit works in Canada, including eligibility, borrowing limits, interest costs, repayment choices and risks before borrowing against home equity.",
     published: "December 1, 2026",
     readTime: "13 min read",
     introduction: "A home equity line of credit, often called a HELOC, can make a portion of a home's equity available as revolving credit. That flexibility can help with a planned expense or a temporary cash-flow need, but it also places the home behind the debt as security. Before applying, Canadian homeowners should understand how the limit is set, how variable interest changes the cost, and why unused HELOC room is not the same as savings or guaranteed emergency funding.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: What is a HELOC and how does it work in Canada?' ,
+          'A: A home equity line of credit is revolving borrowing secured by your home. You can draw, repay and borrow again up to the approved limit, and generally pay interest on the amount used. The lender sets the terms; rates are often variable and minimum payments may not reduce principal quickly.',
+          'Q: What are typical home equity line of credit limits in Canada?' ,
+          'A: A lender estimates available equity from the home value and subtracts mortgage and other secured balances. For federally regulated lenders, the revolving HELOC portion is generally capped at 65% of the property value; combined mortgage and HELOC borrowing is generally limited to 80% LTV, with borrowing above the revolving cap structured as amortizing credit. Lenders may approve less.',
+          'Q: How do you qualify and apply for a home equity line of credit in Canada?' ,
+          'A: You need sufficient home equity and must meet the lender income, credit and debt-service review; federally regulated banks apply a mortgage stress test. The lender may require a property appraisal, mortgage and income documents, and legal registration. Ask for the complete limit, rate, fees and repayment terms before accepting.'
+        ],
+      },
+{
+    "heading": "How to Get a HELOC in Canada (2026 Eligibility & Steps)",
+    "body": [
+        "1. Check equity and product type. FCAC says a HELOC combined with a mortgage generally requires at least 20% equity; a standalone HELOC generally requires more than 35%. These are minimums, not approval guarantees. OSFI expects the revolving portion at federally regulated lenders to stay at or below 65% LTV; extra credit in a combined plan must be amortizing, and total uninsured mortgage borrowing is generally subject to an 80% LTV ceiling.",
+        "2. Ask the lender to calculate usable equity using its property valuation and every debt registered against the home. An appraisal, proof of ownership, mortgage details, title work and legal registration may be required.",
+        "3. Provide income, employment, debt and credit information. A bank requires a stress test and assesses affordability under its current qualifying method; ask how it treats the authorized limit.",
+        "4. Compare a HELOC with a refinance or term loan. HELOC rates are commonly variable, and interest starts on amounts drawn. Compare fees and create a principal-repayment plan before accepting a limit."
+    ],
+    "table": {
+        "caption": "HELOC vs. traditional mortgage in Canada",
+        "headers": [
+            "Feature",
+            "HELOC",
+            "Traditional mortgage / refinance"
+        ],
+        "rows": [
+            [
+                "Rate type",
+                "Usually variable; lender prime plus a margin is common.",
+                "Fixed or variable rate for a defined term, depending on offer."
+            ],
+            [
+                "Payment",
+                "May allow interest-only minimums, which do not reduce principal.",
+                "Scheduled principal-and-interest payments under an amortization schedule."
+            ],
+            [
+                "Flexibility",
+                "Revolving access up to approved limit; repay and reborrow.",
+                "Usually a set amount; more borrowing may require refinancing."
+            ],
+            [
+                "LTV framework",
+                "Revolving HELOC portion generally capped at 65% LTV.",
+                "Uninsured borrowing generally capped at 80% LTV."
+            ],
+            [
+                "Use to evaluate",
+                "Staged expenses with disciplined draw and repayment plan.",
+                "Known amount with scheduled repayment."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "FCAC: HELOC qualification, equity and costs",
+            "url": "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html"
+        },
+        {
+            "label": "OSFI: Guideline B-20",
+            "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/residential-mortgage-underwriting-practices-procedures-guideline-b-20"
+        }
+    ]
+},
       {
         heading: "What Is a Home Equity Line of Credit?",
         body: [
@@ -2861,12 +3268,17 @@ const legacyExpansionArticles: Record<string, Article> = {
       }
     ],
     faqs: [
+      { question: 'What is a HELOC and how does it work in Canada?', answer: 'A home equity line of credit is revolving borrowing secured by your home. You can draw, repay and borrow again up to the approved limit, and generally pay interest on the amount used. The lender sets the terms; rates are often variable and minimum payments may not reduce principal quickly.' },
+      { question: 'What are typical home equity line of credit limits in Canada?', answer: 'A lender estimates available equity from the home value and subtracts mortgage and other secured balances. For federally regulated lenders, the revolving HELOC portion is generally capped at 65% of the property value; combined mortgage and HELOC borrowing is generally limited to 80% LTV, with borrowing above the revolving cap structured as amortizing credit. Lenders may approve less.' },
+      { question: 'How do you qualify and apply for a home equity line of credit in Canada?', answer: 'You need sufficient home equity and must meet the lender income, credit and debt-service review; federally regulated banks apply a mortgage stress test. The lender may require a property appraisal, mortgage and income documents, and legal registration. Ask for the complete limit, rate, fees and repayment terms before accepting.' },
       { question: "How much equity do I need to qualify for a HELOC in Canada?", answer: "FCAC says a standalone HELOC generally requires more than 35% equity, while a HELOC combined with a mortgage generally requires at least 20% equity. Lenders also assess income, debts, credit, the property value and their own approval rules, so meeting an equity threshold does not guarantee approval." },
       { question: "Can I get a HELOC with an existing mortgage?", answer: "Often, yes. A HELOC can be combined with a mortgage from the same lender or arranged as a standalone product, subject to equity, qualification and the lender's requirements. Existing mortgage and other secured debt reduce the room that may be available." },
       { question: "What is the maximum HELOC limit in Canada?", answer: "The revolving HELOC component may be up to 65% of the home's value under FCAC guidance. Total borrowing secured against the home may usually reach up to 80% of its value, but the amount above the revolving component must follow applicable mortgage structure and lender requirements. A lender may approve less." },
       { question: "Do I pay interest on the entire HELOC limit?", answer: "No. Interest is generally charged on the amount borrowed, not on the unused credit limit. Because most HELOC rates are variable, the interest cost on an outstanding balance can change when the lender's prime rate changes." },
       { question: "Can a lender reduce or cancel my HELOC?", answer: "The credit agreement sets the conditions under which a lender can change available credit, close the account or require repayment. Read those terms before relying on unused HELOC room as emergency funding. Selling or refinancing a home may also require the HELOC to be repaid or discharged." },
       { question: "Is HELOC interest tax deductible in Canada?", answer: "Not automatically. CRA considers the actual use and purpose of borrowed money and other requirements. Interest used to earn income from a business or property may qualify, while personal use does not automatically qualify. Keep clear records and obtain qualified tax advice for your situation." },
+      {"question": "How do I get a HELOC in Canada?", "answer": "Check whether you meet the equity threshold (generally 20% for a HELOC combined with a mortgage or more than 35% for a standalone HELOC), then compare lenders. Expect income, credit, debt and property checks; banks require a stress test, and an appraisal and legal registration may be needed. The revolving HELOC portion is generally limited to 65% LTV, subject to lender approval."},
+      {"question": "HELOC vs. mortgage: which is better for renovations or debt?", "answer": "A HELOC offers revolving access and commonly a variable rate, which may fit staged costs if you have a repayment plan. A mortgage or refinance advances a set amount with scheduled principal-and-interest payments. Compare total interest and fees. Consolidating unsecured debt into a HELOC secures it against your home and does not reduce the amount owed."}
     ],
     sources: [
       { name: "Financial Consumer Agency of Canada — Home equity lines of credit", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
@@ -2947,21 +3359,26 @@ const legacyExpansionArticles: Record<string, Article> = {
         ],
       },
       {
-        heading: "A Practical Property-Tax Calculation Example",
+        heading: "How to Compute Property Tax in Canada",
         body: [
-          "Suppose a home has a hypothetical taxable assessment of $650,000 and the combined applicable rate is 0.90%. The estimated annual tax before credits or other adjustments is $650,000 x 0.009 = $5,850. If that annual amount were spread evenly for budgeting, it would be $487.50 per month. That monthly figure is only a budgeting average, not a promise that the municipality accepts monthly payments.",
-          "The same example can be expressed as 9 mills: $650,000 divided by 1,000, then multiplied by $9, equals $5,850. These figures are deliberately hypothetical, not a current rate or estimate for any Canadian city. For a real estimate, use the assessed or taxable amount on the property's notice and the current combined rates for its location and tax class."
+          "Annual Property Tax = Assessed Property Value × Total Municipal & Education Tax Rate. For a $650,000 assessed home, if the combined rate is 0.90%, the estimate is $650,000 × 0.009 = $5,850 per year (about $487.50 per month for budgeting). This is an illustration; use the taxable assessment and current rates for the property's municipality and class. A city assessment may differ from market value.",
+          "For context, the following examples use published 2026 residential rates. City bills can include education, regional or other components, and actual amounts may vary by property class, local charges, credits and assessment."
         ],
         table: {
-          caption: "Hypothetical annual property-tax calculation",
-          headers: ["Calculation", "Amount"],
+          caption: "2026 property-tax examples for a $650,000 assessed home",
+          headers: ["Location / calculation", "2026 rate basis", "Estimated annual tax"],
           rows: [
-            ["Taxable assessment", "$650,000"],
-            ["Combined hypothetical rate", "0.90% (9 mills)"],
-            ["Estimated tax before credits", "$650,000 x 0.009 = $5,850"],
-            ["Even monthly budget equivalent", "$5,850 / 12 = $487.50"],
+            ["Toronto, Ontario", "0.767311% total residential rate", "$4,987.52"],
+            ["Calgary, Alberta", "0.0066499 rate", "$4,322.44"],
+            ["Vancouver, British Columbia", "$3.36394 per $1,000", "$2,186.56"],
+            ["Formula example", "$650,000 × 0.90%", "$5,850.00"],
           ],
         },
+        sourceLinks: [
+          { label: "Toronto: 2026 property tax rates", url: "https://www.toronto.ca/services-payments/property-taxes-utilities/property-tax/property-tax-rates-and-fees/" },
+          { label: "Calgary: property tax bill rate calculation", url: "https://www.calgary.ca/property-owners/taxes/bill-rate-calculation.html" },
+          { label: "Vancouver: residential property tax rates", url: "https://vancouver.ca/home-property-development/residential.aspx" },
+        ],
       },
       {
         heading: "Why Property Taxes Differ Across Canada",
@@ -3323,13 +3740,22 @@ const legacyExpansionArticles: Record<string, Article> = {
     ]
   },
   "property-line-disputes-canada": {
-    title: "Property Line Disputes in Canada: Boundary Issues, Fences and Neighbour Disagreements",
+    title: "Property Boundary & Neighbour Disputes in Canada: Surveys, Rules & Next Steps",
     category: "CANADIAN PROPERTY & HOMEOWNERSHIP",
     description: "Learn what to do when a Canadian property boundary is disputed, how surveys and fence rules differ, and when to contact a municipal authority or lawyer.",
     published: "December 2, 2026",
     readTime: "13 min read",
     introduction: "A fence that seems misplaced, a new shed close to the lot line or a disagreement about an old marker can quickly become stressful. The first step is to separate the physical feature from the legal question: a fence, online map or neighbour’s recollection does not necessarily establish the boundary. Property descriptions, survey evidence, provincial law and local bylaws can all matter. The right process depends on where the property is, so treat the examples below as jurisdiction-specific guidance rather than one Canadian rule.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: When should you order a land survey for a property dispute in Canada?' ,
+          'A: Consider a current survey or an opinion from a surveyor when a fence, shed, driveway, hedge or tree may cross the boundary, or when the legal line is unclear. A land-title plan or old fence may not establish the exact boundary; ask a licensed land surveyor what evidence is appropriate.',
+          'Q: How should homeowners approach a boundary or neighbour dispute in Canada?' ,
+          'A: Gather deeds, title records, plans and any survey, then check municipal bylaws and setback rules. Keep communication calm and factual; consider a neutral mediator. If the issue remains unresolved or involves an encroachment, consult a real estate lawyer about local options.'
+        ],
+      },
       {
         heading: "What a Property Line Dispute Can Involve",
         body: [
@@ -3454,6 +3880,8 @@ const legacyExpansionArticles: Record<string, Article> = {
       }
     ],
     faqs: [
+      { question: 'When should you order a land survey for a property dispute in Canada?', answer: 'Consider a current survey or an opinion from a surveyor when a fence, shed, driveway, hedge or tree may cross the boundary, or when the legal line is unclear. A land-title plan or old fence may not establish the exact boundary; ask a licensed land surveyor what evidence is appropriate.' },
+      { question: 'How should homeowners approach a boundary or neighbour dispute in Canada?', answer: 'Gather deeds, title records, plans and any survey, then check municipal bylaws and setback rules. Keep communication calm and factual; consider a neutral mediator. If the issue remains unresolved or involves an encroachment, consult a real estate lawyer about local options.' },
       { question: "How can I find the exact property line in Canada?", answer: "Start with the legal description, registered plans and any survey or real property report. If they do not answer the question, contact a land surveyor authorized in your province and explain the feature or decision you need to assess. An online map or fence alone is not a substitute for professional boundary work." },
       { question: "Does an existing fence prove where the boundary is?", answer: "No. A fence may be a useful clue, but it does not by itself establish the legal boundary or ownership. Fence statutes may address maintenance or cost-sharing without deciding title; the rules depend on the province and municipality." },
       { question: "Can my municipality decide a property boundary dispute?", answer: "A municipality can enforce local rules such as fence permits, height limits or setbacks, and some provinces have statutory fence processes. Those roles are not necessarily authority to determine title. Ontario, for example, says fence-viewers under its Line Fences Act do not decide boundary location." },
@@ -3621,13 +4049,65 @@ const legacyExpansionArticles: Record<string, Article> = {
     ]
   },
   "smart-water-leak-shutoff-canada": {
-    title: "Smart Water Leak Shutoff Systems in Canada",
+    title: "Water Leak Shut-Off Valves & Automatic Systems in Canada",
     category: "SMART HOMES & SECURITY",
     description: "Compare whole-home water shutoff systems with point-of-use leak sensors, check plumbing and backup needs, and verify winter and insurance requirements.",
     published: "December 3, 2026",
     readTime: "9 min read",
-    introduction: "A leak puck, a temperature sensor and an automatic main shutoff do different jobs. A sensor may warn only after water reaches one spot; a whole-home system may monitor flow and close a valve, but it can still miss some leaks or lose alerts during a power or network outage. Use this guide to match the device to the failure you want to limit, check installation and winter-readiness details, and confirm any insurance requirements before buying.",
+    introduction: "An automatic water shut-off valve in Canada differs from a point leak sensor: one can close the main supply when a flow monitor or paired sensor detects a problem, while a sensor-only device alerts at one location. Systems can miss leaks or lose alerts during outages. Compare device limits, installation costs and insurer eligibility before buying.",
     sections: [
+      {
+        heading: "Questions and Answers",
+        body: [
+          'Q: How does an automatic water leak shut-off valve work?' ,
+          'A: A compatible system monitors flow, pressure or connected leak sensors and can close the main water-supply valve when it detects a defined abnormal-flow or leak event. Detection depends on the device, setup and conditions; no system catches every leak.',
+          'Q: Why do Canadian homeowners install a water leak shut-off valve?' ,
+          'A: A main-line shutoff can limit water loss from some burst pipes or leaks when nobody is home. It may help meet water-protection requirements set by an insurer or qualify for a discount, but eligibility and savings vary; confirm the exact device and installation requirements with the insurer.'
+        ],
+      },
+{
+    "heading": "Automatic Water Shut-Off Valve in Canada: Costs and Insurance Eligibility",
+    "body": "An automatic water shut-off valve in Canada can close the main supply after a compatible system detects abnormal flow or a paired sensor detects water. A flow-based main-line system and point-of-leak sensors do different jobs. Installed project cost can be roughly $600–$1,500 as a planning range, but device, plumbing changes, access and labour affect the quote. There is no standard 5%–15% insurance discount: some insurers may offer a credit for eligible systems, while others may not.",
+    "table": {
+        "caption": "Automatic shut-off valve cost and insurer eligibility checks",
+        "headers": [
+            "System / cost item",
+            "What to compare or confirm"
+        ],
+        "rows": [
+            [
+                "Flow-based main-line shutoff",
+                "Ask whether insurer recognizes exact model, professional installation, active notifications and maintenance."
+            ],
+            [
+                "Point-of-leak sensors",
+                "Ask whether sensors alone qualify; insurers may distinguish these from systems that close the main supply."
+            ],
+            [
+                "Installed cost estimate",
+                "Request a written quote. $600–$1,500 may exclude electrical work, difficult access, plumbing repairs, tax or subscription fees."
+            ],
+            [
+                "Insurance savings",
+                "Confirm approved models, documentation, discount and renewal timing in writing; do not rely on an unconfirmed credit."
+            ]
+        ]
+    },
+    "sourceLinks": [
+        {
+            "label": "Chubb Canada: flow-based shutoff and possible discount",
+            "url": "https://www.chubb.com/ca-en/individuals-families/broker-marketing/water-coverage.html"
+        },
+        {
+            "label": "Promutuel: leak detection system discount",
+            "url": "https://www.promutuelassurance.ca/en/home-insurance/leak-detection-system"
+        },
+        {
+            "label": "IBC: water damage and insurance coverage",
+            "url": "https://www.ibc.ca/stay-protected/protect-your-property/flood-and-water"
+        }
+    ]
+},
       {
         heading: "Understand where water damage can start",
         body: [
@@ -3724,6 +4204,8 @@ const legacyExpansionArticles: Record<string, Article> = {
       }
     ],
     faqs: [
+      { question: 'How does an automatic water leak shut-off valve work?', answer: 'A compatible system monitors flow, pressure or connected leak sensors and can close the main water-supply valve when it detects a defined abnormal-flow or leak event. Detection depends on the device, setup and conditions; no system catches every leak.' },
+      { question: 'Why do Canadian homeowners install a water leak shut-off valve?', answer: 'A main-line shutoff can limit water loss from some burst pipes or leaks when nobody is home. It may help meet water-protection requirements set by an insurer or qualify for a discount, but eligibility and savings vary; confirm the exact device and installation requirements with the insurer.' },
       { question: "What is the difference between a leak sensor and an automatic shutoff valve?", answer: "A leak sensor detects water at the spot where it is placed and sends an alert. A shutoff valve physically closes the water supply; it needs manual action or a compatible system to trigger it. Some systems combine flow monitoring, alerts and a motorized valve." },
       { question: "Can a whole-home shutoff system detect every leak?", answer: "No. Flow systems can miss some small, intermittent or isolated leaks, and point sensors only detect water that reaches their contacts. Check the exact model's sensing limits, placement guidance, connectivity needs and backup behaviour." },
       { question: "Will my insurer discount an automatic water shutoff device?", answer: "Possibly, but there is no universal discount. IBC advises homeowners to ask about protective-device discounts; confirm eligibility for the exact model and installation with your insurer before purchasing." },
