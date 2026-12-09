@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Mortgage Renewal in Canada: A Complete Guide for Homeowners</title>
+  <desc id="desc">Canadian home purchase and mortgage planning editorial illustration for mortgage renewal in canada: a complete guide for homeowners.</desc>
+  <rect width="1200" height="675" rx="28" fill="#e7edf3"/>
+  <path d="M0 0h1200v18H0z" fill="#172b46"/>
+  <circle cx="1005" cy="338" r="242" fill="#fff" opacity=".68"/>
+  <circle cx="1005" cy="338" r="205" fill="#e7edf3" stroke="#d8d7d1" stroke-width="2"/>
+  <text x="78" y="110" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="3" fill="#315c80">HOME LOGIC  /  CANADA</text>
+  <rect x="78" y="137" width="90" height="7" rx="3.5" fill="#bd9860"/>
+  <text x="78" y="268" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" fill="#172b46">Mortgage Renewal in Canada: A</text>
+  <text x="78" y="322" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" fill="#172b46">Complete Guide for Homeowners</text>
+  <text x="78" y="562" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#536170">Practical guides for Canadian homeowners</text>
+  <path d="M757 356 1002 170l245 186v191H757z" fill="#fff" stroke="#172b46" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m727 362 275-218 275 218" fill="none" stroke="#315c80" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M960 547V410q0-20 20-20h47q20 0 20 20v137" fill="#e9e3d8" stroke="#172b46" stroke-width="9"/>
+  <rect x="800" y="394" width="88" height="80" rx="7" fill="#dceaf0" stroke="#315c80" stroke-width="8"/>
+  <path d="M844 394v80m-44-40h88" stroke="#315c80" stroke-width="6"/>
+  <rect x="1110" y="394" width="88" height="80" rx="7" fill="#dceaf0" stroke="#315c80" stroke-width="8"/>
+  <path d="M1154 394v80m-44-40h88" stroke="#315c80" stroke-width="6"/>
+  <circle cx="1080" cy="190" r="62" fill="#bd9860" stroke="#fff" stroke-width="9"/>
+  <text x="1080" y="198" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="1" fill="#172b46">$</text>
+  <path d="M724 553h543" stroke="#bd9860" stroke-width="10" stroke-linecap="round"/>
+  <path d="M752 578h488" stroke="#315c80" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+  <path d="M116 628h42m-21-21v42" stroke="#bd9860" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>

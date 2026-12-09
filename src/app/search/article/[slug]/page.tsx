@@ -4272,7 +4272,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         }
       : {}),
     ...(imageUrl && image
-      ? { twitter: { card: "summary_large_image" as const, title, description, images: [imageUrl] } }
+      ? {
+          twitter: {
+            card: "summary_large_image" as const,
+            title,
+            description,
+            images: [{ url: imageUrl, width: 1200, height: 675, alt: image.alt }],
+          },
+        }
       : {}),
   };
 }
