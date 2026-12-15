@@ -250,7 +250,7 @@ const searchMetaOverrides: Record<string, { seoTitle: string; metaDescription: s
   "tenant-insurance-guide-canada": { seoTitle: "Tenant Insurance Canada: Contents, Liability & Costs", metaDescription: "See what renters insurance can cover, including belongings, liability and additional living expenses, and compare limits, deductibles and exclusions." },
   "personal-loans-canada": { seoTitle: 'Personal Loan Rates Canada Compare: How to Get a Loan & Typical Fees (2026)', metaDescription: 'Compare personal loan rates in Canada, learn how to get a loan step by step, check typical origination/admin fees, and see options for bad credit consolidation.' },
   "debt-consolidation-canada": { seoTitle: "Best Debt Consolidation Options in Canada (2026): Loans, HELOCs & Rates", metaDescription: "Compare debt consolidation options in Canada—bank loans, HELOCs, 0% balance transfers, debt management plans and consumer proposals—by cost and credit impact." },
-  "heloc-canada": { seoTitle: 'What Is a HELOC in Canada? Limits, How to Qualify & Apply (2026)', metaDescription: 'What is a HELOC and how does it work in Canada? Check home equity line of credit limits (up to 65% revolving / 80% combined LTV), how to qualify, and how to apply.' },
+  "heloc-canada": { seoTitle: 'What Is a HELOC in Canada? How It Works, Limits & Tax Rules (2026)', metaDescription: 'Learn what a HELOC is, how a home equity line of credit works in Canada (65% LTV limit), how to get approved, and when HELOC interest is CRA tax-deductible.' },
   "understanding-mortgages-canada": { seoTitle: "How Mortgages Work in Canada: Rates, Terms & Stress Test Rules (2026)", metaDescription: "Understand Canadian mortgages in plain English: fixed vs. variable rates, amortization (25 vs. 30 years), minimum down payments, and OSFI stress test rules." },
   "home-insulation-guide": { seoTitle: 'How to Insulate a House in Canada: R-Values & Fire Code Rules (2026)', metaDescription: 'How do I insulate my house in Canada? Learn National Building Code R-values, fire-protection thermal barriers for new builds, and clear answers to top questions.' },
   "home-heating-guide": { seoTitle: "Home Heating in Canada: Furnaces & Heat Pumps", metaDescription: "Compare Canadian heating systems, fuel and operating costs, maintenance, ventilation and upgrade questions for your climate and home." },
@@ -408,11 +408,11 @@ export const publishedEntries: EditorialEntry[] = publishedRows.map(([slug, titl
     ];
   }
   if (slug === "heloc-canada") {
-    brief.seoTitle = "HELOC in Canada: Eligibility, Costs and Risks";
-    brief.metaDescription = "Learn how a HELOC works in Canada, including eligibility, the 65% and 80% borrowing limits, interest costs, repayment choices, tax rules and risks.";
-    brief.questions = ["How does a HELOC work in Canada?", "How much equity do I need for a HELOC?", "What is the 65% HELOC limit?", "Do I pay interest on unused HELOC room?", "Is HELOC interest tax deductible?"];
+    brief.seoTitle = "What Is a HELOC in Canada? How It Works, Limits & Tax Rules (2026)";
+    brief.metaDescription = "Learn what a HELOC is, how a home equity line of credit works in Canada (65% LTV limit), how to get approved, and when HELOC interest is CRA tax-deductible.";
+    brief.questions = ["What is a HELOC and how does it work in Canada?", "How do I get a HELOC in Canada?", "What are the home equity line of credit limits in Canada?", "Is HELOC interest tax deductible in Canada?", "How much equity do I need for a HELOC?", "Do I pay interest on unused HELOC room?"];
     brief.outline = ["Understand revolving borrowing secured by home equity", "Check eligibility, equity and stress-test requirements", "Separate the 65% revolving limit from 80% total secured borrowing", "Compare variable interest, payments, fees and risks", "Assess alternatives such as a home equity loan, second mortgage or refinance", "Use tax records and a borrower checklist before applying"];
-    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/mortgage-renewal-canada", "/search/article/personal-loans-canada", "/search/article/debt-consolidation-canada", "/search/article/closing-costs-buying-house-canada"];
+    brief.internalLinks = ["/search/article/understanding-mortgages-canada", "/search/article/heloc-vs-refinance-canada", "/search/article/mortgage-renewal-canada", "/search/article/debt-consolidation-canada", "/category/mortgages-home-loans"];
     brief.sources = [
       "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html",
       "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html",

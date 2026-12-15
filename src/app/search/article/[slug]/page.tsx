@@ -3048,7 +3048,7 @@ const legacyExpansionArticles: Record<string, Article> = {
     description: "Understand how a home equity line of credit works in Canada, including eligibility, borrowing limits, interest costs, repayment choices and risks before borrowing against home equity.",
     published: "December 1, 2026",
     readTime: "13 min read",
-    introduction: "A home equity line of credit, often called a HELOC, can make a portion of a home's equity available as revolving credit. That flexibility can help with a planned expense or a temporary cash-flow need, but it also places the home behind the debt as security. Before applying, Canadian homeowners should understand how the limit is set, how variable interest changes the cost, and why unused HELOC room is not the same as savings or guaranteed emergency funding.",
+    introduction: "A HELOC (home equity line of credit) is revolving credit secured by your home: you can draw, repay and borrow again up to an approved limit, generally paying interest only on what you use. In Canada, a $600,000 home with a $300,000 mortgage has $90,000 of potential room at the 65% revolving cap ($390,000 less the mortgage); the separate 80% combined mortgage-and-HELOC ceiling is $480,000 total secured borrowing. These are ceilings, not guaranteed approval, and lender qualification applies.",
     sections: [
       {
         heading: "Questions and Answers",
@@ -3057,7 +3057,7 @@ const legacyExpansionArticles: Record<string, Article> = {
           'A: A home equity line of credit is revolving borrowing secured by your home. You can draw, repay and borrow again up to the approved limit, and generally pay interest on the amount used. The lender sets the terms; rates are often variable and minimum payments may not reduce principal quickly.',
           'Q: What are typical home equity line of credit limits in Canada?' ,
           'A: A lender estimates available equity from the home value and subtracts mortgage and other secured balances. For federally regulated lenders, the revolving HELOC portion is generally capped at 65% of the property value; combined mortgage and HELOC borrowing is generally limited to 80% LTV, with borrowing above the revolving cap structured as amortizing credit. Lenders may approve less.',
-          'Q: How do you qualify and apply for a home equity line of credit in Canada?' ,
+          'Q: How do I get a HELOC in Canada?' ,
           'A: You need sufficient home equity and must meet the lender income, credit and debt-service review; federally regulated banks apply a mortgage stress test. The lender may require a property appraisal, mortgage and income documents, and legal registration. Ask for the complete limit, rate, fees and repayment terms before accepting.'
         ],
       },
@@ -3196,7 +3196,7 @@ const legacyExpansionArticles: Record<string, Article> = {
         heading: "HELOC Fees and Setup Costs",
         body: [
           "There is no universal HELOC fee schedule. Depending on the lender and province, costs can include an appraisal, lawyer or notary services, title searches, registration, administration or monthly account fees. If the account is closed, transferred or discharged, there may also be legal, administration or discharge costs.",
-          "Ask for a written estimate of every upfront and ongoing charge, and ask which items are refundable if the application is not completed. Compare these costs with the expected benefit of the credit arrangement. If the HELOC will be used for a single, planned expense, a product with predictable instalments may be easier to compare than open-ended revolving credit."
+          "Ask for a written estimate of every upfront and ongoing charge, and ask which items are refundable if the application is not completed. In Ontario, including the GTA, appraisal plus title, legal, discharge where needed and registration costs often total about $500-$1,200, though actual quotes vary by lender, lawyer, transaction and property. Compare these costs with the expected benefit of the credit arrangement. If the HELOC will be used for a single, planned expense, a product with predictable instalments may be easier to compare than open-ended revolving credit."
         ],
         internalLinks: [{ label: "Closing Costs When Buying a House in Canada", href: "/search/article/closing-costs-buying-house-canada" }],
         sourceLinks: [{ label: "FCAC: HELOC fees and costs", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" }],
@@ -3214,7 +3214,7 @@ const legacyExpansionArticles: Record<string, Article> = {
           "The most important risk is that the home secures the debt. Default can have serious consequences, including foreclosure. Variable interest adds uncertainty: a balance that seemed manageable at one rate may become more expensive if the lender's prime rate rises. Interest-only payments can allow the principal to persist, and easy access to revolving credit can encourage borrowing without a clear end date.",
           "Do not assume an unused limit is guaranteed emergency money. The credit agreement can set conditions for changing availability, closing the account or requiring repayment. Selling the home or refinancing may also require the HELOC to be paid or discharged. Review those terms before relying on the line for a renovation, an investment or debt consolidation."
         ],
-        internalLinks: [{ label: "Debt Consolidation in Canada", href: "/search/article/debt-consolidation-canada" }],
+        internalLinks: [{ label: "Debt Consolidation in Canada", href: "/search/article/debt-consolidation-canada" }, { label: "Mortgages & Home Loans", href: "/category/mortgages-home-loans" }],
         sourceLinks: [
           { label: "FCAC: risks of a HELOC", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/home-equity-line-credit.html" },
           { label: "FCAC research: HELOC consumer issues", url: "https://www.canada.ca/en/financial-consumer-agency/programs/research/home-equity-lines-credit-trends-issues.html" },
@@ -3233,7 +3233,7 @@ const legacyExpansionArticles: Record<string, Article> = {
             ["Refinancing", "A replacement or amendment of existing mortgage financing.", "Can change the balance, amortization or purpose of borrowing and may involve qualification, costs or an early-break penalty."],
           ],
         },
-        internalLinks: [{ label: "Mortgage Renewal in Canada", href: "/search/article/mortgage-renewal-canada" }],
+        internalLinks: [{ label: "HELOC vs. Mortgage Refinance in Canada", href: "/search/article/heloc-vs-refinance-canada" }, { label: "Mortgage Renewal in Canada", href: "/search/article/mortgage-renewal-canada" }, { label: "Mortgages & Home Loans", href: "/category/mortgages-home-loans" }],
         sourceLinks: [{ label: "FCAC: comparing ways to borrow against home equity", url: "https://www.canada.ca/en/financial-consumer-agency/services/mortgages/borrow-home-equity.html" }],
       },
       {
@@ -3248,8 +3248,8 @@ const legacyExpansionArticles: Record<string, Article> = {
       {
         heading: "Is HELOC Interest Tax Deductible in Canada?",
         body: [
-          "HELOC interest is not automatically tax deductible. CRA's guidance focuses on the actual use and purpose of borrowed money, as well as other requirements. Borrowing for personal spending—including ordinary improvements to a principal residence—does not by itself establish an income-earning purpose. Borrowing used to earn income from a business or property may qualify, subject to the Income Tax Act and the facts of the arrangement.",
-          "Record-keeping matters. CRA's folio explains that when borrowed money is used for both eligible and ineligible purposes, the portions must be traced; repaying a mixed account can reduce each portion proportionally. Keep statements, invoices and a clear trail from the draw to its use. Tax treatment can be complex, so seek qualified tax advice before claiming an interest deduction."
+          "HELOC interest is generally not tax-deductible when borrowed money is used for personal expenses, home renovations or consumer debt. Under CRA rules, interest may be deductible when funds are used directly to earn income from a business or property, including rental income, if the applicable requirements are met. Tax treatment follows the use of borrowed funds, not the fact that the home secures the loan.",
+          "Record-keeping matters. CRA's folio explains that when borrowed money is used for both eligible and ineligible purposes, the portions must be traced; repaying a mixed account can reduce each portion proportionally. Keep separate accounts where practical, plus statements, invoices and a clear trail tracing each draw to its use. Mixed-use borrowing makes tracing and repayments more complex; consult a CPA or tax advisor before claiming an interest deduction."
         ],
         sourceLinks: [{ label: "CRA: interest deductibility and tracing borrowed funds", url: "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html" }],
       },
@@ -3270,8 +3270,8 @@ const legacyExpansionArticles: Record<string, Article> = {
     ],
     faqs: [
       { question: 'What is a HELOC and how does it work in Canada?', answer: 'A home equity line of credit is revolving borrowing secured by your home. You can draw, repay and borrow again up to the approved limit, and generally pay interest on the amount used. The lender sets the terms; rates are often variable and minimum payments may not reduce principal quickly.' },
-      { question: 'What are typical home equity line of credit limits in Canada?', answer: 'A lender estimates available equity from the home value and subtracts mortgage and other secured balances. For federally regulated lenders, the revolving HELOC portion is generally capped at 65% of the property value; combined mortgage and HELOC borrowing is generally limited to 80% LTV, with borrowing above the revolving cap structured as amortizing credit. Lenders may approve less.' },
-      { question: 'How do you qualify and apply for a home equity line of credit in Canada?', answer: 'You need sufficient home equity and must meet the lender income, credit and debt-service review; federally regulated banks apply a mortgage stress test. The lender may require a property appraisal, mortgage and income documents, and legal registration. Ask for the complete limit, rate, fees and repayment terms before accepting.' },
+      { question: 'What are the home equity line of credit limits in Canada?', answer: 'A lender estimates available equity from the home value and subtracts mortgage and other secured balances. For federally regulated lenders, the revolving HELOC portion is generally capped at 65% of the property value; combined mortgage and HELOC borrowing is generally limited to 80% LTV, with borrowing above the revolving cap structured as amortizing credit. Lenders may approve less.' },
+      { question: 'How do I get a HELOC in Canada?', answer: 'You need sufficient home equity and must meet the lender income, credit and debt-service review; federally regulated banks apply a mortgage stress test. The lender may require a property appraisal, mortgage and income documents, and legal registration. Ask for the complete limit, rate, fees and repayment terms before accepting.' },
       { question: "How much equity do I need to qualify for a HELOC in Canada?", answer: "FCAC says a standalone HELOC generally requires more than 35% equity, while a HELOC combined with a mortgage generally requires at least 20% equity. Lenders also assess income, debts, credit, the property value and their own approval rules, so meeting an equity threshold does not guarantee approval." },
       { question: "Can I get a HELOC with an existing mortgage?", answer: "Often, yes. A HELOC can be combined with a mortgage from the same lender or arranged as a standalone product, subject to equity, qualification and the lender's requirements. Existing mortgage and other secured debt reduce the room that may be available." },
       { question: "What is the maximum HELOC limit in Canada?", answer: "The revolving HELOC component may be up to 65% of the home's value under FCAC guidance. Total borrowing secured against the home may usually reach up to 80% of its value, but the amount above the revolving component must follow applicable mortgage structure and lender requirements. A lender may approve less." },
