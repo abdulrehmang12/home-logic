@@ -1375,7 +1375,8 @@ const legacyExpansionArticles: Record<string, Article> = {
         internalLinks: [
           { label: "Home Insulation Guide for Canadian Homes", href: "/search/article/home-insulation-guide" },
           { label: "Window and Roof Replacement in Canada", href: "/search/article/window-roof-replacement" },
-          { label: "Home Heating Guide for Canadian Homeowners", href: "/search/article/home-heating-guide" }
+          { label: "Home Heating Guide for Canadian Homeowners", href: "/search/article/home-heating-guide" },
+          { label: "Property Line Disputes and Land Surveys in Canada", href: "/search/article/property-line-disputes-canada" }
         ]
       },
       {
