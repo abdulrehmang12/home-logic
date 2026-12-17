@@ -19,6 +19,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className="h-full antialiased">
       <head>
         {process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID && <meta name="google-adsense-account" content={process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID} />}
+        <Script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="w3ov0CUnhv8ISOU+VsKt4Q"
+          strategy="beforeInteractive"
+        />
       </head>
       <body className="min-h-full flex flex-col">
         <noscript>
