@@ -35,6 +35,8 @@ export function organizationJsonLd() {
     logo: {
       "@type": "ImageObject",
       url: canonicalUrl("/images/home-logic-canada-logo.png"),
+      width: 476,
+      height: 296,
     },
   };
 }

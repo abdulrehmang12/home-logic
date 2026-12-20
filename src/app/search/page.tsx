@@ -6,7 +6,7 @@ import { categories, publishedEntries } from "@/data/editorial";
 import { canonicalMetadata } from "@/lib/seo";
 
 type Props = { searchParams: Promise<{ q?: string }> };
-const searchDescription = "Search Canadian home, property, insurance and consumer guides published by Home Logic.";
+const searchDescription = "Search Home Logic's Canadian guides on mortgages, insurance, property, repairs and renovations. Find practical information and related topics for your research.";
 const topicPresets = [
   "Heat Pump Rebates",
   "CMHC Eco Refund",
