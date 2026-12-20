@@ -8,11 +8,11 @@ import { AdSenseScript } from "@/components/adsense-script";
 
 export const metadata = {
   title: "Canadian Consumer & Home Guides",
-  description: "Guides for Canadian readers on mortgages, insurance, vehicles, property, home repairs and renovations.",
+  description: "Explore independent, source-backed Canadian guides to mortgages, insurance, property, home repairs and renovations. Make informed home decisions.",
   ...canonicalMetadata(
     "/",
     "Canadian Consumer & Home Guides",
-    "Guides for Canadian readers on mortgages, insurance, vehicles, property, home repairs and renovations.",
+    "Explore independent, source-backed Canadian guides to mortgages, insurance, property, home repairs and renovations. Make informed home decisions.",
   ),
 };
 

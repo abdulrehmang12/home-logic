@@ -47,6 +47,14 @@ export function websiteJsonLd() {
     name: "Home Logic",
     url: canonicalUrl("/"),
     publisher: { "@id": organizationId },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${canonicalUrl("/search")}?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
+    },
   };
 }
 
@@ -129,7 +137,7 @@ export function canonicalMetadata(
   pathname: string,
   title?: string,
   description?: string,
-): Pick<Metadata, "alternates" | "openGraph"> {
+): Pick<Metadata, "alternates" | "openGraph" | "twitter"> {
   const pageUrl = canonicalUrl(pathname);
 
   return {
@@ -143,8 +151,17 @@ export function canonicalMetadata(
             locale: "en_CA",
             title,
             description,
+            images: [{ url: canonicalUrl("/images/home-logic-canada-logo.png"), width: 1200, height: 675, alt: "Home Logic Canada" }],
           },
         }
       : {}),
+    ...(title && description ? {
+      twitter: {
+        card: "summary_large_image" as const,
+        title,
+        description,
+        images: [{ url: canonicalUrl("/images/home-logic-canada-logo.png"), width: 1200, height: 675, alt: "Home Logic Canada" }],
+      },
+    } : {}),
   };
 }

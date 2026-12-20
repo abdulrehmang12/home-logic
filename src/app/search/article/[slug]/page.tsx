@@ -4258,7 +4258,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const article = articles[slug] ?? expansionArticles[slug];
   const entry = publishedEntries.find((item) => item.slug === slug);
   const title = article ? (entry?.brief.seoTitle ?? `${article.title} | Home Logic`) : "Article Not Found";
-  const description = article ? (entry?.brief.metaDescription ?? article.description) : "";
+  const rawDescription = article ? (entry?.brief.metaDescription ?? article.description) : "";
+  const description = rawDescription.length > 160 ? `${rawDescription.slice(0, 157).trimEnd()}...` : rawDescription;
   const image = entry?.image;
   const imageUrl = image && siteBaseUrl ? new URL(image.src, siteBaseUrl).toString() : undefined;
   const canonical = canonicalMetadata(`/search/article/${slug}`, title, description);

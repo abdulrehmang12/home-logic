@@ -18,7 +18,15 @@ export const metadata = {
   title: "Search",
   description: searchDescription,
   robots: { index: false, follow: true },
-  ...canonicalMetadata("/search", "Search", searchDescription),
+  alternates: { canonical: "https://www.homelogiccanada.com/search" },
+  openGraph: {
+    type: "website",
+    url: "https://www.homelogiccanada.com/search",
+    siteName: "Home Logic",
+    locale: "en_CA",
+    title: "Search",
+    description: searchDescription,
+  },
 };
 
 export default async function SearchPage({ searchParams }: Props) {

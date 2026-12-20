@@ -11,7 +11,17 @@ export const metadata: Metadata = {
     template: "%s | Home Logic",
   },
   description:
-    "Guides for Canadian readers on mortgages, loans, insurance, vehicles, property, home repairs and renovations.",
+    "Explore independent, source-backed Canadian guides to mortgages, loans, insurance, vehicles, property and home improvements.",
+  openGraph: {
+    type: "website",
+    siteName: "Home Logic",
+    locale: "en_CA",
+    images: [{ url: "/images/home-logic-canada-logo.png", width: 1200, height: 675, alt: "Home Logic Canada" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [{ url: "/images/home-logic-canada-logo.png", width: 1200, height: 675, alt: "Home Logic Canada" }],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
