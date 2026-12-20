@@ -6,7 +6,7 @@ import { canonicalMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
 const title = "Cookie Policy";
-const description = "Learn how essential, analytics and advertising cookies may be used on Home Logic and how to manage them.";
+const description = "Learn how essential, analytics and advertising cookies may be used on Home Logic, how to manage them in your browser and where to find advertising choices.";
 export const metadata: Metadata = { title, description, ...canonicalMetadata("/cookie-policy", title, description) };
 
 export default function CookiePolicyPage() {

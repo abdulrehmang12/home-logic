@@ -6,11 +6,11 @@ import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata = {
   title: "Contact",
-  description: "Contact Home Logic about our Canadian consumer, insurance, property and home guides.",
+  description: "Contact Home Logic with questions, corrections or feedback about our Canadian consumer, insurance, property and home guides and editorial process.",
   ...canonicalMetadata(
     "/contact",
     "Contact",
-    "Contact Home Logic about our Canadian consumer, insurance, property and home guides.",
+    "Contact Home Logic with questions, corrections or feedback about our Canadian consumer, insurance, property and home guides and editorial process.",
   ),
 };
 

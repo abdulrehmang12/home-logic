@@ -98,14 +98,13 @@ export default function Home() {
               const category = categories.find((item) => item.slug === article.category);
               return (
                 <article key={article.slug} className="editorial-card motion-reveal overflow-hidden rounded-xl border border-[#e5e0d7] bg-[#faf9f6]">
-                  <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`}><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 768px) 100vw, 33vw" /></Link>
+                  <div aria-hidden="true"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 768px) 100vw, 33vw" /></div>
                   <div className="p-6">
                   <p className="text-sm font-semibold text-[#765a33]">{category?.shortName}</p>
                   <h3 className="mt-3 text-xl font-bold leading-snug">
                     <Link href={`/search/article/${article.slug}`} className="hover:text-[#765a33]">{article.title}</Link>
                   </h3>
                   <p className="mt-3 text-sm leading-6 text-[#536170]">{article.summary}</p>
-                  <Link href={`/search/article/${article.slug}`} className="mt-5 inline-block text-sm font-bold text-[#315c80] underline decoration-[#bd9860] underline-offset-4">Read guide</Link>
                   </div>
                 </article>
               );
@@ -122,7 +121,7 @@ export default function Home() {
         <div className="divide-y divide-[#e5e0d7] border-y border-[#e5e0d7] bg-white px-5">
           {latest.map((article) => (
             <article key={article.slug} className="editorial-card motion-reveal flex flex-wrap items-center gap-4 py-5 sm:flex-nowrap">
-              {article.image && <Link href={`/search/article/${article.slug}`} aria-label={`Read ${article.title}`} className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 639px) calc(100svw - 80px), 160px" /></Link>}
+              {article.image && <div aria-hidden="true" className="w-full shrink-0 overflow-hidden rounded-lg sm:w-40"><ArticleImage slug={article.slug} className="rounded-none" sizes="(max-width: 639px) calc(100svw - 80px), 160px" /></div>}
               <div className="min-w-0 flex-1">
                 <p className="text-sm font-semibold text-[#765a33]">{categories.find((item) => item.slug === article.category)?.shortName}</p>
                 <h3 className="mt-1 font-bold"><Link href={`/search/article/${article.slug}`} className="hover:text-[#765a33]">{article.title}</Link></h3>

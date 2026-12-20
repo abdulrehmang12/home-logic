@@ -80,9 +80,11 @@ export function articleJsonLd(article: {
   headline: string;
   description: string;
   url: string;
-  datePublished?: string;
-  dateModified?: string;
-  image?: string;
+  datePublished: string;
+  dateModified: string;
+  image: string;
+  about?: string;
+  isAccessibleForFree?: boolean;
   citations?: string[];
   author?: { name: string; url: string };
 }) {
@@ -94,9 +96,11 @@ export function articleJsonLd(article: {
     mainEntityOfPage: article.url,
     author: article.author ? { "@type": "Person", name: article.author.name, url: article.author.url } : { "@id": organizationId },
     publisher: { "@id": organizationId },
-    ...(article.datePublished ? { datePublished: article.datePublished } : {}),
-    ...(article.dateModified ? { dateModified: article.dateModified } : {}),
-    ...(article.image ? { image: article.image } : {}),
+    datePublished: article.datePublished,
+    dateModified: article.dateModified,
+    image: article.image,
+    ...(article.about ? { about: { "@type": "Thing", name: article.about } } : {}),
+    ...(article.isAccessibleForFree === true ? { isAccessibleForFree: true } : {}),
     ...(article.citations?.length ? { citation: article.citations } : {}),
   };
 }

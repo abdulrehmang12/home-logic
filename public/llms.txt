@@ -1,0 +1,57 @@
+# Home Logic
+
+> Independent, source-backed educational guides for Canadian households researching homes, borrowing, insurance, property care and renovations. Content is general information; verify current rules with the relevant provider, regulator or local authority.
+
+Canonical site: https://www.homelogiccanada.com/
+
+## About and editorial standards
+- [About Home Logic](https://www.homelogiccanada.com/about): Publisher, audience and editorial lead.
+- [Editorial Policy](https://www.homelogiccanada.com/editorial-policy): Research, sourcing, corrections and update approach.
+- [Canadian resources](https://www.homelogiccanada.com/resources): Government, regulator and established industry references.
+- [Disclaimer](https://www.homelogiccanada.com/disclaimer): Scope and limitations of general information.
+
+## Category hubs
+- [Mortgages & Home Loans](https://www.homelogiccanada.com/category/mortgages-home-loans)
+- [Personal Loans & Financing](https://www.homelogiccanada.com/category/personal-loans)
+- [Home Insurance](https://www.homelogiccanada.com/category/home-insurance)
+- [Auto & Car Insurance](https://www.homelogiccanada.com/category/auto-insurance)
+- [Roofing, Windows & Home Repairs](https://www.homelogiccanada.com/category/roofing-windows)
+- [Heating, Cooling & Energy Efficiency](https://www.homelogiccanada.com/category/heating-cooling)
+- [Home Improvement & Renovations](https://www.homelogiccanada.com/category/home-renovation)
+- [Smart Homes & Security](https://www.homelogiccanada.com/category/smart-home)
+- [Canadian Property & Homeownership](https://www.homelogiccanada.com/category/property)
+
+## Guides
+- [Window and Roof Replacement in Canada](https://www.homelogiccanada.com/search/article/window-roof-replacement): Compare repair and replacement, ratings, permits and contractor quotes.
+- [Ice Damming and Window Energy Ratings](https://www.homelogiccanada.com/search/article/ice-damming-window-ratings-canada): Understand ice dams, attic heat loss and Canadian window ratings.
+- [Smart Home Repair and Maintenance](https://www.homelogiccanada.com/search/article/smart-home-repair): Troubleshoot connected devices, maintenance and account security.
+- [Smart Water Leak Shutoff Systems](https://www.homelogiccanada.com/search/article/smart-water-leak-shutoff-canada): Compare leak sensors, shutoff valves and winter readiness.
+- [Home Heating Guide](https://www.homelogiccanada.com/search/article/home-heating-guide): Compare Canadian heating systems and efficiency considerations.
+- [Home Insulation Guide](https://www.homelogiccanada.com/search/article/home-insulation-guide): Understand insulation, air sealing, ventilation and retrofit planning.
+- [Understanding Mortgages in Canada](https://www.homelogiccanada.com/search/article/understanding-mortgages-canada): Learn mortgage terms, amortization, rates and qualification.
+- [First-Time Home Buyer Guide](https://www.homelogiccanada.com/search/article/first-time-home-buyer-guide-canada): Plan a Canadian home purchase from budget through closing.
+- [First-Time Home Buyer Closing Costs](https://www.homelogiccanada.com/search/article/first-time-home-buyer-closing-costs-canada): Review province-specific taxes, rebates and purchase costs.
+- [Home Inspection Guide](https://www.homelogiccanada.com/search/article/home-inspection-guide-canada): Prepare for an inspection and understand report limitations.
+- [Tenant Insurance Guide](https://www.homelogiccanada.com/search/article/tenant-insurance-guide-canada): Compare renters coverage, costs, limits and exclusions.
+- [Personal Loans in Canada](https://www.homelogiccanada.com/search/article/personal-loans-canada): Compare loan features, interest, fees and repayment.
+- [Home Insurance in Canada](https://www.homelogiccanada.com/search/article/home-insurance-canada): Review common protections, exclusions, deductibles and insurer questions.
+- [Car Insurance in Canada](https://www.homelogiccanada.com/search/article/car-insurance-canada): Understand mandatory coverage and provincial differences.
+- [Winter Tire Insurance Rules](https://www.homelogiccanada.com/search/article/winter-tire-insurance-rules-canada): Compare selected provincial tire rules and insurance conditions.
+- [Home Maintenance Checklist](https://www.homelogiccanada.com/search/article/home-maintenance-checklist-canada): Organize seasonal care and safe next steps.
+- [Bathroom Renovation Planning](https://www.homelogiccanada.com/search/article/bathroom-renovation-planning-canada): Plan moisture control, project scope and quotes.
+- [Basement Finishing and Waterproofing](https://www.homelogiccanada.com/search/article/basement-finishing-waterproofing-canada): Consider moisture, code, insurance and project costs.
+- [Debt Consolidation in Canada](https://www.homelogiccanada.com/search/article/debt-consolidation-canada): Compare options, total costs and secured borrowing risks.
+- [Closing Costs When Buying a House](https://www.homelogiccanada.com/search/article/closing-costs-buying-house-canada): Estimate taxes, legal costs, adjustments and rebates.
+- [Mortgage Renewal in Canada](https://www.homelogiccanada.com/search/article/mortgage-renewal-canada): Prepare to compare offers and review renewal terms.
+- [Home Equity Line of Credit](https://www.homelogiccanada.com/search/article/heloc-canada): Understand HELOC eligibility, costs, repayment and risks.
+- [Property Taxes in Canada](https://www.homelogiccanada.com/search/article/property-taxes-canada): Learn assessments, local tax rates, payments and appeals.
+- [Buying a Condo in Canada](https://www.homelogiccanada.com/search/article/buying-a-condo-canada): Review fees, reserve planning, building records and recurring costs.
+- [Property Line Disputes](https://www.homelogiccanada.com/search/article/property-line-disputes-canada): Understand surveys, boundary concerns and local fence rules.
+- [Heat Pump Rebates](https://www.homelogiccanada.com/search/article/heat-pump-rebates-canada-2026-2027): Check announced programs, closures and provincial supports.
+- [CMHC Eco Plus and Eco Improvement](https://www.homelogiccanada.com/search/article/cmhc-eco-plus-eco-improvement-canada): Review program distinctions, evidence and application timing.
+- [HELOC vs. Mortgage Refinance](https://www.homelogiccanada.com/search/article/heloc-vs-refinance-canada): Compare access, costs, qualification and repayment risk.
+- [Land Transfer Tax and Rebates](https://www.homelogiccanada.com/search/article/land-transfer-tax-rebates-canada): Compare provincial taxes, fees and buyer relief.
+- [Home Insurance Coverage](https://www.homelogiccanada.com/search/article/home-insurance-coverage-canada): Review water options, deductibles, roof questions and claim records.
+- [Winterize a Canadian Home](https://www.homelogiccanada.com/search/article/winterize-canadian-home-before-freeze-up): Prepare plumbing, heating, alarms and drainage for cold weather.
+
+Search is a user utility and is intentionally not an indexable landing page: https://www.homelogiccanada.com/search

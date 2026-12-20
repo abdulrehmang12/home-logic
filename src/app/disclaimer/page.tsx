@@ -5,11 +5,11 @@ import { canonicalMetadata } from "@/lib/seo";
 
 export const metadata = {
   title: "Disclaimer",
-  description: "Important limitations about Home Logic's general Canadian consumer, finance, insurance, vehicle, property and home information.",
+  description: "Review the limits of Home Logic's general Canadian consumer, finance, insurance, vehicle, property and home information before acting on it.",
   ...canonicalMetadata(
     "/disclaimer",
     "Disclaimer",
-    "Important limitations about Home Logic's general Canadian consumer, finance, insurance, vehicle, property and home information.",
+    "Review the limits of Home Logic's general Canadian consumer, finance, insurance, vehicle, property and home information before acting on it.",
   ),
 };
 

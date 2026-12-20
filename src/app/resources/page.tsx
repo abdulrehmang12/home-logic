@@ -7,12 +7,12 @@ import { canonicalMetadata } from "@/lib/seo";
 import { resourceDirectory } from "@/data/resources";
 
 export const metadata: Metadata = {
-  title: "Canadian Home, Property & Consumer Resources",
-  description: "A curated directory of Canadian government, regulatory and established industry resources for mortgages, insurance, home repairs, energy, smart homes and property.",
+  title: "Canadian Home & Consumer Resources",
+  description: "Browse Canadian government, regulator and industry resources for mortgages, insurance, repairs, energy and property. Check primary sources for current guidance.",
   ...canonicalMetadata(
     "/resources",
-    "Canadian Home, Property & Consumer Resources",
-    "A curated directory of Canadian government, regulatory and established industry resources for mortgages, insurance, home repairs, energy, smart homes and property.",
+    "Canadian Home & Consumer Resources",
+    "Browse Canadian government, regulator and industry resources for mortgages, insurance, repairs, energy and property. Check primary sources for current guidance.",
   ),
 };
 

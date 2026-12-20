@@ -7,11 +7,11 @@ import { canonicalMetadata } from "@/lib/seo";
 export const metadata = {
   title: "About Home Logic",
   description:
-    "Learn about Home Logic, an independently published Canadian home, property, mortgage, insurance and renovation information resource.",
+    "Learn how Home Logic researches Canadian home, property, mortgage, insurance and renovation topics, who our guides serve, and how we support informed decisions.",
   ...canonicalMetadata(
     "/about",
     "About Home Logic",
-    "Learn about Home Logic, an independently published Canadian home, property, mortgage, insurance and renovation information resource.",
+    "Learn how Home Logic researches Canadian home, property, mortgage, insurance and renovation topics, who our guides serve, and how we support informed decisions.",
   ),
 };
 

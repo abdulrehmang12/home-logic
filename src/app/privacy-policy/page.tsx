@@ -8,11 +8,11 @@ export const dynamic = "force-static";
 
 export const metadata = {
   title: "Privacy Policy",
-  description: "Learn how Home Logic handles website information, cookies and privacy.",
+  description: "Learn what information Home Logic may collect through the website, how cookies and advertising technologies are used, and how to contact us about privacy.",
   ...canonicalMetadata(
     "/privacy-policy",
     "Privacy Policy",
-    "Learn how Home Logic handles website information, cookies and privacy.",
+    "Learn what information Home Logic may collect through the website, how cookies and advertising technologies are used, and how to contact us about privacy.",
   ),
 };
 

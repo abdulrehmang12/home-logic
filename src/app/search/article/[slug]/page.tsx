@@ -4257,9 +4257,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const article = articles[slug] ?? expansionArticles[slug];
   const entry = publishedEntries.find((item) => item.slug === slug);
-  const title = article ? (entry?.brief.seoTitle ?? `${article.title} | Home Logic`) : "Article Not Found";
+  const protectedGuide = ["first-time-home-buyer-guide-canada", "tenant-insurance-guide-canada", "car-insurance-canada", "first-time-home-buyer-closing-costs-canada"].includes(slug);
+  const rawTitle = article ? (entry?.brief.seoTitle ?? `${article.title} | Home Logic`) : "Article Not Found";
+  const title = !article || protectedGuide || rawTitle.length <= 46
+    ? rawTitle
+    : `${rawTitle.slice(0, 43).replace(/\s+\S*$/, "").trimEnd()}...`;
   const rawDescription = article ? (entry?.brief.metaDescription ?? article.description) : "";
-  const description = rawDescription.length > 160 ? `${rawDescription.slice(0, 157).trimEnd()}...` : rawDescription;
+  const description = protectedGuide && rawDescription.length > 160
+    ? `${rawDescription.slice(0, 157).trimEnd()}...`
+    : rawDescription;
   const image = entry?.image;
   const imageUrl = image && siteBaseUrl ? new URL(image.src, siteBaseUrl).toString() : undefined;
   const canonical = canonicalMetadata(`/search/article/${slug}`, title, description);
@@ -4325,9 +4331,12 @@ export default async function ArticlePage({ params }: Props) {
   const structuredData = articleJsonLd({
     headline: article.title,
     description: article.description,
-    datePublished: entry?.publishedAt,
-    dateModified: entry?.updatedAt,
-    image: entry?.image ? new URL(entry.image.src, siteBaseUrl).toString() : undefined,
+    datePublished: entry?.publishedAt ?? article.published,
+    dateModified: entry?.updatedAt ?? entry?.publishedAt ?? article.published,
+    image: entry?.image ? new URL(entry.image.src, siteBaseUrl).toString() : canonicalUrl("/images/home-logic-canada-logo.png"),
+    ...(!["first-time-home-buyer-guide-canada", "tenant-insurance-guide-canada", "car-insurance-canada", "first-time-home-buyer-closing-costs-canada"].includes(slug)
+      ? { about: `${categoryLabel} in Canada: ${article.title}`, isAccessibleForFree: true }
+      : {}),
     url: articleUrl ?? canonicalUrl(`/search/article/${slug}`),
     citations: [...new Set([...article.sources.map((source) => source.url), ...(longTail?.sections ?? []).flatMap((section) => section.sources?.map((source) => source.url) ?? [])])],
     author: { name: editorialLead.name, url: editorialLead.url },
