@@ -4345,7 +4345,7 @@ export default async function ArticlePage({ params }: Props) {
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
       <SiteHeader />
-      <AdSenseScript />
+      {entry && <AdSenseScript />}
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 py-5 text-xs text-[#536170]"><Link href="/" className="hover:text-[#8e6938]">Home</Link><span>/</span>{category ? <Link href={`/category/${category.slug}`} className="hover:text-[#8e6938]">{category.name}</Link> : <Link href="/#categories" className="hover:text-[#8e6938]">Home &amp; Property Guides</Link>}<span>/</span><span className="text-[#172b46]">{article.title}</span></nav>
       </div>

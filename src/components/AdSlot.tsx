@@ -13,7 +13,7 @@ export function AdSlot({ format = "rectangle", className = "" }: AdSlotProps) {
   const slotRef = useRef<HTMLModElement>(null);
   const clientId = process.env.NEXT_PUBLIC_ADSENSE_CLIENT_ID;
   const pathname = usePathname();
-  const allowedPage = pathname === "/" || pathname === "/resources" || pathname?.startsWith("/search/article/") === true;
+  const allowedPage = pathname?.startsWith("/search/article/") === true;
 
   useEffect(() => {
     if (!allowedPage || !clientId || !slotRef.current || slotRef.current.dataset.adRequested) return;

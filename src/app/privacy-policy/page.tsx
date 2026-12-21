@@ -123,8 +123,10 @@ export default function PrivacyPolicyPage() {
               settings and consent. These technologies may also be used to
               deliver, measure, limit or help protect advertising. The presence of
               the AdSense code does not confirm that ads are currently being
-              served. We do not add a separate analytics product in the site
-              code reviewed for this policy.
+              served. The global page layout also loads Ahrefs web analytics
+              and Google Tag Manager. Google Tag Manager can load tags
+              configured for this site; the vendors, data collected and
+              processing depend on the active container configuration.
             </p>
             <p className="mt-3">
               Browser settings can be used to manage or clear cookies. The

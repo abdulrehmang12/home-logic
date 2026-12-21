@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
-import { AdSenseScript } from "@/components/adsense-script";
 import { canonicalMetadata } from "@/lib/seo";
 import { resourceDirectory } from "@/data/resources";
 
@@ -20,7 +19,6 @@ export default function ResourcesPage() {
   return (
     <main id="main-content" className="min-h-screen bg-[#faf9f6] text-[#172b46]">
       <SiteHeader />
-      <AdSenseScript />
       <div className="mx-auto max-w-7xl px-5 md:px-8">
         <nav aria-label="Breadcrumb" className="flex flex-wrap gap-2 py-5 text-xs text-[#536170]">
           <Link href="/" className="underline-offset-4 hover:underline">Home</Link>
